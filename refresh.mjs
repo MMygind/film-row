@@ -20,7 +20,7 @@ async function tmdb(path, params = {}) {
   const r = await get(`https://api.themoviedb.org/3${path}?${q}`, h); return r.status === 404 ? null : r.json();
 }
 async function pool(list, fn) { let i = 0; await Promise.all(Array.from({ length: 8 }, async () => { while (i < list.length) await fn(list[i++]); })); }
-const text = (xml, tag) => { const m = xml.match(new RegExp(`<${tag}>([\\s\\S]*?)<\/${tag}>`)); return m ? m[1].replace(/^<!\[CDATA\[|\]\]>$/g, '').replace(/&#0?39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&') : null; };
+const text = (xml, tag) => { const m = xml.match(new RegExp(`<${tag}>([\\s\\S]*?)</${tag}>`)); return m ? m[1].replace(/^<!\[CDATA\[|\]\]>$/g, '').replace(/&#0?39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&') : null; };
 
 // 1. Your ratings: the export you started with, plus everything the feed has shown since
 const feed = read('data/feed.json', {});
@@ -34,7 +34,18 @@ try {
   save('data/feed.json', feed); console.log(`Letterboxd feed: ${Object.keys(fresh).length} films`);
 } catch (e) { console.log(`::warning::Letterboxd feed not read today (${e.message})`); }
 const mine = new Map(); // tmdb id -> rating
-for (const f of read('data/ratings.json')) if (f.tmdb) mine.set(f.tmdb, f.rating);
+const norm = t => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const start = read('data/ratings.json'), matches = read('data/matches.json', {}), seenTitles = new Map();
+const remember = (t, y) => { const k = norm(t); seenTitles.set(k, [...(seenTitles.get(k) || []), y]); };
+await pool(start.filter(f => !f.tmdb && !matches[`${f.title}|${f.year}`]), async f => { // films the MovieLens data doesn't have, mostly newer ones
+  for (const q of [{ query: f.title, year: f.year }, { query: f.title }]) {
+    const hits = ((await tmdb('/search/movie', q))?.results || []).filter(m => Math.abs(+(m.release_date || '').slice(0, 4) - f.year) <= 1 && [m.title, m.original_title].some(t => norm(t) === norm(f.title))).sort((a, b) => b.vote_count - a.vote_count);
+    if (hits[0]) { matches[`${f.title}|${f.year}`] = hits[0].id; break; }
+  }
+});
+save('data/matches.json', matches);
+for (const f of start) { remember(f.title, f.year); const id = f.tmdb || matches[`${f.title}|${f.year}`]; if (id) mine.set(id, f.rating); else console.log(`Not found on TMDB, hidden by title instead: ${f.title} (${f.year})`); }
+const seen = f => mine.has(f.tmdb) || (seenTitles.get(norm(f.title)) || []).some(y => Math.abs(y - f.year) <= 1);
 for (const [id, f] of Object.entries(feed)) mine.set(+id, f.rating ?? mine.get(+id) ?? null);
 
 // 2. Older films: what would people with your taste give them?
@@ -43,47 +54,65 @@ const at = new Map(model.films.map((f, i) => [f.tmdb, i]));
 const rated = [...mine].filter(([id, r]) => r && at.has(id)).map(([id, r]) => [at.get(id), r]);
 const p = predict(model, rated), avoid = new Set(cfg.avoid_genres), hide = new Set(cfg.hide.map(String));
 let films = model.films.map((f, i) => ({ i, tmdb: f.tmdb, imdb: f.imdb, title: f.title, year: f.year, pick: f.pick && !f.genres.some(g => avoid.has(g)) }))
-  .filter(f => f.pick && !mine.has(f.tmdb) && !hide.has(f.imdb)).map(f => ({ ...f, score: p.score(f.i) }));
+  .filter(f => f.pick && !seen(f) && !hide.has(f.imdb)).map(f => ({ ...f, score: p.score(f.i) }));
 
-// 3. Newer films: no similar people yet, so the public score, scaled by how far it has matched your own ratings
-const averages = read('data/averages.json', {}), missing = [...mine].filter(([id, r]) => r && !(id in averages));
-await pool(missing, async ([id]) => { const d = await tmdb(`/movie/${id}`); averages[id] = d?.vote_count >= 50 ? d.vote_average : null; });
+// 3. Newer films: no similar people yet. The public score alone let in anything popular, so a film must also be
+// linked by TMDB to several films you loved, and to more films you loved than films you didn't.
+const averages = read('data/averages.json', {}), links = read('data/links.json', {}), newer = [];
+await pool([...mine].filter(([id, r]) => r && !(id in averages)), async ([id]) => { const d = await tmdb(`/movie/${id}`); averages[id] = d?.vote_count >= 50 ? d.vote_average : null; });
 save('data/averages.json', averages);
+const related = async id => { const out = []; for (const page of [1, 2]) { const d = await tmdb(`/movie/${id}/recommendations`, { page }); out.push(...(d?.results || [])); if (!d || d.total_pages < 2) break; } return out; };
 const pairs = [...mine].filter(([id, r]) => r && averages[id]).map(([id, r]) => [averages[id], r]);
 if (pairs.length >= 50) {
   const mx = pairs.reduce((s, x) => s + x[0], 0) / pairs.length, my = pairs.reduce((s, x) => s + x[1], 0) / pairs.length;
   const slope = Math.max(0, pairs.reduce((s, x) => s + (x[0] - mx) * (x[1] - my), 0) / pairs.reduce((s, x) => s + (x[0] - mx) ** 2, 0));
-  const known = new Set(model.known), until = new Date(Date.now() - cfg.wait_days * 864e5).toISOString().slice(0, 10), found = new Map();
-  for (let page = 1; page <= 10; page++) {
-    const d = await tmdb('/discover/movie', { 'primary_release_date.gte': '2022-01-01', 'primary_release_date.lte': until, 'vote_count.gte': cfg.min_votes_new, sort_by: 'vote_average.desc', page });
-    for (const m of d?.results || []) if (!mine.has(m.id) && !at.has(m.id) && !known.has(m.id)) found.set(m.id, { tmdb: m.id, title: m.title, year: +m.release_date.slice(0, 4), score: my + slope * (m.vote_average - mx), newer: true });
-    if (!d || page >= d.total_pages) break;
-  }
-  films.push(...found.values()); console.log(`Newer films considered: ${found.size}`);
+  const known = new Set(model.known), until = new Date(Date.now() - cfg.wait_days * 864e5).toISOString().slice(0, 10);
+  const week = Math.floor(Date.now() / 6048e5); // each list is read again about once a month, a few per day
+  await pool([...mine].filter(([id, r]) => r && (!links[id] || week - links[id].week >= 4)).map(x => x[0]), async id => {
+    links[id] = { week, films: (await related(id)).filter(m => m.release_date >= '2022-01-01').map(m => m.id) };
+  });
+  save('data/links.json', links);
+  const votes = new Map(); // newer film -> your films linked to it
+  for (const [id, r] of mine) if (r) for (const m of links[id]?.films || []) (votes.get(m) || votes.set(m, new Map()).get(m)).set(id, r);
+  await pool([...votes].filter(([id, v]) => !mine.has(id) && !at.has(id) && !known.has(id) && [...v.values()].some(r => r >= 4)).map(x => x[0]), async id => {
+    const d = await tmdb(`/movie/${id}`); if (!d || d.vote_count < cfg.min_votes_new || !(d.release_date <= until)) return;
+    const f = { tmdb: id, title: d.title, year: +d.release_date.slice(0, 4), score: my + slope * (d.vote_average - mx), newer: true }; if (seen(f)) return;
+    const v = votes.get(id); for (const m of await related(id)) if (mine.get(m.id)) v.set(m.id, mine.get(m.id));
+    const loved = [...v].filter(x => x[1] >= 4).sort((a, b) => b[1] - a[1]);
+    if (loved.length >= 3 && loved.length / v.size >= .6) newer.push({ ...f, loved: loved.map(x => x[0]) });
+  });
+  newer.sort((a, b) => b.score - a.score); console.log(`Newer films linked to enough films you loved: ${newer.length}`);
+  if (cfg.newer_films === true) films.push(...newer);
 }
+const titleOf = id => model.films[at.get(id)]?.title || start.find(f => (f.tmdb || matches[`${f.title}|${f.year}`]) === id)?.title || feed[id]?.title;
 
 // 4. Keep the best ones that really are films, then show a different part of them each day
 films.sort((a, b) => b.score - a.score);
-const checked = read('data/checked.json', {}), best = [];
-for (let i = 0; i < films.length && best.length < cfg.pool; i += 40) {
-  const batch = films.slice(i, i + 40);
-  await pool(batch.filter(f => !checked[f.tmdb]), async f => { const d = await tmdb(`/movie/${f.tmdb}`); checked[f.tmdb] = d ? { imdb: d.imdb_id, minutes: d.runtime, status: d.status, genres: (d.genres || []).map(g => g.name), about: d.overview } : {}; });
+const checked = read('data/films.json', {}), best = [];
+async function keep(list, size, best) {
+for (let i = 0; i < list.length && best.length < size; i += 40) {
+  const batch = list.slice(i, i + 40);
+  await pool(batch.filter(f => !checked[f.tmdb]), async f => { const d = await tmdb(`/movie/${f.tmdb}`, { append_to_response: 'keywords' }); checked[f.tmdb] = d ? { imdb: d.imdb_id, minutes: d.runtime, status: d.status, genres: (d.genres || []).map(g => g.name), about: d.overview, standup: (d.keywords?.keywords || []).some(k => /stand.?up comedy|concert film/i.test(k.name)) } : {}; });
   for (const f of batch) {
-    const c = checked[f.tmdb]; if (!c.imdb || c.minutes < 60 || c.minutes > 400 || c.status !== 'Released' || (f.imdb && f.imdb !== c.imdb) || hide.has(c.imdb) || c.genres.some(g => avoid.has(g))) continue;
-    if (best.length < cfg.pool) best.push({ ...f, imdb: c.imdb, genres: c.genres, about: c.about });
+    const c = checked[f.tmdb]; if (!c.imdb || c.standup || c.minutes < 60 || c.minutes > 400 || c.status !== 'Released' || (f.imdb && f.imdb !== c.imdb) || hide.has(c.imdb) || c.genres.some(g => avoid.has(g))) continue;
+    if (best.length < size) best.push({ ...f, imdb: c.imdb, genres: c.genres, about: c.about });
   }
 }
-save('data/checked.json', checked);
+return best;
+}
+await keep(films, cfg.pool, best); const trial = cfg.newer_films === true ? [] : await keep(newer, 40, []);
+save('data/films.json', checked);
 if (!best.length) throw new Error('No films found, so the published row is left as it was.');
 let seed = Math.floor(Date.now() / 864e5); const random = () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 const today = (cfg.change_daily ? best.map((f, i) => ({ f, k: -Math.log(random() || 1e-9) * Math.exp(i / 60) })).sort((a, b) => a.k - b.k).map(x => x.f) : best).slice(0, cfg.row_length);
 
 // 5. The addon itself
-const why = f => f.newer ? `Predicted ${f.score.toFixed(1)}. Too new for similar people, so this is based on the public score.` : `Predicted ${f.score.toFixed(1)} by people with your taste.${(b => b.length ? ` Mostly because of ${b.join(', ')}.` : '')(p.because(f.i))}`;
+const why = f => f.newer ? `Predicted ${f.score.toFixed(1)}. Too new for similar people. Linked to films you loved: ${f.loved.slice(0, 3).map(titleOf).join(', ')}.` : `Predicted ${f.score.toFixed(1)} by people with your taste.${(b => b.length ? ` Mostly because of ${b.join(', ')}.` : '')(p.because(f.i))}`;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 mkdirSync('site/catalog/movie', { recursive: true });
 save('site/manifest.json', { id: `community.film-row.${cfg.letterboxd_user}`, version: '1.0.0', name: cfg.row_name, description: 'Films predicted from your own ratings.', resources: ['catalog'], types: ['movie'], idPrefixes: ['tt'], catalogs: [{ type: 'movie', id: 'for-you', name: cfg.row_name }] });
 save('site/catalog/movie/for-you.json', { metas: today.map(f => ({ id: f.imdb, type: 'movie', name: f.title, releaseInfo: String(f.year), poster: `https://images.metahub.space/poster/medium/${f.imdb}/img`, genres: f.genres, description: `${why(f)}\n\n${f.about || ''}` })), cacheMaxAge: 14400 });
-writeFileSync('site/index.html', `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>${esc(cfg.row_name)}<\/title><style>:root{color-scheme:light dark}body{font:16px/1.5 system-ui;max-width:640px;margin:2rem auto;padding:0 1rem}small{display:block;opacity:.7}<\/style><h1>${esc(cfg.row_name)}<\/h1><p><a id="i">Install in Stremio<\/a><\/p><script>i.href='stremio://'+location.host+location.pathname.replace(/[^/]*$/,'')+'manifest.json'<\/script><ol>${best.map(f => `<li>${esc(f.title)} (${f.year})<small>${esc(why(f))}<\/small><\/li>`).join('')}<\/ol><p><small>This product uses the TMDB API but is not endorsed or certified by TMDB. Uses MovieLens data from GroupLens.<\/small><\/p><\/html>`);
+writeFileSync('site/index.html', `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>${esc(cfg.row_name)}</title><style>:root{color-scheme:light dark}body{font:16px/1.5 system-ui;max-width:640px;margin:2rem auto;padding:0 1rem}small{display:block;opacity:.7}</style><h1>${esc(cfg.row_name)}</h1><p><a id="i">Install in Stremio</a></p><script>i.href='stremio://'+location.host+location.pathname.replace(/[^/]*$/,'')+'manifest.json'</script><ol>${best.map(f => `<li>${esc(f.title)} (${f.year})<small>${esc(why(f))}</small></li>`).join('')}</ol>${trial.length ? `<h2>Newer films, not in Stremio yet</h2><p>To let these compete for a place in the row, add "newer_films": true to config.json.</p><ol>${trial.map(f => `<li>${esc(f.title)} (${f.year})<small>${esc(why(f))}</small></li>`).join('')}</ol>` : ''}<p><small>This product uses the TMDB API but is not endorsed or certified by TMDB. Uses MovieLens data from GroupLens.</small></p></html>`);
 console.log(`Your ratings used: ${rated.length} of ${[...mine.values()].filter(Boolean).length}. Pool: ${best.length} films, ${best.filter(f => f.newer).length} of them too new for similar people.`);
+if (trial.length) console.log('Newer, waiting: ' + trial.map(f => `${f.title} (${f.year}) ${f.score.toFixed(2)}`).join('; '));
 console.log('Best: ' + best.slice(0, 30).map(f => `${f.title} (${f.year}) ${f.score.toFixed(2)}${f.newer ? '*' : ''}`).join('; '));

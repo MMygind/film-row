@@ -24,9 +24,11 @@ export function predict(model, rated) {
     for (let i = 0; i < n; i++) { for (let k = 0; k < i; k++) w[i] -= L[i * n + k] * w[k]; w[i] /= L[i * n + i]; }
     for (let i = n - 1; i >= 0; i--) { for (let k = i + 1; k < n; k++) w[i] -= L[k * n + i] * w[k]; w[i] /= L[i * n + i]; }
     const shift = BIAS * w.reduce((x, y) => x + y, 0);
+    // What each of your films adds to an average film, so the reasons show what is special about this one
+    const step = Math.max(1, Math.floor(model.n / 400)), usual = rated.map(([i]) => { let s = 0, k = 0; for (let c = 0; c < model.n; c += step) { s += model.cov(c, i); k++; } return s / k; });
     return {
       score: c => { let s = average(c) + shift; for (let a = 0; a < n; a++) s += model.cov(c, rated[a][0]) * w[a]; return s; },
-      because: c => rated.map(([i, r], a) => [model.cov(c, i) * w[a], i, r]).filter(x => x[2] >= 4 && x[0] > 0).sort((x, y) => y[0] - x[0]).slice(0, 3).map(x => model.films[x[1]].title)
+      because: c => rated.map(([i, r], a) => [(model.cov(c, i) - usual[a]) * w[a], i, r]).filter(x => x[2] >= 4 && x[0] > 0).sort((x, y) => y[0] - x[0]).slice(0, 3).map(x => model.films[x[1]].title)
     };
   }
   throw new Error('the ratings could not be combined');
