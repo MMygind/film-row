@@ -70,7 +70,7 @@ const p = predict(model, rated), avoid = new Set(cfg.avoid_genres), hide = new S
 let films = model.films.map((f, i) => ({ i, tmdb: f.tmdb, imdb: f.imdb, title: f.title, year: f.year, pick: f.pick && !f.genres.some(g => avoid.has(g)) }))
   .filter(f => f.pick && !ratedAt.has(f.i) && !seen(f) && !hidden(f)).map(f => ({ ...f, score: p.score(f.i), taste: p.taste(f.i), average: p.average(f.i) }))
   // Only films your own ratings pull up, and your taste counts extra in the order. Being popular isn't enough.
-  .filter(f => f.taste >= (cfg.min_taste ?? .1)).map(f => ({ ...f, rank: f.score + ((cfg.taste_weight ?? 2) - 1) * f.taste }));
+  .filter(f => f.taste >= (cfg.min_taste ?? .1) && f.score >= (cfg.min_predicted ?? 3.4)).map(f => ({ ...f, rank: f.score + ((cfg.taste_weight ?? 2) - 1) * f.taste }));
 
 // 3. Films newer than the dataset: no similar people yet. The public score alone let in anything popular, so a film must also be
 // linked by TMDB to several films you loved, and to more films you loved than films you didn't.
@@ -105,8 +105,7 @@ if (pairs.length >= 50) {
 const titleOf = id => model.films[at.get(id)]?.title || start.find(f => (f.tmdb || matches[`${f.title}|${f.year}`]) === id)?.title || feed[id]?.title;
 
 // 4. Keep the best ones that really are films, then show a different part of them each day
-const weak = f => f.score < (cfg.min_predicted ?? 3.4); // these go last
-films.sort((a, b) => weak(a) - weak(b) || b.rank - a.rank);
+films.sort((a, b) => b.rank - a.rank);
 const checked = read('data/checked.json', {}), best = [];
 async function keep(list, size, best) {
 for (let i = 0; i < list.length && best.length < size; i += 40) {
