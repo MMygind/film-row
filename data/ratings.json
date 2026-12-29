@@ -1,0 +1,3440 @@
+[
+ {
+  "title": "The Prestige",
+  "year": 2006,
+  "rating": 5,
+  "tmdb": 1124
+ },
+ {
+  "title": "Memento",
+  "year": 2000,
+  "rating": 4,
+  "tmdb": 77
+ },
+ {
+  "title": "Gone Girl",
+  "year": 2014,
+  "rating": 4,
+  "tmdb": 210577
+ },
+ {
+  "title": "Mulholland Drive",
+  "year": 2001,
+  "rating": 4.5,
+  "tmdb": 1018
+ },
+ {
+  "title": "Lost Highway",
+  "year": 1997,
+  "rating": 5,
+  "tmdb": 638
+ },
+ {
+  "title": "There Will Be Blood",
+  "year": 2007,
+  "rating": 4.5,
+  "tmdb": 7345
+ },
+ {
+  "title": "The Godfather Part II",
+  "year": 1974,
+  "rating": 4,
+  "tmdb": 240
+ },
+ {
+  "title": "The Godfather",
+  "year": 1972,
+  "rating": 5,
+  "tmdb": 238
+ },
+ {
+  "title": "GoodFellas",
+  "year": 1990,
+  "rating": 5,
+  "tmdb": 769
+ },
+ {
+  "title": "Scarface",
+  "year": 1983,
+  "rating": 4.5,
+  "tmdb": 111
+ },
+ {
+  "title": "Pulp Fiction",
+  "year": 1994,
+  "rating": 4.5,
+  "tmdb": 680
+ },
+ {
+  "title": "Reservoir Dogs",
+  "year": 1992,
+  "rating": 4.5,
+  "tmdb": 500
+ },
+ {
+  "title": "The Departed",
+  "year": 2006,
+  "rating": 3.5,
+  "tmdb": 1422
+ },
+ {
+  "title": "The Shawshank Redemption",
+  "year": 1994,
+  "rating": 4.5,
+  "tmdb": 278
+ },
+ {
+  "title": "Fight Club",
+  "year": 1999,
+  "rating": 5,
+  "tmdb": 550
+ },
+ {
+  "title": "Joker",
+  "year": 2019,
+  "rating": 3.5,
+  "tmdb": 475557
+ },
+ {
+  "title": "The Dark Knight",
+  "year": 2008,
+  "rating": 4.5,
+  "tmdb": 155
+ },
+ {
+  "title": "The Batman",
+  "year": 2022,
+  "rating": 4,
+  "tmdb": 414906
+ },
+ {
+  "title": "Batman Begins",
+  "year": 2005,
+  "rating": 3.5,
+  "tmdb": 272
+ },
+ {
+  "title": "Ex Machina",
+  "year": 2015,
+  "rating": 4.5,
+  "tmdb": 264660
+ },
+ {
+  "title": "Blade Runner 2049",
+  "year": 2017,
+  "rating": 4,
+  "tmdb": 335984
+ },
+ {
+  "title": "The Matrix",
+  "year": 1999,
+  "rating": 4.5,
+  "tmdb": 603
+ },
+ {
+  "title": "Titanic",
+  "year": 1997,
+  "rating": 2,
+  "tmdb": 597
+ },
+ {
+  "title": "The Thing",
+  "year": 1982,
+  "rating": 5,
+  "tmdb": 1091
+ },
+ {
+  "title": "Alien",
+  "year": 1979,
+  "rating": 4.5,
+  "tmdb": 348
+ },
+ {
+  "title": "Aliens",
+  "year": 1986,
+  "rating": 4.5,
+  "tmdb": 679
+ },
+ {
+  "title": "American History X",
+  "year": 1998,
+  "rating": 4.5,
+  "tmdb": 73
+ },
+ {
+  "title": "Groundhog Day",
+  "year": 1993,
+  "rating": 3.5,
+  "tmdb": 137
+ },
+ {
+  "title": "Interstellar",
+  "year": 2014,
+  "rating": 4.5,
+  "tmdb": 157336
+ },
+ {
+  "title": "The Shining",
+  "year": 1980,
+  "rating": 4,
+  "tmdb": 694
+ },
+ {
+  "title": "Se7en",
+  "year": 1995,
+  "rating": 4,
+  "tmdb": 807
+ },
+ {
+  "title": "Zodiac",
+  "year": 2007,
+  "rating": 4,
+  "tmdb": 1949
+ },
+ {
+  "title": "Prisoners",
+  "year": 2013,
+  "rating": 5,
+  "tmdb": 146233
+ },
+ {
+  "title": "Django Unchained",
+  "year": 2012,
+  "rating": 4.5,
+  "tmdb": 68718
+ },
+ {
+  "title": "Home Alone",
+  "year": 1990,
+  "rating": 3,
+  "tmdb": 771
+ },
+ {
+  "title": "Saving Private Ryan",
+  "year": 1998,
+  "rating": 3.5,
+  "tmdb": 857
+ },
+ {
+  "title": "One Flew Over the Cuckoo's Nest",
+  "year": 1975,
+  "rating": 5,
+  "tmdb": 510
+ },
+ {
+  "title": "Gladiator",
+  "year": 2000,
+  "rating": 5,
+  "tmdb": 98
+ },
+ {
+  "title": "The Intouchables",
+  "year": 2011,
+  "rating": 4,
+  "tmdb": 77338
+ },
+ {
+  "title": "Kill Bill: Vol. 1",
+  "year": 2003,
+  "rating": 3.5,
+  "tmdb": 24
+ },
+ {
+  "title": "The Imitation Game",
+  "year": 2014,
+  "rating": 4,
+  "tmdb": 205596
+ },
+ {
+  "title": "Oppenheimer",
+  "year": 2023,
+  "rating": 4,
+  "tmdb": 872585
+ },
+ {
+  "title": "Inception",
+  "year": 2010,
+  "rating": 5,
+  "tmdb": 27205
+ },
+ {
+  "title": "Tenet",
+  "year": 2020,
+  "rating": 2.5,
+  "tmdb": 577922
+ },
+ {
+  "title": "The Big Lebowski",
+  "year": 1998,
+  "rating": 3,
+  "tmdb": 115
+ },
+ {
+  "title": "Trainspotting",
+  "year": 1996,
+  "rating": 3,
+  "tmdb": 627
+ },
+ {
+  "title": "The Lord of the Rings: The Fellowship of the Ring",
+  "year": 2001,
+  "rating": 5,
+  "tmdb": 120
+ },
+ {
+  "title": "The Lord of the Rings: The Return of the King",
+  "year": 2003,
+  "rating": 4.5,
+  "tmdb": 122
+ },
+ {
+  "title": "The Lord of the Rings: The Two Towers",
+  "year": 2002,
+  "rating": 4,
+  "tmdb": 121
+ },
+ {
+  "title": "Harry Potter and the Deathly Hallows: Part 2",
+  "year": 2011,
+  "rating": 3.5,
+  "tmdb": 12445
+ },
+ {
+  "title": "Harry Potter and the Prisoner of Azkaban",
+  "year": 2004,
+  "rating": 4,
+  "tmdb": 673
+ },
+ {
+  "title": "Harry Potter and the Philosopher's Stone",
+  "year": 2001,
+  "rating": 3,
+  "tmdb": 671
+ },
+ {
+  "title": "Harry Potter and the Goblet of Fire",
+  "year": 2005,
+  "rating": 3,
+  "tmdb": 674
+ },
+ {
+  "title": "Harry Potter and the Chamber of Secrets",
+  "year": 2002,
+  "rating": 3,
+  "tmdb": 672
+ },
+ {
+  "title": "Harry Potter and the Order of the Phoenix",
+  "year": 2007,
+  "rating": 3.5,
+  "tmdb": 675
+ },
+ {
+  "title": "Harry Potter and the Half-Blood Prince",
+  "year": 2009,
+  "rating": 2,
+  "tmdb": 767
+ },
+ {
+  "title": "Get Out",
+  "year": 2017,
+  "rating": 4,
+  "tmdb": 419430
+ },
+ {
+  "title": "Hereditary",
+  "year": 2018,
+  "rating": 4,
+  "tmdb": 493922
+ },
+ {
+  "title": "No Country for Old Men",
+  "year": 2007,
+  "rating": 4.5,
+  "tmdb": 6977
+ },
+ {
+  "title": "Chinatown",
+  "year": 1974,
+  "rating": 4.5,
+  "tmdb": 829
+ },
+ {
+  "title": "Inglourious Basterds",
+  "year": 2009,
+  "rating": 4.5,
+  "tmdb": 16869
+ },
+ {
+  "title": "Snatch",
+  "year": 2000,
+  "rating": 3.5,
+  "tmdb": 107
+ },
+ {
+  "title": "Fargo",
+  "year": 1996,
+  "rating": 3.5,
+  "tmdb": 275
+ },
+ {
+  "title": "Three Billboards Outside Ebbing, Missouri",
+  "year": 2017,
+  "rating": 3.5,
+  "tmdb": 359940
+ },
+ {
+  "title": "Dog Day Afternoon",
+  "year": 1975,
+  "rating": 4,
+  "tmdb": 968
+ },
+ {
+  "title": "Heat",
+  "year": 1995,
+  "rating": 4,
+  "tmdb": 949
+ },
+ {
+  "title": "L.A. Confidential",
+  "year": 1997,
+  "rating": 5,
+  "tmdb": 2118
+ },
+ {
+  "title": "Another Round",
+  "year": 2020,
+  "rating": 3.5,
+  "tmdb": 580175
+ },
+ {
+  "title": "Nightcrawler",
+  "year": 2014,
+  "rating": 4,
+  "tmdb": 242582
+ },
+ {
+  "title": "American Psycho",
+  "year": 2000,
+  "rating": 3.5,
+  "tmdb": 1359
+ },
+ {
+  "title": "Shaun of the Dead",
+  "year": 2004,
+  "rating": 4.5,
+  "tmdb": 747
+ },
+ {
+  "title": "Léon: The Professional",
+  "year": 1994,
+  "rating": 2.5,
+  "tmdb": 101
+ },
+ {
+  "title": "Arrival",
+  "year": 2016,
+  "rating": 4.5,
+  "tmdb": 329865
+ },
+ {
+  "title": "1917",
+  "year": 2019,
+  "rating": 3.5,
+  "tmdb": 530915
+ },
+ {
+  "title": "The Dark Knight Rises",
+  "year": 2012,
+  "rating": 3.5,
+  "tmdb": 49026
+ },
+ {
+  "title": "Dunkirk",
+  "year": 2017,
+  "rating": 4,
+  "tmdb": 374720
+ },
+ {
+  "title": "12 Angry Men",
+  "year": 1957,
+  "rating": 4.5,
+  "tmdb": 389
+ },
+ {
+  "title": "Forrest Gump",
+  "year": 1994,
+  "rating": 3.5,
+  "tmdb": 13
+ },
+ {
+  "title": "The Silence of the Lambs",
+  "year": 1991,
+  "rating": 5,
+  "tmdb": 274
+ },
+ {
+  "title": "The Lion King",
+  "year": 1994,
+  "rating": 4,
+  "tmdb": 8587
+ },
+ {
+  "title": "Whiplash",
+  "year": 2014,
+  "rating": 4,
+  "tmdb": 244786
+ },
+ {
+  "title": "The Usual Suspects",
+  "year": 1995,
+  "rating": 4,
+  "tmdb": 629
+ },
+ {
+  "title": "Dune: Part Two",
+  "year": 2024,
+  "rating": 4,
+  "tmdb": 0
+ },
+ {
+  "title": "Dune",
+  "year": 2021,
+  "rating": 3,
+  "tmdb": 438631
+ },
+ {
+  "title": "Sicario",
+  "year": 2015,
+  "rating": 4,
+  "tmdb": 273481
+ },
+ {
+  "title": "Spider-Man: Into the Spider-Verse",
+  "year": 2018,
+  "rating": 3,
+  "tmdb": 324857
+ },
+ {
+  "title": "The Wolf of Wall Street",
+  "year": 2013,
+  "rating": 5,
+  "tmdb": 106646
+ },
+ {
+  "title": "Shutter Island",
+  "year": 2010,
+  "rating": 3.5,
+  "tmdb": 11324
+ },
+ {
+  "title": "Taxi Driver",
+  "year": 1976,
+  "rating": 4,
+  "tmdb": 103
+ },
+ {
+  "title": "Raging Bull",
+  "year": 1980,
+  "rating": 3.5,
+  "tmdb": 1578
+ },
+ {
+  "title": "The King of Comedy",
+  "year": 1982,
+  "rating": 4.5,
+  "tmdb": 262
+ },
+ {
+  "title": "Gangs of New York",
+  "year": 2002,
+  "rating": 3,
+  "tmdb": 3131
+ },
+ {
+  "title": "The Truman Show",
+  "year": 1998,
+  "rating": 3.5,
+  "tmdb": 37165
+ },
+ {
+  "title": "Logan",
+  "year": 2017,
+  "rating": 3.5,
+  "tmdb": 263115
+ },
+ {
+  "title": "Casino Royale",
+  "year": 2006,
+  "rating": 3,
+  "tmdb": 36557
+ },
+ {
+  "title": "Once Upon a Time... in Hollywood",
+  "year": 2019,
+  "rating": 4,
+  "tmdb": 466272
+ },
+ {
+  "title": "Hot Fuzz",
+  "year": 2007,
+  "rating": 4,
+  "tmdb": 4638
+ },
+ {
+  "title": "Anchorman: The Legend of Ron Burgundy",
+  "year": 2004,
+  "rating": 2,
+  "tmdb": 8699
+ },
+ {
+  "title": "28 Days Later",
+  "year": 2002,
+  "rating": 4,
+  "tmdb": 170
+ },
+ {
+  "title": "Gladiator II",
+  "year": 2024,
+  "rating": 1.5,
+  "tmdb": 0
+ },
+ {
+  "title": "Uncut Gems",
+  "year": 2019,
+  "rating": 3.5,
+  "tmdb": 473033
+ },
+ {
+  "title": "El Camino: A Breaking Bad Movie",
+  "year": 2019,
+  "rating": 3,
+  "tmdb": 559969
+ },
+ {
+  "title": "Nobody",
+  "year": 2021,
+  "rating": 3,
+  "tmdb": 615457
+ },
+ {
+  "title": "The Disaster Artist",
+  "year": 2017,
+  "rating": 3.5,
+  "tmdb": 371638
+ },
+ {
+  "title": "Skyfall",
+  "year": 2012,
+  "rating": 3,
+  "tmdb": 37724
+ },
+ {
+  "title": "X-Men: Days of Future Past",
+  "year": 2014,
+  "rating": 4,
+  "tmdb": 127585
+ },
+ {
+  "title": "Blue Velvet",
+  "year": 1986,
+  "rating": 3.5,
+  "tmdb": 793
+ },
+ {
+  "title": "Requiem for a Dream",
+  "year": 2000,
+  "rating": 4.5,
+  "tmdb": 641
+ },
+ {
+  "title": "The Mist",
+  "year": 2007,
+  "rating": 3,
+  "tmdb": 5876
+ },
+ {
+  "title": "A Clockwork Orange",
+  "year": 1971,
+  "rating": 2.5,
+  "tmdb": 185
+ },
+ {
+  "title": "Flickering Lights",
+  "year": 2000,
+  "rating": 4,
+  "tmdb": 10180
+ },
+ {
+  "title": "Adam's Apples",
+  "year": 2005,
+  "rating": 3.5,
+  "tmdb": 1023
+ },
+ {
+  "title": "Riders of Justice",
+  "year": 2020,
+  "rating": 3.5,
+  "tmdb": 663870
+ },
+ {
+  "title": "Gran Torino",
+  "year": 2008,
+  "rating": 3,
+  "tmdb": 13223
+ },
+ {
+  "title": "Sunset Boulevard",
+  "year": 1950,
+  "rating": 4,
+  "tmdb": 599
+ },
+ {
+  "title": "Oldboy",
+  "year": 2003,
+  "rating": 3.5,
+  "tmdb": 670
+ },
+ {
+  "title": "Apocalypse Now",
+  "year": 1979,
+  "rating": 5,
+  "tmdb": 28
+ },
+ {
+  "title": "Casino",
+  "year": 1995,
+  "rating": 5,
+  "tmdb": 524
+ },
+ {
+  "title": "City of God",
+  "year": 2002,
+  "rating": 4,
+  "tmdb": 598
+ },
+ {
+  "title": "The Conversation",
+  "year": 1974,
+  "rating": 4,
+  "tmdb": 592
+ },
+ {
+  "title": "Blade Runner",
+  "year": 1982,
+  "rating": 4.5,
+  "tmdb": 78
+ },
+ {
+  "title": "The Revenant",
+  "year": 2015,
+  "rating": 3.5,
+  "tmdb": 281957
+ },
+ {
+  "title": "Boogie Nights",
+  "year": 1997,
+  "rating": 4.5,
+  "tmdb": 4995
+ },
+ {
+  "title": "Carlito's Way",
+  "year": 1993,
+  "rating": 4,
+  "tmdb": 6075
+ },
+ {
+  "title": "Network",
+  "year": 1976,
+  "rating": 4.5,
+  "tmdb": 10774
+ },
+ {
+  "title": "Cure",
+  "year": 1997,
+  "rating": 4.5,
+  "tmdb": 36095
+ },
+ {
+  "title": "The Witch",
+  "year": 2015,
+  "rating": 3,
+  "tmdb": 310131
+ },
+ {
+  "title": "Parasite",
+  "year": 2019,
+  "rating": 5,
+  "tmdb": 496243
+ },
+ {
+  "title": "Memories of Murder",
+  "year": 2003,
+  "rating": 3,
+  "tmdb": 11423
+ },
+ {
+  "title": "The Green Mile",
+  "year": 1999,
+  "rating": 3.5,
+  "tmdb": 497
+ },
+ {
+  "title": "Argo",
+  "year": 2012,
+  "rating": 3,
+  "tmdb": 68734
+ },
+ {
+  "title": "Office Space",
+  "year": 1999,
+  "rating": 3,
+  "tmdb": 1542
+ },
+ {
+  "title": "Everything Everywhere All at Once",
+  "year": 2022,
+  "rating": 4,
+  "tmdb": 545611
+ },
+ {
+  "title": "Children of Men",
+  "year": 2006,
+  "rating": 5,
+  "tmdb": 9693
+ },
+ {
+  "title": "Scott Pilgrim vs. the World",
+  "year": 2010,
+  "rating": 3,
+  "tmdb": 22538
+ },
+ {
+  "title": "Shrek",
+  "year": 2001,
+  "rating": 3.5,
+  "tmdb": 808
+ },
+ {
+  "title": "The Hangover",
+  "year": 2009,
+  "rating": 2.5,
+  "tmdb": 18785
+ },
+ {
+  "title": "Die Hard",
+  "year": 1988,
+  "rating": 3.5,
+  "tmdb": 562
+ },
+ {
+  "title": "The Lighthouse",
+  "year": 2019,
+  "rating": 4,
+  "tmdb": 503919
+ },
+ {
+  "title": "Incendies",
+  "year": 2010,
+  "rating": 4,
+  "tmdb": 46738
+ },
+ {
+  "title": "Schindler's List",
+  "year": 1993,
+  "rating": 4,
+  "tmdb": 424
+ },
+ {
+  "title": "The Father",
+  "year": 2020,
+  "rating": 5,
+  "tmdb": 600354
+ },
+ {
+  "title": "The Northman",
+  "year": 2022,
+  "rating": 4,
+  "tmdb": 639933
+ },
+ {
+  "title": "Good Time",
+  "year": 2017,
+  "rating": 3.5,
+  "tmdb": 429200
+ },
+ {
+  "title": "Sorcerer",
+  "year": 1977,
+  "rating": 4,
+  "tmdb": 38985
+ },
+ {
+  "title": "Blood Simple",
+  "year": 1984,
+  "rating": 4,
+  "tmdb": 11368
+ },
+ {
+  "title": "Rashomon",
+  "year": 1950,
+  "rating": 3,
+  "tmdb": 548
+ },
+ {
+  "title": "The Wrestler",
+  "year": 2008,
+  "rating": 5,
+  "tmdb": 12163
+ },
+ {
+  "title": "Black Swan",
+  "year": 2010,
+  "rating": 4.5,
+  "tmdb": 44214
+ },
+ {
+  "title": "The Fountain",
+  "year": 2006,
+  "rating": 4,
+  "tmdb": 1381
+ },
+ {
+  "title": "Eternal Sunshine of the Spotless Mind",
+  "year": 2004,
+  "rating": 4.5,
+  "tmdb": 38
+ },
+ {
+  "title": "Perfect Blue",
+  "year": 1997,
+  "rating": 4,
+  "tmdb": 10494
+ },
+ {
+  "title": "Blow Out",
+  "year": 1981,
+  "rating": 3.5,
+  "tmdb": 11644
+ },
+ {
+  "title": "Miller's Crossing",
+  "year": 1990,
+  "rating": 2.5,
+  "tmdb": 379
+ },
+ {
+  "title": "Brazil",
+  "year": 1985,
+  "rating": 4,
+  "tmdb": 68
+ },
+ {
+  "title": "High and Low",
+  "year": 1963,
+  "rating": 4,
+  "tmdb": 12493
+ },
+ {
+  "title": "The French Connection",
+  "year": 1971,
+  "rating": 3.5,
+  "tmdb": 1051
+ },
+ {
+  "title": "Unforgiven",
+  "year": 1992,
+  "rating": 4.5,
+  "tmdb": 33
+ },
+ {
+  "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+  "year": 1964,
+  "rating": 2,
+  "tmdb": 935
+ },
+ {
+  "title": "Harakiri",
+  "year": 1962,
+  "rating": 4.5,
+  "tmdb": 14537
+ },
+ {
+  "title": "Seven Samurai",
+  "year": 1954,
+  "rating": 3,
+  "tmdb": 346
+ },
+ {
+  "title": "Ran",
+  "year": 1985,
+  "rating": 5,
+  "tmdb": 11645
+ },
+ {
+  "title": "La Haine",
+  "year": 1995,
+  "rating": 3.5,
+  "tmdb": 406
+ },
+ {
+  "title": "Come and See",
+  "year": 1985,
+  "rating": 4.5,
+  "tmdb": 25237
+ },
+ {
+  "title": "Persona",
+  "year": 1966,
+  "rating": 2.5,
+  "tmdb": 797
+ },
+ {
+  "title": "Le Trou",
+  "year": 1960,
+  "rating": 5,
+  "tmdb": 29259
+ },
+ {
+  "title": "Ikiru",
+  "year": 1952,
+  "rating": 4,
+  "tmdb": 3782
+ },
+ {
+  "title": "The Good, the Bad and the Ugly",
+  "year": 1966,
+  "rating": 4.5,
+  "tmdb": 429
+ },
+ {
+  "title": "The Handmaiden",
+  "year": 2016,
+  "rating": 4,
+  "tmdb": 290098
+ },
+ {
+  "title": "The Pianist",
+  "year": 2002,
+  "rating": 4.5,
+  "tmdb": 423
+ },
+ {
+  "title": "All About Eve",
+  "year": 1950,
+  "rating": 4.5,
+  "tmdb": 705
+ },
+ {
+  "title": "Good Will Hunting",
+  "year": 1997,
+  "rating": 3,
+  "tmdb": 489
+ },
+ {
+  "title": "Psycho",
+  "year": 1960,
+  "rating": 4,
+  "tmdb": 539
+ },
+ {
+  "title": "The Celebration",
+  "year": 1998,
+  "rating": 4.5,
+  "tmdb": 309
+ },
+ {
+  "title": "Yojimbo",
+  "year": 1961,
+  "rating": 4,
+  "tmdb": 11878
+ },
+ {
+  "title": "The Trial",
+  "year": 1962,
+  "rating": 1,
+  "tmdb": 3009
+ },
+ {
+  "title": "Vertigo",
+  "year": 1958,
+  "rating": 3.5,
+  "tmdb": 426
+ },
+ {
+  "title": "On the Waterfront",
+  "year": 1954,
+  "rating": 4,
+  "tmdb": 654
+ },
+ {
+  "title": "Thief",
+  "year": 1981,
+  "rating": 4,
+  "tmdb": 11524
+ },
+ {
+  "title": "A Bronx Tale",
+  "year": 1993,
+  "rating": 3.5,
+  "tmdb": 1607
+ },
+ {
+  "title": "The Insider",
+  "year": 1999,
+  "rating": 3,
+  "tmdb": 9008
+ },
+ {
+  "title": "Ghost Dog: The Way of the Samurai",
+  "year": 1999,
+  "rating": 3,
+  "tmdb": 4816
+ },
+ {
+  "title": "The Hustler",
+  "year": 1961,
+  "rating": 3.5,
+  "tmdb": 990
+ },
+ {
+  "title": "Barton Fink",
+  "year": 1991,
+  "rating": 4,
+  "tmdb": 290
+ },
+ {
+  "title": "Midnight Cowboy",
+  "year": 1969,
+  "rating": 4.5,
+  "tmdb": 3116
+ },
+ {
+  "title": "Shrek 2",
+  "year": 2004,
+  "rating": 3.5,
+  "tmdb": 809
+ },
+ {
+  "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+  "year": 2003,
+  "rating": 3.5,
+  "tmdb": 22
+ },
+ {
+  "title": "Aftersun",
+  "year": 2022,
+  "rating": 3.5,
+  "tmdb": 965150
+ },
+ {
+  "title": "Eyes Wide Shut",
+  "year": 1999,
+  "rating": 4.5,
+  "tmdb": 345
+ },
+ {
+  "title": "2001: A Space Odyssey",
+  "year": 1968,
+  "rating": 3.5,
+  "tmdb": 62
+ },
+ {
+  "title": "The Grand Budapest Hotel",
+  "year": 2014,
+  "rating": 5,
+  "tmdb": 120467
+ },
+ {
+  "title": "Full Metal Jacket",
+  "year": 1987,
+  "rating": 3.5,
+  "tmdb": 600
+ },
+ {
+  "title": "Her",
+  "year": 2013,
+  "rating": 3.5,
+  "tmdb": 152601
+ },
+ {
+  "title": "Back to the Future",
+  "year": 1985,
+  "rating": 4,
+  "tmdb": 105
+ },
+ {
+  "title": "Mad Max: Fury Road",
+  "year": 2015,
+  "rating": 4.5,
+  "tmdb": 76341
+ },
+ {
+  "title": "American Beauty",
+  "year": 1999,
+  "rating": 3.5,
+  "tmdb": 14
+ },
+ {
+  "title": "Sweet Smell of Success",
+  "year": 1957,
+  "rating": 3.5,
+  "tmdb": 976
+ },
+ {
+  "title": "The Exorcist",
+  "year": 1973,
+  "rating": 4.5,
+  "tmdb": 9552
+ },
+ {
+  "title": "Being John Malkovich",
+  "year": 1999,
+  "rating": 3,
+  "tmdb": 492
+ },
+ {
+  "title": "Touch of Evil",
+  "year": 1958,
+  "rating": 4,
+  "tmdb": 1480
+ },
+ {
+  "title": "The Long Goodbye",
+  "year": 1973,
+  "rating": 2,
+  "tmdb": 1847
+ },
+ {
+  "title": "Rear Window",
+  "year": 1954,
+  "rating": 4,
+  "tmdb": 567
+ },
+ {
+  "title": "Citizen Kane",
+  "year": 1941,
+  "rating": 5,
+  "tmdb": 15
+ },
+ {
+  "title": "The Third Man",
+  "year": 1949,
+  "rating": 3,
+  "tmdb": 1092
+ },
+ {
+  "title": "Paprika",
+  "year": 2006,
+  "rating": 4.5,
+  "tmdb": 4977
+ },
+ {
+  "title": "Adaptation.",
+  "year": 2002,
+  "rating": 4,
+  "tmdb": 2757
+ },
+ {
+  "title": "After Hours",
+  "year": 1985,
+  "rating": 4,
+  "tmdb": 10843
+ },
+ {
+  "title": "Strangers on a Train",
+  "year": 1951,
+  "rating": 2.5,
+  "tmdb": 845
+ },
+ {
+  "title": "Magnolia",
+  "year": 1999,
+  "rating": 4.5,
+  "tmdb": 334
+ },
+ {
+  "title": "The Master",
+  "year": 2012,
+  "rating": 3.5,
+  "tmdb": 68722
+ },
+ {
+  "title": "Birdman or (The Unexpected Virtue of Ignorance)",
+  "year": 2014,
+  "rating": 4,
+  "tmdb": 194662
+ },
+ {
+  "title": "Fallen Angels",
+  "year": 1995,
+  "rating": 3.5,
+  "tmdb": 11220
+ },
+ {
+  "title": "Chungking Express",
+  "year": 1994,
+  "rating": 4.5,
+  "tmdb": 11104
+ },
+ {
+  "title": "Wild Tales",
+  "year": 2014,
+  "rating": 4,
+  "tmdb": 265195
+ },
+ {
+  "title": "The Secret in Their Eyes",
+  "year": 2009,
+  "rating": 3.5,
+  "tmdb": 25376
+ },
+ {
+  "title": "The Hunt",
+  "year": 2012,
+  "rating": 5,
+  "tmdb": 103663
+ },
+ {
+  "title": "Training Day",
+  "year": 2001,
+  "rating": 4,
+  "tmdb": 2034
+ },
+ {
+  "title": "Who's Afraid of Virginia Woolf?",
+  "year": 1966,
+  "rating": 3.5,
+  "tmdb": 396
+ },
+ {
+  "title": "Le Samouraï",
+  "year": 1967,
+  "rating": 3.5,
+  "tmdb": 5511
+ },
+ {
+  "title": "Kill Bill: Vol. 2",
+  "year": 2004,
+  "rating": 3.5,
+  "tmdb": 393
+ },
+ {
+  "title": "Mother",
+  "year": 2009,
+  "rating": 4.5,
+  "tmdb": 30018
+ },
+ {
+  "title": "Edge of Tomorrow",
+  "year": 2014,
+  "rating": 4,
+  "tmdb": 137113
+ },
+ {
+  "title": "Witness for the Prosecution",
+  "year": 1957,
+  "rating": 4,
+  "tmdb": 37257
+ },
+ {
+  "title": "The Apartment",
+  "year": 1960,
+  "rating": 2,
+  "tmdb": 284
+ },
+ {
+  "title": "In Bruges",
+  "year": 2008,
+  "rating": 3.5,
+  "tmdb": 8321
+ },
+ {
+  "title": "What Ever Happened to Baby Jane?",
+  "year": 1962,
+  "rating": 3.5,
+  "tmdb": 10242
+ },
+ {
+  "title": "To Kill a Mockingbird",
+  "year": 1962,
+  "rating": 3.5,
+  "tmdb": 595
+ },
+ {
+  "title": "The Night of the Hunter",
+  "year": 1955,
+  "rating": 4,
+  "tmdb": 3112
+ },
+ {
+  "title": "The Wicker Man",
+  "year": 1973,
+  "rating": 5,
+  "tmdb": 16307
+ },
+ {
+  "title": "The Lives of Others",
+  "year": 2006,
+  "rating": 4,
+  "tmdb": 582
+ },
+ {
+  "title": "The Battle of Algiers",
+  "year": 1966,
+  "rating": 4,
+  "tmdb": 17295
+ },
+ {
+  "title": "Z",
+  "year": 1969,
+  "rating": 2,
+  "tmdb": 2721
+ },
+ {
+  "title": "The Vanishing",
+  "year": 1988,
+  "rating": 4.5,
+  "tmdb": 8740
+ },
+ {
+  "title": "Throne of Blood",
+  "year": 1957,
+  "rating": 3.5,
+  "tmdb": 3777
+ },
+ {
+  "title": "The Wailing",
+  "year": 2016,
+  "rating": 4.5,
+  "tmdb": 293670
+ },
+ {
+  "title": "The Innocents",
+  "year": 1961,
+  "rating": 4,
+  "tmdb": 16372
+ },
+ {
+  "title": "Y Tu Mamá También",
+  "year": 2001,
+  "rating": 4,
+  "tmdb": 1391
+ },
+ {
+  "title": "The Raid",
+  "year": 2011,
+  "rating": 2,
+  "tmdb": 94329
+ },
+ {
+  "title": "All the President's Men",
+  "year": 1976,
+  "rating": 2.5,
+  "tmdb": 891
+ },
+ {
+  "title": "The Elephant Man",
+  "year": 1980,
+  "rating": 4,
+  "tmdb": 1955
+ },
+ {
+  "title": "Midsommar",
+  "year": 2019,
+  "rating": 4,
+  "tmdb": 530385
+ },
+ {
+  "title": "A Separation",
+  "year": 2011,
+  "rating": 4.5,
+  "tmdb": 60243
+ },
+ {
+  "title": "Mulan",
+  "year": 1998,
+  "rating": 3.5,
+  "tmdb": 10674
+ },
+ {
+  "title": "The 400 Blows",
+  "year": 1959,
+  "rating": 3,
+  "tmdb": 147
+ },
+ {
+  "title": "The Social Network",
+  "year": 2010,
+  "rating": 4,
+  "tmdb": 37799
+ },
+ {
+  "title": "Rosemary's Baby",
+  "year": 1968,
+  "rating": 4.5,
+  "tmdb": 805
+ },
+ {
+  "title": "Amadeus",
+  "year": 1984,
+  "rating": 3.5,
+  "tmdb": 279
+ },
+ {
+  "title": "Anatomy of a Fall",
+  "year": 2023,
+  "rating": 4,
+  "tmdb": 915935
+ },
+ {
+  "title": "Knives Out",
+  "year": 2019,
+  "rating": 2.5,
+  "tmdb": 546554
+ },
+ {
+  "title": "Synecdoche, New York",
+  "year": 2008,
+  "rating": 4,
+  "tmdb": 4960
+ },
+ {
+  "title": "Barry Lyndon",
+  "year": 1975,
+  "rating": 4,
+  "tmdb": 3175
+ },
+ {
+  "title": "Dogville",
+  "year": 2003,
+  "rating": 2.5,
+  "tmdb": 553
+ },
+ {
+  "title": "A Few Good Men",
+  "year": 1992,
+  "rating": 4,
+  "tmdb": 881
+ },
+ {
+  "title": "Sound of Metal",
+  "year": 2019,
+  "rating": 4.5,
+  "tmdb": 502033
+ },
+ {
+  "title": "Onibaba",
+  "year": 1964,
+  "rating": 2.5,
+  "tmdb": 3763
+ },
+ {
+  "title": "Suspiria",
+  "year": 1977,
+  "rating": 4,
+  "tmdb": 11906
+ },
+ {
+  "title": "Diabolique",
+  "year": 1955,
+  "rating": 3.5,
+  "tmdb": 827
+ },
+ {
+  "title": "In a Lonely Place",
+  "year": 1950,
+  "rating": 3.5,
+  "tmdb": 17057
+ },
+ {
+  "title": "Shoplifters",
+  "year": 2018,
+  "rating": 4.5,
+  "tmdb": 505192
+ },
+ {
+  "title": "Nine Queens",
+  "year": 2000,
+  "rating": 5,
+  "tmdb": 18079
+ },
+ {
+  "title": "Kwaidan",
+  "year": 1964,
+  "rating": 4,
+  "tmdb": 30959
+ },
+ {
+  "title": "The Sting",
+  "year": 1973,
+  "rating": 3,
+  "tmdb": 9277
+ },
+ {
+  "title": "Burning",
+  "year": 2018,
+  "rating": 4,
+  "tmdb": 491584
+ },
+ {
+  "title": "Decision to Leave",
+  "year": 2022,
+  "rating": 3,
+  "tmdb": 705996
+ },
+ {
+  "title": "Phantom Thread",
+  "year": 2017,
+  "rating": 4,
+  "tmdb": 400617
+ },
+ {
+  "title": "Monster",
+  "year": 2023,
+  "rating": 3.5,
+  "tmdb": 1050035
+ },
+ {
+  "title": "Wild at Heart",
+  "year": 1990,
+  "rating": 3,
+  "tmdb": 483
+ },
+ {
+  "title": "Sing Sing",
+  "year": 2023,
+  "rating": 2.5,
+  "tmdb": 0
+ },
+ {
+  "title": "Pan's Labyrinth",
+  "year": 2006,
+  "rating": 4.5,
+  "tmdb": 1417
+ },
+ {
+  "title": "Stalker",
+  "year": 1979,
+  "rating": 3,
+  "tmdb": 1398
+ },
+ {
+  "title": "The Sixth Sense",
+  "year": 1999,
+  "rating": 3,
+  "tmdb": 745
+ },
+ {
+  "title": "Weapons",
+  "year": 2025,
+  "rating": 3.5,
+  "tmdb": 0
+ },
+ {
+  "title": "Paris, Texas",
+  "year": 1984,
+  "rating": 4,
+  "tmdb": 655
+ },
+ {
+  "title": "Infernal Affairs",
+  "year": 2002,
+  "rating": 4.5,
+  "tmdb": 10775
+ },
+ {
+  "title": "Once Upon a Time in America",
+  "year": 1984,
+  "rating": 3,
+  "tmdb": 311
+ },
+ {
+  "title": "Double Indemnity",
+  "year": 1944,
+  "rating": 4.5,
+  "tmdb": 996
+ },
+ {
+  "title": "Rififi",
+  "year": 1955,
+  "rating": 3.5,
+  "tmdb": 934
+ },
+ {
+  "title": "Das Boot",
+  "year": 1981,
+  "rating": 5,
+  "tmdb": 387
+ },
+ {
+  "title": "The Taking of Pelham One Two Three",
+  "year": 1974,
+  "rating": 4,
+  "tmdb": 8333
+ },
+ {
+  "title": "The Count of Monte Cristo",
+  "year": 2024,
+  "rating": 4,
+  "tmdb": 0
+ },
+ {
+  "title": "The Chaser",
+  "year": 2008,
+  "rating": 3,
+  "tmdb": 13855
+ },
+ {
+  "title": "Sinners",
+  "year": 2025,
+  "rating": 2.5,
+  "tmdb": 0
+ },
+ {
+  "title": "The Machinist",
+  "year": 2004,
+  "rating": 4.5,
+  "tmdb": 4553
+ },
+ {
+  "title": "Mean Streets",
+  "year": 1973,
+  "rating": 3.5,
+  "tmdb": 203
+ },
+ {
+  "title": "Donnie Brasco",
+  "year": 1997,
+  "rating": 4,
+  "tmdb": 9366
+ },
+ {
+  "title": "One Battle After Another",
+  "year": 2025,
+  "rating": 4.5,
+  "tmdb": 0
+ },
+ {
+  "title": "Drive",
+  "year": 2011,
+  "rating": 3.5,
+  "tmdb": 64690
+ },
+ {
+  "title": "Jackie Brown",
+  "year": 1997,
+  "rating": 4.5,
+  "tmdb": 184
+ },
+ {
+  "title": "Jurassic Park",
+  "year": 1993,
+  "rating": 3.5,
+  "tmdb": 329
+ },
+ {
+  "title": "The Terminator",
+  "year": 1984,
+  "rating": 4,
+  "tmdb": 218
+ },
+ {
+  "title": "Bird Box",
+  "year": 2018,
+  "rating": 1.5,
+  "tmdb": 405774
+ },
+ {
+  "title": "The One and Only",
+  "year": 1999,
+  "rating": 2.5,
+  "tmdb": 18908
+ },
+ {
+  "title": "Terminator 2: Judgment Day",
+  "year": 1991,
+  "rating": 4.5,
+  "tmdb": 280
+ },
+ {
+  "title": "True Romance",
+  "year": 1993,
+  "rating": 5,
+  "tmdb": 319
+ },
+ {
+  "title": "Killers of the Flower Moon",
+  "year": 2023,
+  "rating": 2,
+  "tmdb": 0
+ },
+ {
+  "title": "Misery",
+  "year": 1990,
+  "rating": 4.5,
+  "tmdb": 1700
+ },
+ {
+  "title": "Primal Fear",
+  "year": 1996,
+  "rating": 4,
+  "tmdb": 1592
+ },
+ {
+  "title": "Spotlight",
+  "year": 2015,
+  "rating": 3.5,
+  "tmdb": 314365
+ },
+ {
+  "title": "Catch Me If You Can",
+  "year": 2002,
+  "rating": 3,
+  "tmdb": 640
+ },
+ {
+  "title": "Bullet Train",
+  "year": 2022,
+  "rating": 3,
+  "tmdb": 718930
+ },
+ {
+  "title": "Twelve Monkeys",
+  "year": 1995,
+  "rating": 4,
+  "tmdb": 63
+ },
+ {
+  "title": "Do the Right Thing",
+  "year": 1989,
+  "rating": 4,
+  "tmdb": 925
+ },
+ {
+  "title": "Serpico",
+  "year": 1973,
+  "rating": 3.5,
+  "tmdb": 9040
+ },
+ {
+  "title": "Cool Hand Luke",
+  "year": 1967,
+  "rating": 3.5,
+  "tmdb": 903
+ },
+ {
+  "title": "Donnie Darko",
+  "year": 2001,
+  "rating": 4,
+  "tmdb": 141
+ },
+ {
+  "title": "Mystic River",
+  "year": 2003,
+  "rating": 4,
+  "tmdb": 322
+ },
+ {
+  "title": "The Green Knight",
+  "year": 2021,
+  "rating": 3.5,
+  "tmdb": 559907
+ },
+ {
+  "title": "Manchester by the Sea",
+  "year": 2016,
+  "rating": 4,
+  "tmdb": 334541
+ },
+ {
+  "title": "Ghostbusters",
+  "year": 1984,
+  "rating": 3.5,
+  "tmdb": 620
+ },
+ {
+  "title": "Yi Yi",
+  "year": 2000,
+  "rating": 1,
+  "tmdb": 25538
+ },
+ {
+  "title": "The Deer Hunter",
+  "year": 1978,
+  "rating": 4,
+  "tmdb": 11778
+ },
+ {
+  "title": "The Worst Person in the World",
+  "year": 2021,
+  "rating": 4.5,
+  "tmdb": 660120
+ },
+ {
+  "title": "The Thin Red Line",
+  "year": 1998,
+  "rating": 4,
+  "tmdb": 8741
+ },
+ {
+  "title": "Portrait of a Lady on Fire",
+  "year": 2019,
+  "rating": 2.5,
+  "tmdb": 531428
+ },
+ {
+  "title": "In the Name of the Father",
+  "year": 1993,
+  "rating": 4.5,
+  "tmdb": 7984
+ },
+ {
+  "title": "The Hunger Games",
+  "year": 2012,
+  "rating": 3,
+  "tmdb": 70160
+ },
+ {
+  "title": "Avatar",
+  "year": 2009,
+  "rating": 2.5,
+  "tmdb": 19995
+ },
+ {
+  "title": "Casablanca",
+  "year": 1942,
+  "rating": 4,
+  "tmdb": 289
+ },
+ {
+  "title": "In the Heat of the Night",
+  "year": 1967,
+  "rating": 2.5,
+  "tmdb": 10633
+ },
+ {
+  "title": "Guardians of the Galaxy",
+  "year": 2014,
+  "rating": 3.5,
+  "tmdb": 118340
+ },
+ {
+  "title": "Airplane!",
+  "year": 1980,
+  "rating": 4,
+  "tmdb": 813
+ },
+ {
+  "title": "A Streetcar Named Desire",
+  "year": 1951,
+  "rating": 3.5,
+  "tmdb": 702
+ },
+ {
+  "title": "Hard Boiled",
+  "year": 1992,
+  "rating": 3.5,
+  "tmdb": 11782
+ },
+ {
+  "title": "Anatomy of a Murder",
+  "year": 1959,
+  "rating": 4.5,
+  "tmdb": 93
+ },
+ {
+  "title": "Paths of Glory",
+  "year": 1957,
+  "rating": 4.5,
+  "tmdb": 975
+ },
+ {
+  "title": "Manhunter",
+  "year": 1986,
+  "rating": 3.5,
+  "tmdb": 11454
+ },
+ {
+  "title": "Jaws",
+  "year": 1975,
+  "rating": 3.5,
+  "tmdb": 578
+ },
+ {
+  "title": "The Killing",
+  "year": 1956,
+  "rating": 3.5,
+  "tmdb": 247
+ },
+ {
+  "title": "The World's End",
+  "year": 2013,
+  "rating": 3.5,
+  "tmdb": 107985
+ },
+ {
+  "title": "The Wild Bunch",
+  "year": 1969,
+  "rating": 3,
+  "tmdb": 576
+ },
+ {
+  "title": "North by Northwest",
+  "year": 1959,
+  "rating": 3.5,
+  "tmdb": 213
+ },
+ {
+  "title": "To Live and Die in L.A.",
+  "year": 1985,
+  "rating": 4.5,
+  "tmdb": 9846
+ },
+ {
+  "title": "Eastern Promises",
+  "year": 2007,
+  "rating": 3,
+  "tmdb": 2252
+ },
+ {
+  "title": "Videodrome",
+  "year": 1983,
+  "rating": 4.5,
+  "tmdb": 837
+ },
+ {
+  "title": "Dark City",
+  "year": 1998,
+  "rating": 4.5,
+  "tmdb": 2666
+ },
+ {
+  "title": "Fail Safe",
+  "year": 1964,
+  "rating": 2.5,
+  "tmdb": 502
+ },
+ {
+  "title": "Strange Days",
+  "year": 1995,
+  "rating": 4,
+  "tmdb": 281
+ },
+ {
+  "title": "Punch-Drunk Love",
+  "year": 2002,
+  "rating": 4,
+  "tmdb": 8051
+ },
+ {
+  "title": "The Fly",
+  "year": 1986,
+  "rating": 4,
+  "tmdb": 9426
+ },
+ {
+  "title": "American Gangster",
+  "year": 2007,
+  "rating": 4,
+  "tmdb": 4982
+ },
+ {
+  "title": "Boyz n the Hood",
+  "year": 1991,
+  "rating": 3.5,
+  "tmdb": 650
+ },
+ {
+  "title": "The Verdict",
+  "year": 1982,
+  "rating": 4.5,
+  "tmdb": 24226
+ },
+ {
+  "title": "Moonrise Kingdom",
+  "year": 2012,
+  "rating": 3.5,
+  "tmdb": 83666
+ },
+ {
+  "title": "A Taxi Driver",
+  "year": 2017,
+  "rating": 4,
+  "tmdb": 437068
+ },
+ {
+  "title": "Team America: World Police",
+  "year": 2004,
+  "rating": 3.5,
+  "tmdb": 3989
+ },
+ {
+  "title": "Joint Security Area",
+  "year": 2000,
+  "rating": 3.5,
+  "tmdb": 2440
+ },
+ {
+  "title": "Dead Ringers",
+  "year": 1988,
+  "rating": 3,
+  "tmdb": 9540
+ },
+ {
+  "title": "Night of the Living Dead",
+  "year": 1968,
+  "rating": 4,
+  "tmdb": 10331
+ },
+ {
+  "title": "Home Alone 2: Lost in New York",
+  "year": 1992,
+  "rating": 3,
+  "tmdb": 772
+ },
+ {
+  "title": "My Left Foot: The Story of Christy Brown",
+  "year": 1989,
+  "rating": 2.5,
+  "tmdb": 10161
+ },
+ {
+  "title": "Crash",
+  "year": 1996,
+  "rating": 4,
+  "tmdb": 884
+ },
+ {
+  "title": "A Woman Under the Influence",
+  "year": 1974,
+  "rating": 4,
+  "tmdb": 29845
+ },
+ {
+  "title": "The Pawnbroker",
+  "year": 1964,
+  "rating": 3,
+  "tmdb": 20540
+ },
+ {
+  "title": "The Game",
+  "year": 1997,
+  "rating": 3.5,
+  "tmdb": 2649
+ },
+ {
+  "title": "The Tenant",
+  "year": 1976,
+  "rating": 3.5,
+  "tmdb": 11482
+ },
+ {
+  "title": "The Hill",
+  "year": 1965,
+  "rating": 3.5,
+  "tmdb": 24395
+ },
+ {
+  "title": "Invasion of the Body Snatchers",
+  "year": 1978,
+  "rating": 4.5,
+  "tmdb": 11850
+ },
+ {
+  "title": "The Duellists",
+  "year": 1977,
+  "rating": 3,
+  "tmdb": 19067
+ },
+ {
+  "title": "Annihilation",
+  "year": 2018,
+  "rating": 3.5,
+  "tmdb": 300668
+ },
+ {
+  "title": "Deep Red",
+  "year": 1975,
+  "rating": 4,
+  "tmdb": 20126
+ },
+ {
+  "title": "Star Wars: The Force Awakens",
+  "year": 2015,
+  "rating": 2.5,
+  "tmdb": 140607
+ },
+ {
+  "title": "Star Wars: The Last Jedi",
+  "year": 2017,
+  "rating": 2,
+  "tmdb": 181808
+ },
+ {
+  "title": "Star Wars: The Rise of Skywalker",
+  "year": 2019,
+  "rating": 1,
+  "tmdb": 181812
+ },
+ {
+  "title": "Star Wars",
+  "year": 1977,
+  "rating": 4,
+  "tmdb": 11
+ },
+ {
+  "title": "The Empire Strikes Back",
+  "year": 1980,
+  "rating": 4.5,
+  "tmdb": 1891
+ },
+ {
+  "title": "Return of the Jedi",
+  "year": 1983,
+  "rating": 3.5,
+  "tmdb": 1892
+ },
+ {
+  "title": "Dead Poets Society",
+  "year": 1989,
+  "rating": 2.5,
+  "tmdb": 207
+ },
+ {
+  "title": "28 Years Later",
+  "year": 2025,
+  "rating": 2.5,
+  "tmdb": 0
+ },
+ {
+  "title": "Solo: A Star Wars Story",
+  "year": 2018,
+  "rating": 2.5,
+  "tmdb": 348350
+ },
+ {
+  "title": "28 Years Later: The Bone Temple",
+  "year": 2026,
+  "rating": 3.5,
+  "tmdb": 0
+ },
+ {
+  "title": "Rocky",
+  "year": 1976,
+  "rating": 3.5,
+  "tmdb": 1366
+ },
+ {
+  "title": "Evil Dead II",
+  "year": 1987,
+  "rating": 1,
+  "tmdb": 765
+ },
+ {
+  "title": "The Martian",
+  "year": 2015,
+  "rating": 3.5,
+  "tmdb": 286217
+ },
+ {
+  "title": "Million Dollar Baby",
+  "year": 2004,
+  "rating": 4.5,
+  "tmdb": 70
+ },
+ {
+  "title": "Rebecca",
+  "year": 1940,
+  "rating": 3.5,
+  "tmdb": 223
+ },
+ {
+  "title": "Jacob's Ladder",
+  "year": 1990,
+  "rating": 4,
+  "tmdb": 2291
+ },
+ {
+  "title": "Poor Things",
+  "year": 2023,
+  "rating": 3.5,
+  "tmdb": 0
+ },
+ {
+  "title": "In the Mood for Love",
+  "year": 2000,
+  "rating": 4,
+  "tmdb": 843
+ },
+ {
+  "title": "Fantastic Beasts and Where to Find Them",
+  "year": 2016,
+  "rating": 3,
+  "tmdb": 259316
+ },
+ {
+  "title": "The Banshees of Inisherin",
+  "year": 2022,
+  "rating": 5,
+  "tmdb": 674324
+ },
+ {
+  "title": "Society of the Snow",
+  "year": 2023,
+  "rating": 4,
+  "tmdb": 0
+ },
+ {
+  "title": "I'm Still Here",
+  "year": 2024,
+  "rating": 4,
+  "tmdb": 0
+ },
+ {
+  "title": "The Irishman",
+  "year": 2019,
+  "rating": 4,
+  "tmdb": 398978
+ },
+ {
+  "title": "The Royal Tenenbaums",
+  "year": 2001,
+  "rating": 3,
+  "tmdb": 9428
+ },
+ {
+  "title": "Train Dreams",
+  "year": 2025,
+  "rating": 3.5,
+  "tmdb": 0
+ },
+ {
+  "title": "8½",
+  "year": 1963,
+  "rating": 1.5,
+  "tmdb": 422
+ },
+ {
+  "title": "Lady Snowblood",
+  "year": 1973,
+  "rating": 4,
+  "tmdb": 2487
+ },
+ {
+  "title": "Tokyo Story",
+  "year": 1953,
+  "rating": 3.5,
+  "tmdb": 18148
+ },
+ {
+  "title": "No Other Choice",
+  "year": 2025,
+  "rating": 4,
+  "tmdb": 0
+ },
+ {
+  "title": "Out of the Past",
+  "year": 1947,
+  "rating": 3,
+  "tmdb": 678
+ },
+ {
+  "title": "The Conformist",
+  "year": 1970,
+  "rating": 3.5,
+  "tmdb": 8416
+ },
+ {
+  "title": "When Harry Met Sally...",
+  "year": 1989,
+  "rating": 4,
+  "tmdb": 639
+ },
+ {
+  "title": "The Searchers",
+  "year": 1956,
+  "rating": 2.5,
+  "tmdb": 3114
+ },
+ {
+  "title": "Lawrence of Arabia",
+  "year": 1962,
+  "rating": 4,
+  "tmdb": 947
+ },
+ {
+  "title": "Klute",
+  "year": 1971,
+  "rating": 4.5,
+  "tmdb": 466
+ },
+ {
+  "title": "The Human Condition I: No Greater Love",
+  "year": 1959,
+  "rating": 4.5,
+  "tmdb": 31217
+ },
+ {
+  "title": "Repulsion",
+  "year": 1965,
+  "rating": 4,
+  "tmdb": 11481
+ },
+ {
+  "title": "The Human Condition II: Road to Eternity",
+  "year": 1959,
+  "rating": 4,
+  "tmdb": 34528
+ },
+ {
+  "title": "Don't Look Now",
+  "year": 1973,
+  "rating": 4.5,
+  "tmdb": 931
+ },
+ {
+  "title": "Three Colours: Red",
+  "year": 1994,
+  "rating": 5,
+  "tmdb": 110
+ },
+ {
+  "title": "The Human Condition III: A Soldier's Prayer",
+  "year": 1961,
+  "rating": 4,
+  "tmdb": 34530
+ },
+ {
+  "title": "Three Colours: Blue",
+  "year": 1993,
+  "rating": 4.5,
+  "tmdb": 108
+ },
+ {
+  "title": "Three Colours: White",
+  "year": 1994,
+  "rating": 3.5,
+  "tmdb": 109
+ },
+ {
+  "title": "Happy Together",
+  "year": 1997,
+  "rating": 3.5,
+  "tmdb": 18329
+ },
+ {
+  "title": "Decalogue I",
+  "year": 1989,
+  "rating": 4.5,
+  "tmdb": 0
+ },
+ {
+  "title": "2046",
+  "year": 2004,
+  "rating": 3.5,
+  "tmdb": 844
+ },
+ {
+  "title": "Marty Supreme",
+  "year": 2025,
+  "rating": 4.5,
+  "tmdb": 0
+ },
+ {
+  "title": "Rushmore",
+  "year": 1998,
+  "rating": 2,
+  "tmdb": 11545
+ },
+ {
+  "title": "Silence",
+  "year": 2016,
+  "rating": 4,
+  "tmdb": 68730
+ },
+ {
+  "title": "I Saw the Devil",
+  "year": 2010,
+  "rating": 2.5,
+  "tmdb": 49797
+ },
+ {
+  "title": "A Fistful of Dollars",
+  "year": 1964,
+  "rating": 4,
+  "tmdb": 391
+ },
+ {
+  "title": "For a Few Dollars More",
+  "year": 1965,
+  "rating": 3.5,
+  "tmdb": 938
+ },
+ {
+  "title": "Lady Vengeance",
+  "year": 2005,
+  "rating": 3,
+  "tmdb": 4550
+ },
+ {
+  "title": "Dawn of the Dead",
+  "year": 1978,
+  "rating": 3.5,
+  "tmdb": 923
+ },
+ {
+  "title": "The Darjeeling Limited",
+  "year": 2007,
+  "rating": 3,
+  "tmdb": 4538
+ },
+ {
+  "title": "The Double Life of Véronique",
+  "year": 1991,
+  "rating": 3.5,
+  "tmdb": 1600
+ },
+ {
+  "title": "The Wages of Fear",
+  "year": 1953,
+  "rating": 4.5,
+  "tmdb": 204
+ },
+ {
+  "title": "Samurai Rebellion",
+  "year": 1967,
+  "rating": 3,
+  "tmdb": 27031
+ },
+ {
+  "title": "The Hangover Part II",
+  "year": 2011,
+  "rating": 2,
+  "tmdb": 45243
+ },
+ {
+  "title": "Due Date",
+  "year": 2010,
+  "rating": 2.5,
+  "tmdb": 41733
+ },
+ {
+  "title": "Kingsman: The Secret Service",
+  "year": 2014,
+  "rating": 3,
+  "tmdb": 207703
+ },
+ {
+  "title": "Night at the Museum",
+  "year": 2006,
+  "rating": 3,
+  "tmdb": 1593
+ },
+ {
+  "title": "Click",
+  "year": 2006,
+  "rating": 3,
+  "tmdb": 9339
+ },
+ {
+  "title": "Murder Mystery",
+  "year": 2019,
+  "rating": 1.5,
+  "tmdb": 514999
+ },
+ {
+  "title": "Taken",
+  "year": 2008,
+  "rating": 3,
+  "tmdb": 8681
+ },
+ {
+  "title": "Ted",
+  "year": 2012,
+  "rating": 2,
+  "tmdb": 72105
+ },
+ {
+  "title": "The Other Guys",
+  "year": 2010,
+  "rating": 1.5,
+  "tmdb": 27581
+ },
+ {
+  "title": "The Greatest Showman",
+  "year": 2017,
+  "rating": 2,
+  "tmdb": 316029
+ },
+ {
+  "title": "Mrs. Doubtfire",
+  "year": 1993,
+  "rating": 2.5,
+  "tmdb": 788
+ },
+ {
+  "title": "Quantum of Solace",
+  "year": 2008,
+  "rating": 2,
+  "tmdb": 10764
+ },
+ {
+  "title": "Doctor Strange",
+  "year": 2016,
+  "rating": 2.5,
+  "tmdb": 284052
+ },
+ {
+  "title": "Fantastic Beasts: The Crimes of Grindelwald",
+  "year": 2018,
+  "rating": 1.5,
+  "tmdb": 338952
+ },
+ {
+  "title": "Fantastic Beasts: The Secrets of Dumbledore",
+  "year": 2022,
+  "rating": 1.5,
+  "tmdb": 338953
+ },
+ {
+  "title": "Harry Potter and the Deathly Hallows: Part 1",
+  "year": 2010,
+  "rating": 3,
+  "tmdb": 12444
+ },
+ {
+  "title": "Dumb and Dumber",
+  "year": 1994,
+  "rating": 2,
+  "tmdb": 8467
+ },
+ {
+  "title": "Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan",
+  "year": 2006,
+  "rating": 3.5,
+  "tmdb": 496
+ },
+ {
+  "title": "Borat Subsequent Moviefilm: Delivery of Prodigious Bribe to American Regime for Make Benefit Once Glorious Nation of Kazakhstan",
+  "year": 2020,
+  "rating": 2.5,
+  "tmdb": 740985
+ },
+ {
+  "title": "Brüno",
+  "year": 2009,
+  "rating": 2.5,
+  "tmdb": 18480
+ },
+ {
+  "title": "Ali G Indahouse",
+  "year": 2002,
+  "rating": 2,
+  "tmdb": 9298
+ },
+ {
+  "title": "21 Jump Street",
+  "year": 2012,
+  "rating": 2.5,
+  "tmdb": 64688
+ },
+ {
+  "title": "Pirates of the Caribbean: Dead Man's Chest",
+  "year": 2006,
+  "rating": 3,
+  "tmdb": 58
+ },
+ {
+  "title": "Pirates of the Caribbean: At World's End",
+  "year": 2007,
+  "rating": 3,
+  "tmdb": 285
+ },
+ {
+  "title": "Sanjuro",
+  "year": 1962,
+  "rating": 3.5,
+  "tmdb": 11712
+ },
+ {
+  "title": "Decalogue II",
+  "year": 1989,
+  "rating": 3,
+  "tmdb": 0
+ },
+ {
+  "title": "A Knight's Tale",
+  "year": 2001,
+  "rating": 3,
+  "tmdb": 9476
+ },
+ {
+  "title": "The Day After Tomorrow",
+  "year": 2004,
+  "rating": 2.5,
+  "tmdb": 435
+ },
+ {
+  "title": "District 9",
+  "year": 2009,
+  "rating": 3.5,
+  "tmdb": 17654
+ },
+ {
+  "title": "National Treasure",
+  "year": 2004,
+  "rating": 2.5,
+  "tmdb": 2059
+ },
+ {
+  "title": "Red Beard",
+  "year": 1965,
+  "rating": 2,
+  "tmdb": 3780
+ },
+ {
+  "title": "This Is the End",
+  "year": 2013,
+  "rating": 2.5,
+  "tmdb": 109414
+ },
+ {
+  "title": "The Interview",
+  "year": 2014,
+  "rating": 2.5,
+  "tmdb": 228967
+ },
+ {
+  "title": "Neighbors",
+  "year": 2014,
+  "rating": 2,
+  "tmdb": 195589
+ },
+ {
+  "title": "The Parallax View",
+  "year": 1974,
+  "rating": 4,
+  "tmdb": 17365
+ },
+ {
+  "title": "Sympathy for Mr. Vengeance",
+  "year": 2002,
+  "rating": 4,
+  "tmdb": 4689
+ },
+ {
+  "title": "The Sword of Doom",
+  "year": 1966,
+  "rating": 3.5,
+  "tmdb": 19884
+ },
+ {
+  "title": "Inland Empire",
+  "year": 2006,
+  "rating": 1.5,
+  "tmdb": 1730
+ },
+ {
+  "title": "A Prophet",
+  "year": 2009,
+  "rating": 3.5,
+  "tmdb": 21575
+ },
+ {
+  "title": "Dersu Uzala",
+  "year": 1975,
+  "rating": 3,
+  "tmdb": 9764
+ },
+ {
+  "title": "Once Upon a Time in the West",
+  "year": 1968,
+  "rating": 4,
+  "tmdb": 335
+ },
+ {
+  "title": "Halloween",
+  "year": 1978,
+  "rating": 3.5,
+  "tmdb": 948
+ },
+ {
+  "title": "The Bridge on the River Kwai",
+  "year": 1957,
+  "rating": 3,
+  "tmdb": 826
+ },
+ {
+  "title": "The Treasure of the Sierra Madre",
+  "year": 1948,
+  "rating": 4,
+  "tmdb": 3090
+ },
+ {
+  "title": "Spirited Away",
+  "year": 2001,
+  "rating": 4,
+  "tmdb": 129
+ },
+ {
+  "title": "Raiders of the Lost Ark",
+  "year": 1981,
+  "rating": 4,
+  "tmdb": 85
+ },
+ {
+  "title": "12 Years a Slave",
+  "year": 2013,
+  "rating": 3.5,
+  "tmdb": 76203
+ },
+ {
+  "title": "Let the Right One In",
+  "year": 2008,
+  "rating": 2.5,
+  "tmdb": 13310
+ },
+ {
+  "title": "Thelma & Louise",
+  "year": 1991,
+  "rating": 4,
+  "tmdb": 1541
+ },
+ {
+  "title": "Philadelphia",
+  "year": 1993,
+  "rating": 3,
+  "tmdb": 9800
+ },
+ {
+  "title": "Malcolm X",
+  "year": 1992,
+  "rating": 4.5,
+  "tmdb": 1883
+ },
+ {
+  "title": "Le Cercle Rouge",
+  "year": 1970,
+  "rating": 3,
+  "tmdb": 11657
+ },
+ {
+  "title": "Blind Chance",
+  "year": 1987,
+  "rating": 3,
+  "tmdb": 127
+ },
+ {
+  "title": "The Girl with the Dragon Tattoo",
+  "year": 2011,
+  "rating": 4,
+  "tmdb": 65754
+ },
+ {
+  "title": "Collateral",
+  "year": 2004,
+  "rating": 4.5,
+  "tmdb": 1538
+ },
+ {
+  "title": "Ace in the Hole",
+  "year": 1951,
+  "rating": 4,
+  "tmdb": 25364
+ },
+ {
+  "title": "Project Hail Mary",
+  "year": 2026,
+  "rating": 3.5,
+  "tmdb": 0
+ },
+ {
+  "title": "The Maltese Falcon",
+  "year": 1941,
+  "rating": 2.5,
+  "tmdb": 963
+ },
+ {
+  "title": "Ghost in the Shell",
+  "year": 1995,
+  "rating": 3,
+  "tmdb": 9323
+ },
+ {
+  "title": "Millennium Actress",
+  "year": 2001,
+  "rating": 4,
+  "tmdb": 33320
+ },
+ {
+  "title": "Obsession",
+  "year": 2025,
+  "rating": 3,
+  "tmdb": 0
+ },
+ {
+  "title": "School of Rock",
+  "year": 2003,
+  "rating": 3,
+  "tmdb": 1584
+ },
+ {
+  "title": "Independence Day",
+  "year": 1996,
+  "rating": 3,
+  "tmdb": 602
+ },
+ {
+  "title": "Sin City",
+  "year": 2005,
+  "rating": 4,
+  "tmdb": 187
+ },
+ {
+  "title": "Monty Python and the Holy Grail",
+  "year": 1975,
+  "rating": 3.5,
+  "tmdb": 762
+ },
+ {
+  "title": "Kagemusha",
+  "year": 1980,
+  "rating": 3,
+  "tmdb": 11953
+ },
+ {
+  "title": "McCabe & Mrs. Miller",
+  "year": 1971,
+  "rating": 4,
+  "tmdb": 29005
+ },
+ {
+  "title": "Cinema Paradiso",
+  "year": 1988,
+  "rating": 4.5,
+  "tmdb": 11216
+ },
+ {
+  "title": "Breaking the Waves",
+  "year": 1996,
+  "rating": 3.5,
+  "tmdb": 145
+ },
+ {
+  "title": "Grave of the Fireflies",
+  "year": 1988,
+  "rating": 4.5,
+  "tmdb": 12477
+ },
+ {
+  "title": "Woman in the Dunes",
+  "year": 1964,
+  "rating": 4.5,
+  "tmdb": 16672
+ },
+ {
+  "title": "Aguirre, the Wrath of God",
+  "year": 1972,
+  "rating": 3.5,
+  "tmdb": 2000
+ },
+ {
+  "title": "Knife in the Water",
+  "year": 1962,
+  "rating": 3,
+  "tmdb": 11502
+ },
+ {
+  "title": "Following",
+  "year": 1998,
+  "rating": 3.5,
+  "tmdb": 11660
+ },
+ {
+  "title": "It's Such a Beautiful Day",
+  "year": 2012,
+  "rating": 2,
+  "tmdb": 147538
+ },
+ {
+  "title": "Ugetsu",
+  "year": 1953,
+  "rating": 4.5,
+  "tmdb": 14696
+ },
+ {
+  "title": "Nobody Knows",
+  "year": 2004,
+  "rating": 3.5,
+  "tmdb": 2517
+ },
+ {
+  "title": "Bicycle Thieves",
+  "year": 1948,
+  "rating": 3,
+  "tmdb": 5156
+ },
+ {
+  "title": "They Shoot Horses, Don't They?",
+  "year": 1969,
+  "rating": 5,
+  "tmdb": 28145
+ },
+ {
+  "title": "Blue Collar",
+  "year": 1978,
+  "rating": 3.5,
+  "tmdb": 14839
+ },
+ {
+  "title": "Platoon",
+  "year": 1986,
+  "rating": 3.5,
+  "tmdb": 792
+ },
+ {
+  "title": "Au Revoir les Enfants",
+  "year": 1987,
+  "rating": 3.5,
+  "tmdb": 1786
+ },
+ {
+  "title": "Before the Devil Knows You're Dead",
+  "year": 2007,
+  "rating": 4,
+  "tmdb": 7972
+ },
+ {
+  "title": "4 Months, 3 Weeks and 2 Days",
+  "year": 2007,
+  "rating": 3.5,
+  "tmdb": 2009
+ },
+ {
+  "title": "Days of Heaven",
+  "year": 1978,
+  "rating": 4,
+  "tmdb": 16642
+ },
+ {
+  "title": "The Young and the Damned",
+  "year": 1950,
+  "rating": 3,
+  "tmdb": 800
+ },
+ {
+  "title": "Run Lola Run",
+  "year": 1998,
+  "rating": 4,
+  "tmdb": 104
+ },
+ {
+  "title": "Army of Shadows",
+  "year": 1969,
+  "rating": 3.5,
+  "tmdb": 15383
+ },
+ {
+  "title": "The Holy Mountain",
+  "year": 1973,
+  "rating": 2.5,
+  "tmdb": 8327
+ },
+ {
+  "title": "Viridiana",
+  "year": 1961,
+  "rating": 3,
+  "tmdb": 4497
+ },
+ {
+  "title": "Mishima: A Life in Four Chapters",
+  "year": 1985,
+  "rating": 4,
+  "tmdb": 27064
+ },
+ {
+  "title": "Cabaret",
+  "year": 1972,
+  "rating": 3,
+  "tmdb": 10784
+ },
+ {
+  "title": "Gattaca",
+  "year": 1997,
+  "rating": 4,
+  "tmdb": 782
+ },
+ {
+  "title": "Shame",
+  "year": 1968,
+  "rating": 4.5,
+  "tmdb": 26372
+ },
+ {
+  "title": "Indiana Jones and the Last Crusade",
+  "year": 1989,
+  "rating": 3.5,
+  "tmdb": 89
+ },
+ {
+  "title": "Lost in Translation",
+  "year": 2003,
+  "rating": 4,
+  "tmdb": 153
+ },
+ {
+  "title": "Back to the Future Part II",
+  "year": 1989,
+  "rating": 3.5,
+  "tmdb": 165
+ },
+ {
+  "title": "300",
+  "year": 2006,
+  "rating": 2,
+  "tmdb": 1271
+ },
+ {
+  "title": "O Brother, Where Art Thou?",
+  "year": 2000,
+  "rating": 3,
+  "tmdb": 134
+ },
+ {
+  "title": "Tropic Thunder",
+  "year": 2008,
+  "rating": 3.5,
+  "tmdb": 7446
+ },
+ {
+  "title": "Stand by Me",
+  "year": 1986,
+  "rating": 3.5,
+  "tmdb": 235
+ },
+ {
+  "title": "Badlands",
+  "year": 1973,
+  "rating": 3.5,
+  "tmdb": 3133
+ },
+ {
+  "title": "Primer",
+  "year": 2004,
+  "rating": 3,
+  "tmdb": 14337
+ },
+ {
+  "title": "Possession",
+  "year": 1981,
+  "rating": 5,
+  "tmdb": 21484
+ },
+ {
+  "title": "A History of Violence",
+  "year": 2005,
+  "rating": 3.5,
+  "tmdb": 59
+ },
+ {
+  "title": "Amores Perros",
+  "year": 2000,
+  "rating": 4,
+  "tmdb": 55
+ },
+ {
+  "title": "All That Jazz",
+  "year": 1979,
+  "rating": 5,
+  "tmdb": 16858
+ },
+ {
+  "title": "The Inbetweeners Movie",
+  "year": 2011,
+  "rating": 3.5,
+  "tmdb": 69798
+ },
+ {
+  "title": "The Inbetweeners 2",
+  "year": 2014,
+  "rating": 2.5,
+  "tmdb": 242022
+ },
+ {
+  "title": "The Graduate",
+  "year": 1967,
+  "rating": 3.5,
+  "tmdb": 37247
+ },
+ {
+  "title": "Rope",
+  "year": 1948,
+  "rating": 4,
+  "tmdb": 1580
+ },
+ {
+  "title": "Dial M for Murder",
+  "year": 1954,
+  "rating": 3.5,
+  "tmdb": 521
+ },
+ {
+  "title": "The Hateful Eight",
+  "year": 2015,
+  "rating": 2.5,
+  "tmdb": 273248
+ },
+ {
+  "title": "Superbad",
+  "year": 2007,
+  "rating": 3,
+  "tmdb": 8363
+ },
+ {
+  "title": "Butch Cassidy and the Sundance Kid",
+  "year": 1969,
+  "rating": 4,
+  "tmdb": 642
+ },
+ {
+  "title": "Life Is Beautiful",
+  "year": 1997,
+  "rating": 3.5,
+  "tmdb": 637
+ },
+ {
+  "title": "Cape Fear",
+  "year": 1991,
+  "rating": 3,
+  "tmdb": 1598
+ },
+ {
+  "title": "The Untouchables",
+  "year": 1987,
+  "rating": 3.5,
+  "tmdb": 117
+ },
+ {
+  "title": "Insomnia",
+  "year": 2002,
+  "rating": 3.5,
+  "tmdb": 320
+ },
+ {
+  "title": "Carrie",
+  "year": 1976,
+  "rating": 4,
+  "tmdb": 7340
+ },
+ {
+  "title": "The Texas Chain Saw Massacre",
+  "year": 1974,
+  "rating": 4.5,
+  "tmdb": 30497
+ },
+ {
+  "title": "Lock, Stock and Two Smoking Barrels",
+  "year": 1998,
+  "rating": 3.5,
+  "tmdb": 100
+ },
+ {
+  "title": "Life of Brian",
+  "year": 1979,
+  "rating": 4,
+  "tmdb": 583
+ },
+ {
+  "title": "The Seventh Seal",
+  "year": 1957,
+  "rating": 2.5,
+  "tmdb": 490
+ },
+ {
+  "title": "La La Land",
+  "year": 2016,
+  "rating": 1,
+  "tmdb": 313369
+ },
+ {
+  "title": "The Hidden Fortress",
+  "year": 1958,
+  "rating": 4.5,
+  "tmdb": 1059
+ },
+ {
+  "title": "Klovn the Final",
+  "year": 2020,
+  "rating": 3,
+  "tmdb": 655713
+ },
+ {
+  "title": "Klown Forever",
+  "year": 2015,
+  "rating": 2.5,
+  "tmdb": 310602
+ },
+ {
+  "title": "Klown",
+  "year": 2010,
+  "rating": 3.5,
+  "tmdb": 48748
+ },
+ {
+  "title": "The Substance",
+  "year": 2024,
+  "rating": 4,
+  "tmdb": 0
+ },
+ {
+  "title": "Twin Peaks",
+  "year": 1989,
+  "rating": 4,
+  "tmdb": 452522
+ },
+ {
+  "title": "Twin Peaks: Fire Walk with Me",
+  "year": 1992,
+  "rating": 4.5,
+  "tmdb": 1923
+ },
+ {
+  "title": "Moonlight",
+  "year": 2016,
+  "rating": 3,
+  "tmdb": 376867
+ },
+ {
+  "title": "Bugonia",
+  "year": 2025,
+  "rating": 3.5,
+  "tmdb": 0
+ },
+ {
+  "title": "Eraserhead",
+  "year": 1977,
+  "rating": 3,
+  "tmdb": 985
+ },
+ {
+  "title": "Some Like It Hot",
+  "year": 1959,
+  "rating": 3.5,
+  "tmdb": 239
+ },
+ {
+  "title": "Scream",
+  "year": 1996,
+  "rating": 2.5,
+  "tmdb": 4232
+ },
+ {
+  "title": "The Expendables",
+  "year": 2010,
+  "rating": 2.5,
+  "tmdb": 27578
+ },
+ {
+  "title": "Escape Plan",
+  "year": 2013,
+  "rating": 2.5,
+  "tmdb": 107846
+ },
+ {
+  "title": "Paper Moon",
+  "year": 1973,
+  "rating": 4,
+  "tmdb": 11293
+ },
+ {
+  "title": "Perfect Days",
+  "year": 2023,
+  "rating": 3.5,
+  "tmdb": 0
+ },
+ {
+  "title": "The Favourite",
+  "year": 2018,
+  "rating": 4,
+  "tmdb": 375262
+ },
+ {
+  "title": "Princess Mononoke",
+  "year": 1997,
+  "rating": 3.5,
+  "tmdb": 128
+ },
+ {
+  "title": "Spider-Man",
+  "year": 2002,
+  "rating": 4,
+  "tmdb": 557
+ },
+ {
+  "title": "Spider-Man 2",
+  "year": 2004,
+  "rating": 3,
+  "tmdb": 558
+ },
+ {
+  "title": "Sentimental Value",
+  "year": 2025,
+  "rating": 3,
+  "tmdb": 0
+ },
+ {
+  "title": "It's a Wonderful Life",
+  "year": 1946,
+  "rating": 4,
+  "tmdb": 1585
+ },
+ {
+  "title": "Enemy",
+  "year": 2013,
+  "rating": 4,
+  "tmdb": 181886
+ },
+ {
+  "title": "V for Vendetta",
+  "year": 2005,
+  "rating": 3.5,
+  "tmdb": 752
+ },
+ {
+  "title": "Past Lives",
+  "year": 2023,
+  "rating": 4,
+  "tmdb": 666277
+ },
+ {
+  "title": "The Holdovers",
+  "year": 2023,
+  "rating": 4.5,
+  "tmdb": 0
+ },
+ {
+  "title": "The Road",
+  "year": 2009,
+  "rating": 3.5,
+  "tmdb": 20766
+ },
+ {
+  "title": "You Can See Everything",
+  "year": 2026,
+  "rating": 4.5,
+  "tmdb": 0
+ },
+ {
+  "title": "Tokyo Godfathers",
+  "year": 2003,
+  "rating": 3.5,
+  "tmdb": 13398
+ },
+ {
+  "title": "The Odyssey",
+  "year": 2026,
+  "rating": 4,
+  "tmdb": 0
+ }
+]

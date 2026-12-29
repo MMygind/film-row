@@ -1,0 +1,11 @@
+{
+  "letterboxd_user": "mygind",
+  "row_name": "For you",
+  "row_length": 60,
+  "pool": 200,
+  "change_daily": true,
+  "avoid_genres": ["Documentary"],
+  "min_votes_new": 300,
+  "wait_days": 45,
+  "hide": []
+}
