@@ -1,12 +1,13 @@
 {
   "letterboxd_user": "mygind",
   "row_name": "For you",
-  "row_length": 60,
+  "row_length": 200,
   "pool": 200,
-  "change_daily": true,
-  "avoid_genres": ["Documentary"],
+  "change_daily": false,
+  "avoid_genres": [
+    "Documentary"
+  ],
   "min_votes_new": 300,
-  "wait_days": 45,
-  "newer_films": true,
-  "hide": []
+  "hide": [],
+  "newer_films": true
 }
