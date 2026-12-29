@@ -1,6 +1,6 @@
 // Runs once a day: reads new ratings from your Letterboxd feed, predicts, and writes the Stremio addon to site/.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
-import { readModel, predict } from './model.mjs';
+import { readModel, predict, chosen } from './model.mjs';
 import { rebuildIfNew } from './build.mjs';
 const read = (p, other) => existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : other;
 const save = (p, d) => writeFileSync(p, JSON.stringify(d, null, 1));
@@ -68,9 +68,12 @@ for (const [id, f] of Object.entries(feed)) if (f.rating && at.has(+id)) ratedAt
 const rated = [...ratedAt];
 const p = predict(model, rated), avoid = new Set(cfg.avoid_genres), hide = new Set(cfg.hide.map(String)), hidden = f => hide.has(f.imdb) || hide.has(`${f.title} (${f.year})`);
 let films = model.films.map((f, i) => ({ i, tmdb: f.tmdb, imdb: f.imdb, title: f.title, year: f.year, pick: f.pick && !f.genres.some(g => avoid.has(g)) }))
-  .filter(f => f.pick && !ratedAt.has(f.i) && !seen(f) && !hidden(f)).map(f => ({ ...f, score: p.score(f.i), taste: p.taste(f.i), average: p.average(f.i) }))
-  // Only films your own ratings pull up, and your taste counts extra in the order. Being popular isn't enough.
-  .filter(f => f.taste >= (cfg.min_taste ?? .1) && f.score >= (cfg.min_predicted ?? 3.4)).map(f => ({ ...f, rank: f.score + ((cfg.taste_weight ?? 2) - 1) * f.taste }));
+  .filter(f => f.pick && !ratedAt.has(f.i) && !seen(f) && !hidden(f)).map(f => ({ ...f, score: p.score(f.i), taste: p.taste(f.i), average: p.average(f.i) }));
+// The order: your predicted rating, plus how much a film looks like the ones you choose to watch. The weight comes from hiding your 4+ films one at a time.
+const all = model.films.map((f, i) => i).filter(i => model.films[i].pick && !model.films[i].genres.some(g => avoid.has(g))), weight = cfg.choice_weight ?? .2;
+const looks = chosen(model, all, all.map(i => ratedAt.has(i) || seen(model.films[i]))), choice = new Map(all.map((i, a) => [i, looks[a]]));
+films = films.map(f => ({ ...f, rank: f.score + weight * choice.get(f.i) }));
+const usual = [...films].sort((a, b) => b.rank - a.rank).slice(0, 200).map(f => choice.get(f.i)).sort((a, b) => a - b)[Math.min(100, films.length >> 1)] ?? 0; // for films too new to compare
 
 // 3. Films newer than the dataset: no similar people yet. The public score alone let in anything popular, so a film must also be
 // linked by TMDB to several films you loved, and to more films you loved than films you didn't.
@@ -94,7 +97,7 @@ if (pairs.length >= 50) {
   for (const [id, r] of mine) if (r) for (const m of links[id]?.films || []) (votes.get(m) || votes.set(m, new Map()).get(m)).set(id, r);
   await pool([...votes].filter(([id, v]) => !mine.has(id) && !at.has(id) && !known.has(id) && [...v.values()].some(r => r >= 4)).map(x => x[0]), async id => {
     const d = await tmdb(`/movie/${id}`, { append_to_response: 'release_dates' }); if (!d || d.vote_count < cfg.min_votes_new || !canBeWatched(d)) return;
-    const f = { tmdb: id, title: d.title, year: +d.release_date.slice(0, 4), score: my + slope * (d.vote_average - mx), newer: true }; f.rank = f.score; if (seen(f)) return;
+    const f = { tmdb: id, title: d.title, year: +d.release_date.slice(0, 4), score: my + slope * (d.vote_average - mx), newer: true }; f.rank = f.score + weight * usual; if (seen(f)) return;
     const v = votes.get(id); for (const m of await related(id)) if (mine.get(m.id)) v.set(m.id, mine.get(m.id));
     const loved = [...v].filter(x => x[1] >= 4).sort((a, b) => b[1] - a[1]);
     if (loved.length >= 3 && loved.length / v.size >= .6) newer.push({ ...f, loved: loved.map(x => x[0]) });
@@ -136,7 +139,7 @@ const linksOf = f => { const d = details[f.imdb], search = n => `stremio:///sear
   ...(d.rating ? [{ name: d.rating, category: 'imdb', url: `https://imdb.com/title/${f.imdb}` }] : []),
   ...(d.directors || []).map(n => ({ name: n, category: 'Directors', url: search(n) })),
   ...(d.genres || f.genres).map(n => ({ name: n, category: 'Genres', url: `stremio:///discover/${encodeURIComponent('https://v3-cinemeta.strem.io/manifest.json')}/movie/top?genre=${encodeURIComponent(n)}` }))]; };
-const why = f => f.newer ? `Predicted ${f.score.toFixed(1)}. Too new for similar people. Linked to films you loved: ${f.loved.slice(0, 3).map(titleOf).join(', ')}.` : `Predicted ${f.score.toFixed(1)}. Letterboxd average ${f.average.toFixed(1)}, your taste +${f.taste.toFixed(2)}. Helped most by how you rated ${p.because(f.i).map(b => `${b.title} (${b.rating})`).join(', ')}.`;
+const why = f => f.newer ? `Predicted ${f.score.toFixed(1)}. Too new for similar people. Linked to films you loved: ${f.loved.slice(0, 3).map(titleOf).join(', ')}.` : `Predicted ${f.score.toFixed(1)}. Letterboxd average ${f.average.toFixed(1)}, your taste ${f.taste < 0 ? '−' : '+'}${Math.abs(f.taste).toFixed(2)}.`;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 mkdirSync('site/catalog/movie', { recursive: true });
 save('site/manifest.json', { id: `community.film-row.${cfg.letterboxd_user}`, version: '1.0.0', name: cfg.row_name, description: 'Films predicted from your own ratings.', resources: ['catalog'], types: ['movie'], idPrefixes: ['tt'], catalogs: [{ type: 'movie', id: 'for-you', name: cfg.row_name }] });
@@ -144,4 +147,4 @@ save('site/catalog/movie/for-you.json', { metas: today.map(f => ({ id: f.imdb, t
 writeFileSync('site/index.html', `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>${esc(cfg.row_name)}</title><style>:root{color-scheme:light dark}body{font:16px/1.5 system-ui;max-width:640px;margin:2rem auto;padding:0 1rem}small{display:block;opacity:.7}</style><h1>${esc(cfg.row_name)}</h1><p><a id="i">Install in Stremio</a></p><script>i.href='stremio://'+location.host+location.pathname.replace(/[^/]*$/,'')+'manifest.json'</script><ol>${best.map(f => `<li>${esc(f.title)} (${f.year})<small>${esc(why(f))}</small></li>`).join('')}</ol>${trial.length ? `<h2>Newer films, not in Stremio yet</h2><p>To let these compete for a place in the row, add "newer_films": true to config.json.</p><ol>${trial.map(f => `<li>${esc(f.title)} (${f.year})<small>${esc(why(f))}</small></li>`).join('')}</ol>` : ''}<p><small>This product uses the TMDB API but is not endorsed or certified by TMDB. Predictions use Letterboxd Ratings by Titouan Mokrani (CC BY-NC 4.0). Not affiliated with Letterboxd.</small></p></html>`);
 console.log(`Your ratings used: ${rated.length} of ${[...mine.values()].filter(Boolean).length}. Pool: ${best.length} films, ${best.filter(f => f.newer).length} of them too new for similar people.`);
 if (trial.length) console.log('Newer, waiting: ' + trial.map(f => `${f.title} (${f.year}) ${f.score.toFixed(2)}`).join('; '));
-console.log('Best: ' + best.slice(0, 30).map(f => `${f.title} (${f.year}) ${f.score.toFixed(2)}${f.newer ? '*' : ` taste +${f.taste.toFixed(2)}`}`).join('; '));
+console.log('Best: ' + best.slice(0, 30).map(f => `${f.title} (${f.year}) ${f.score.toFixed(2)}${f.newer ? '*' : ` taste ${f.taste.toFixed(2)}, order ${f.rank.toFixed(2)}`}`).join('; '));
