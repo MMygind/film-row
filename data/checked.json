@@ -1,4 +1,50 @@
 {
+ "12": {
+  "imdb": "tt0266543",
+  "minutes": 100,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Family",
+   "Adventure"
+  ],
+  "about": "Nemo, an adventurous young clownfish, is unexpectedly taken from his Great Barrier Reef home to a dentist's office aquarium. It's up to his worrisome father Marlin and a friendly but forgetful fish Dory to bring Nemo home -- meeting vegetarian sharks, surfer dude turtles, hypnotic jellyfish, hungry seagulls, and more along the way.",
+  "stage": false
+ },
+ "16": {
+  "imdb": "tt0168629",
+  "minutes": 140,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "about": "Selma, a Czech immigrant on the verge of blindness, struggles to make ends meet for herself and her young son, who has inherited the same genetic disorder and will suffer the same fate without an expensive operation. When life becomes increasingly difficult, Selma learns to cope through her love of musicals, dreaming up little numbers to the rhythmic beats of her surroundings.",
+  "stage": false
+ },
+ "19": {
+  "imdb": "tt0017136",
+  "minutes": 148,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Science Fiction"
+  ],
+  "about": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences.",
+  "stage": false
+ },
+ "71": {
+  "imdb": "tt0249462",
+  "minutes": 111,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Music"
+  ],
+  "about": "County Durham, England, 1984. The miners' strike has started and the police have started coming up from Bethnal Green, starting a class war with the lower classes suffering. Caught in the middle of the conflict is 11-year old Billy Elliot, who, after leaving his boxing club for the day, stumbles upon a ballet class and finds out that he's naturally talented. He practices with his teacher Mrs. Wilkinson for an upcoming audition in Newcastle-upon Tyne for the royal Ballet school in London.",
+  "stage": false
+ },
  "76": {
   "imdb": "tt0112471",
   "minutes": 101,
@@ -7,7 +53,8 @@
    "Drama",
    "Romance"
   ],
-  "about": "An unexpected meeting on a train leads two travelers to spend an evening wandering through Vienna. As the night unfolds, they share stories and conversations about life and love, exploring new ideas while a quiet intimacy grows between them, knowing it may be their only night together."
+  "about": "An unexpected meeting on a train leads two travelers to spend an evening wandering through Vienna. As the night unfolds, they share stories and conversations about life and love, exploring new ideas while a quiet intimacy grows between them, knowing it may be their only night together.",
+  "stage": false
  },
  "80": {
   "imdb": "tt0381681",
@@ -17,7 +64,43 @@
    "Drama",
    "Romance"
   ],
-  "about": "Nine years later, Jesse travels across Europe giving readings from a book he wrote about the night he spent in Vienna with Celine. After his reading in Paris, Celine finds him, and they spend part of the day together before Jesse has to again leave for a flight. They are both in relationships now, and Jesse has a son, but as their strong feelings for each other start to return, both confess a longing for more."
+  "about": "Nine years later, Jesse travels across Europe giving readings from a book he wrote about the night he spent in Vienna with Celine. After his reading in Paris, Celine finds him, and they spend part of the day together before Jesse has to again leave for a flight. They are both in relationships now, and Jesse has a son, but as their strong feelings for each other start to return, both confess a longing for more.",
+  "stage": false
+ },
+ "99": {
+  "imdb": "tt0185125",
+  "minutes": 101,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "about": "Following the tragic death of her teenage son, Manuela travels from Madrid to Barcelona in an attempt to contact the long-estranged father the boy never knew. She reunites with an old friend, an outspoken transgender sex worker, and befriends a troubled actress and a pregnant, HIV-positive nun.",
+  "stage": false
+ },
+ "106": {
+  "imdb": "tt0093773",
+  "minutes": 107,
+  "status": "Released",
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure",
+   "Thriller"
+  ],
+  "about": "A team of elite commandos on a secret mission in a Central American jungle come to find themselves hunted by an extraterrestrial warrior.",
+  "stage": false
+ },
+ "142": {
+  "imdb": "tt0388795",
+  "minutes": 134,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "In 1960s Wyoming, two men develop a strong emotional and sexual relationship that endures as a lifelong connection complicating their lives as they get married and start families of their own.",
+  "stage": false
  },
  "149": {
   "imdb": "tt0094625",
@@ -28,7 +111,8 @@
    "Science Fiction",
    "Action"
   ],
-  "about": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop."
+  "about": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop.",
+  "stage": false
  },
  "192": {
   "imdb": "tt0091605",
@@ -49,7 +133,8 @@
    "Comedy",
    "Romance"
   ],
-  "about": "At a tiny Parisian café, the adorable yet painfully shy Amélie accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But when she bumps into a handsome stranger, will she find the courage to become the star of her very own love story?"
+  "about": "At a tiny Parisian café, the adorable yet painfully shy Amélie accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But when she bumps into a handsome stranger, will she find the courage to become the star of her very own love story?",
+  "stage": false
  },
  "197": {
   "imdb": "tt0112573",
@@ -63,6 +148,18 @@
   ],
   "about": "Enraged at the slaughter of Murron, his new bride and childhood love, Scottish warrior William Wallace slays a platoon of the local English lord's soldiers. This leads the village to revolt and, eventually, the entire country to rise up against English rule."
  },
+ "198": {
+  "imdb": "tt0035446",
+  "minutes": 99,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "War",
+   "Romance"
+  ],
+  "about": "During the Nazi occupation of Poland, an acting troupe becomes embroiled in a Polish soldier's efforts to track down a German spy.",
+  "stage": false
+ },
  "212": {
   "imdb": "tt0036613",
   "minutes": 118,
@@ -72,6 +169,29 @@
    "Crime"
   ],
   "about": "Mortimer Brewster, a newspaper drama critic, playwright, and author known for his diatribes against marriage, suddenly falls in love and gets married;  but when he makes a quick trip home to tell his two maiden aunts, he finds out his aunts' hobby - killing lonely old men and burying them in the cellar!"
+ },
+ "216": {
+  "imdb": "tt0071141",
+  "minutes": 93,
+  "status": "Released",
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "about": "Emmi Kurowski, a cleaning lady, is lonely in her old age. Her husband died years ago, and her grown children offer little companionship. One night she goes to a bar frequented by Arab immigrants and strikes up a friendship with middle-aged mechanic Ali. Their relationship soon develops into something more, and Emmi's family and neighbors criticize their spontaneous marriage. Soon Emmi and Ali are forced to confront their own insecurities about their future.",
+  "stage": false
+ },
+ "219": {
+  "imdb": "tt0441909",
+  "minutes": 121,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "about": "Three generations of women deal with family secrets while surviving the east wind, fire, insanity, superstition, lies and even death.",
+  "stage": false
  },
  "226": {
   "imdb": "tt0171804",
@@ -95,6 +215,18 @@
   ],
   "about": "Francis, a young man, recalls in his memory the horrible experiences he and his fiancée Jane recently went through. Francis and his friend Alan visit The Cabinet of Dr. Caligari, an exhibit where the mysterious doctor shows the somnambulist Cesare, and awakens him for some moments from his death-like sleep."
  },
+ "252": {
+  "imdb": "tt0067992",
+  "minutes": 100,
+  "status": "Released",
+  "genres": [
+   "Family",
+   "Fantasy",
+   "Comedy"
+  ],
+  "about": "When eccentric candy man Willy Wonka promises a lifetime supply of sweets and a tour of his chocolate factory to five lucky kids, penniless Charlie Bucket seeks the golden ticket that will make him a winner.",
+  "stage": false
+ },
  "338": {
   "imdb": "tt0301357",
   "minutes": 121,
@@ -114,7 +246,40 @@
    "Drama",
    "Romance"
   ],
-  "about": "A deadpan young man obsessed with death meets an eccentric septuagenarian who teaches him to live life to the fullest."
+  "about": "A deadpan young man obsessed with death meets an eccentric septuagenarian who teaches him to live life to the fullest.",
+  "stage": false
+ },
+ "404": {
+  "imdb": "tt0166896",
+  "minutes": 112,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "Retired farmer and widower Alvin Straight learns one day that his estranged brother Lyle has suffered a severe stroke. Alvin is determined to make things right with Lyle while he still can, but his brother lives in Wisconsin, while Alvin is stuck in Iowa with no car and no driver's license. He then has the idea of making the trip on his old lawnmower, thus beginning a picturesque and at times deeply spiritual odyssey.",
+  "stage": false
+ },
+ "405": {
+  "imdb": "tt0047528",
+  "minutes": 115,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "When Gelsomina, a naïve young woman, is purchased from her impoverished mother by brutish circus strongman Zampanò to be his wife and partner, she loyally endures her husband's coldness and abuse as they travel the Italian countryside performing together. Soon Zampanò must deal with his jealousy and conflicted feelings about Gelsomina when she finds a kindred spirit in Il Matto, the carefree circus fool, and contemplates leaving Zampanò.",
+  "stage": false
+ },
+ "445": {
+  "imdb": "tt0387898",
+  "minutes": 118,
+  "status": "Released",
+  "genres": [
+   "Mystery",
+   "Drama",
+   "Thriller"
+  ],
+  "about": "As the host of a literary TV show, Georges begins receiving anonymously filmed videos of his family alongside cryptic, disturbing drawings, but as the tapes become increasingly intimate, they reveal a stalker who has known him for a very long time.",
+  "stage": false
  },
  "451": {
   "imdb": "tt0113627",
@@ -125,6 +290,29 @@
    "Romance"
   ],
   "about": "Ben Sanderson, an alcoholic Hollywood screenwriter who lost everything because of his drinking, arrives in Las Vegas to drink himself to death. There, he meets and forms an uneasy friendship and non-interference pact with prostitute Sera."
+ },
+ "475": {
+  "imdb": "tt0061418",
+  "minutes": 111,
+  "status": "Released",
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "about": "In the 1930s, bored waitress Bonnie Parker falls in love with an ex-con named Clyde Barrow, and together they start a violent crime spree throughout the country, stealing cars and robbing banks.",
+  "stage": false
+ },
+ "522": {
+  "imdb": "tt0109707",
+  "minutes": 127,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "History"
+  ],
+  "about": "The mostly true story of the legendary \"worst director of all time\", who, with the help of his strange friends, filmed countless B-movies without ever becoming famous or successful.",
+  "stage": false
  },
  "531": {
   "imdb": "tt0108598",
@@ -148,6 +336,41 @@
   ],
   "about": "Wallace's whirlwind romance with the proprietor of the local wool shop puts his head in a spin, and Gromit is framed for sheep-rustling in a fiendish criminal plot."
  },
+ "585": {
+  "imdb": "tt0198781",
+  "minutes": 92,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family",
+   "Fantasy"
+  ],
+  "about": "Lovable Sulley and his wisecracking sidekick Mike Wazowski are the top scare team at Monsters, Inc., the scream-processing factory in Monstropolis. When a little girl named Boo wanders into their world, it's the monsters who are scared silly, and it's up to Sulley and Mike to keep her out of sight and get her back home.",
+  "stage": false
+ },
+ "587": {
+  "imdb": "tt0319061",
+  "minutes": 125,
+  "status": "Released",
+  "genres": [
+   "Adventure",
+   "Fantasy",
+   "Drama"
+  ],
+  "about": "Throughout his life Edward Bloom has always been a man of big appetites, enormous passions and tall tales. In his later years, he remains a huge mystery to his son, William. Now, to get to know the real man, Will begins piecing together a true picture of his father from flashbacks of his amazing adventures.",
+  "stage": false
+ },
+ "590": {
+  "imdb": "tt0274558",
+  "minutes": 114,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "The story of three women searching for more potent, meaningful lives. Each is alive at a different time and place, all are linked by their yearnings and their fears. Their stories intertwine, and finally come together in a surprising, transcendent moment of shared recognition.",
+  "stage": false
+ },
  "613": {
   "imdb": "tt0363163",
   "minutes": 155,
@@ -168,6 +391,18 @@
   ],
   "about": "Crotchety retired doctor Isak Borg travels from Stockholm to Lund, Sweden, with his unhappy daughter-in-law, Marianne, in order to receive an honorary degree from his alma mater. Along the way, they encounter a series of hitchhikers, each of whom causes the elderly doctor to muse upon the pleasures and failures of his own life. These include the vivacious young Sara, a dead ringer for the doctor's own first love."
  },
+ "616": {
+  "imdb": "tt0325710",
+  "minutes": 154,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Action",
+   "War"
+  ],
+  "about": "Nathan Algren is an American hired to instruct the Japanese army in the ways of modern warfare, which finds him learning to respect the samurai and the honorable principles that rule them. Pressed to destroy the samurai's way of life in the name of modernization and open trade, Algren decides to become an ultimate warrior himself and to fight for their right to exist.",
+  "stage": false
+ },
  "625": {
   "imdb": "tt0087553",
   "minutes": 142,
@@ -179,6 +414,54 @@
   ],
   "about": "New York Times reporter Sydney Schanberg is on assignment covering the Cambodian Civil War, with the help of local interpreter Dith Pran and American photojournalist Al Rockoff. When the U.S. Army pulls out amid escalating violence, Schanberg makes exit arrangements for Pran and his family. Pran, however, tells Schanberg he intends to stay in Cambodia to help cover the unfolding story — a decision he may regret as the Khmer Rouge rebels move in."
  },
+ "630": {
+  "imdb": "tt0032138",
+  "minutes": 102,
+  "status": "Released",
+  "genres": [
+   "Adventure",
+   "Fantasy",
+   "Family"
+  ],
+  "about": "Young Dorothy finds herself in a magical world where she makes friends with a lion, a scarecrow and a tin man as they make their way along the yellow brick road to talk with the Wizard and ask for the things they miss most in their lives. The Wicked Witch of the West is the only thing that could stop them.",
+  "stage": false
+ },
+ "643": {
+  "imdb": "tt0015648",
+  "minutes": 75,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "History",
+   "War"
+  ],
+  "about": "In the midst of the Russian Revolution of 1905, the crew of the battleship Potemkin revolt against the brutal, tyrannical regime of the vessel's officers. The resulting street demonstration in Odessa brings on a police massacre.",
+  "stage": false
+ },
+ "649": {
+  "imdb": "tt0061395",
+  "minutes": 101,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "Beautiful young housewife Séverine Serizy cannot reconcile her masochistic fantasies with her everyday life alongside dutiful husband Pierre. When her lovestruck friend Henri mentions a secretive high-class brothel run by Madame Anais, Séverine begins to work there during the day under the name Belle de Jour. But when one of her clients grows possessive, she must try to go back to her normal life.",
+  "stage": false
+ },
+ "665": {
+  "imdb": "tt0052618",
+  "minutes": 212,
+  "status": "Released",
+  "genres": [
+   "History",
+   "Drama",
+   "Adventure",
+   "Action"
+  ],
+  "about": "In ancient Judea, a Jewish aristocrat opposing Roman occupation of his homeland reunites with his childhood friend, now a Roman commander — setting in motion a saga of betrayal, adventure, tragedy, revenge, and faith.",
+  "stage": false
+ },
  "666": {
   "imdb": "tt0140888",
   "minutes": 111,
@@ -186,7 +469,8 @@
   "genres": [
    "Drama"
   ],
-  "about": "An emotional journey of a former school teacher, who writes letters for illiterate people, and a young boy, whose mother has just died, as they search for the father he never knew."
+  "about": "An emotional journey of a former school teacher, who writes letters for illiterate people, and a young boy, whose mother has just died, as they search for the father he never knew.",
+  "stage": false
  },
  "687": {
   "imdb": "tt0112818",
@@ -208,6 +492,29 @@
   ],
   "about": "Manhattan explores how the life of a middle-aged television writer dating a teenage girl is further complicated when he falls in love with his best friend's mistress."
  },
+ "703": {
+  "imdb": "tt0075686",
+  "minutes": 93,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "about": "New York comedian Alvy Singer falls in love with the ditsy Annie Hall.",
+  "stage": false
+ },
+ "763": {
+  "imdb": "tt0103873",
+  "minutes": 103,
+  "status": "Released",
+  "genres": [
+   "Horror",
+   "Comedy"
+  ],
+  "about": "When a Sumatran rat-monkey bites Lionel Cosgrove's mother, she's transformed into a zombie and begins killing (and transforming) the entire town while Lionel races to keep things under control.",
+  "stage": false
+ },
  "773": {
   "imdb": "tt0449059",
   "minutes": 102,
@@ -216,7 +523,30 @@
    "Comedy",
    "Drama"
   ],
-  "about": "A family loaded with quirky, colorful characters piles into an old van and road trips to California for little Olive to compete in a beauty pageant."
+  "about": "A family loaded with quirky, colorful characters piles into an old van and road trips to California for little Olive to compete in a beauty pageant.",
+  "stage": false
+ },
+ "780": {
+  "imdb": "tt0019254",
+  "minutes": 81,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "about": "A classic of the silent age, this film tells the story of the doomed but ultimately canonized 15th-century teenage warrior. On trial for claiming she'd spoken to God, Jeanne d'Arc is subjected to inhumane treatment and scare tactics at the hands of church court officials. Initially bullied into changing her story, Jeanne eventually opts for what she sees as the truth. Her punishment, a famously brutal execution, earns her perpetual martyrdom.",
+  "stage": false
+ },
+ "786": {
+  "imdb": "tt0181875",
+  "minutes": 124,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Music"
+  ],
+  "about": "In 1973, a precocious 15-year-old aspiring rock journalist lands a dream assignment from Rolling Stone to tour with a rising rock band, embarking on a coming-of-age journey as he discovers the exhilarating and heartbreaking realities behind rock stardom.",
+  "stage": false
  },
  "794": {
   "imdb": "tt0075005",
@@ -226,7 +556,34 @@
    "Horror",
    "Thriller"
   ],
-  "about": "Immediately after their miscarriage, the US diplomat Robert Thorn adopts the newborn Damien without the knowledge of his wife. Yet what he doesn’t know is that their new son is the son of the devil."
+  "about": "Immediately after their miscarriage, the US diplomat Robert Thorn adopts the newborn Damien without the knowledge of his wife. Yet what he doesn’t know is that their new son is the son of the devil.",
+  "stage": false
+ },
+ "804": {
+  "imdb": "tt0046250",
+  "minutes": 119,
+  "status": "Released",
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "about": "Overwhelmed by her suffocating schedule, touring European princess Ann takes off for a night while in Rome. When a sedative she took from her doctor kicks in, however, she falls asleep on a park bench and is found by an American reporter, Joe Bradley, who takes her back to his apartment for safety. At work the next morning, Joe finds out Ann's regal identity and bets his editor he can get exclusive interview with her, but romance soon gets in the way.",
+  "stage": false
+ },
+ "812": {
+  "imdb": "tt0103639",
+  "minutes": 91,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Family",
+   "Adventure",
+   "Fantasy",
+   "Romance"
+  ],
+  "about": "In the boorish city of Agrabah, kind-hearted street urchin Aladdin and Princess Jasmine fall in love, although she can only marry a prince. He and power-hungry Grand Vizier Jafar vie for a magic lamp that can fulfill their wishes.",
+  "stage": false
  },
  "814": {
   "imdb": "tt0082010",
@@ -236,7 +593,8 @@
    "Comedy",
    "Horror"
   ],
-  "about": "American tourists David and Jack are savagely attacked by an unidentified animal while hiking on the Yorkshire Moors. After retiring to the home of a beautiful nurse to recuperate, David soon begins experiencing disturbing changes to his body and mind."
+  "about": "American tourists David and Jack are savagely attacked by an unidentified animal while hiking on the Yorkshire Moors. After retiring to the home of a beautiful nurse to recuperate, David soon begins experiencing disturbing changes to his body and mind.",
+  "stage": false
  },
  "820": {
   "imdb": "tt0102138",
@@ -247,7 +605,8 @@
    "Thriller",
    "History"
   ],
-  "about": "Follows the investigation into the assassination of President John F. Kennedy led by New Orleans district attorney Jim Garrison."
+  "about": "Follows the investigation into the assassination of President John F. Kennedy led by New Orleans district attorney Jim Garrison.",
+  "stage": false
  },
  "832": {
   "imdb": "tt0022100",
@@ -258,7 +617,32 @@
    "Thriller",
    "Crime"
   ],
-  "about": "In this classic German thriller, Hans Beckert, a serial killer who preys on children, becomes the focus of a massive Berlin police manhunt. Beckert's heinous crimes are so repellant and disruptive to city life that he is even targeted by others in the seedy underworld network. With both cops and criminals in pursuit, the murderer soon realizes that people are on his trail, sending him into a tense, panicked attempt to escape justice."
+  "about": "In this classic German thriller, Hans Beckert, a serial killer who preys on children, becomes the focus of a massive Berlin police manhunt. Beckert's heinous crimes are so repellant and disruptive to city life that he is even targeted by others in the seedy underworld network. With both cops and criminals in pursuit, the murderer soon realizes that people are on his trail, sending him into a tense, panicked attempt to escape justice.",
+  "stage": false
+ },
+ "851": {
+  "imdb": "tt0037558",
+  "minutes": 86,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "Returning home from a shopping trip to a nearby town, bored suburban housewife Laura Jesson is thrown by happenstance into an acquaintance with virtuous doctor Alec Harvey. Their casual friendship soon develops during their weekly visits into something more emotionally fulfilling than either expected, and they must wrestle with the potential havoc their deepening relationship would have on their lives and the lives of those they love.",
+  "stage": false
+ },
+ "856": {
+  "imdb": "tt0096438",
+  "minutes": 104,
+  "status": "Released",
+  "genres": [
+   "Fantasy",
+   "Animation",
+   "Comedy",
+   "Crime"
+  ],
+  "about": "Toon star Roger is worried that his wife Jessica is playing pattycake with someone else, so the studio hires detective Eddie Valiant to snoop on her. But the stakes are quickly raised when Marvin Acme is found dead and Roger is the prime suspect.",
+  "stage": false
  },
  "861": {
   "imdb": "tt0100802",
@@ -269,7 +653,46 @@
    "Adventure",
    "Science Fiction"
   ],
-  "about": "Construction worker Douglas Quaid's obsession with the planet Mars leads him to visit Rekall, a virtual vacation company that manufactures memories. When something goes wrong during Quaid's memory implant procedure, his life turns upside down, leading him to question what is reality and what isn't."
+  "about": "Construction worker Douglas Quaid's obsession with the planet Mars leads him to visit Rekall, a virtual vacation company that manufactures memories. When something goes wrong during Quaid's memory implant procedure, his life turns upside down, leading him to question what is reality and what isn't.",
+  "stage": false
+ },
+ "862": {
+  "imdb": "tt0114709",
+  "minutes": 81,
+  "status": "Released",
+  "genres": [
+   "Family",
+   "Comedy",
+   "Animation",
+   "Adventure"
+  ],
+  "about": "Led by Woody, Andy's toys live happily in his room until Andy's birthday brings Buzz Lightyear onto the scene. Afraid of losing his place in Andy's heart, Woody plots against Buzz. But when circumstances separate Buzz and Woody from their owner, the duo eventually learns to put aside their differences.",
+  "stage": false
+ },
+ "863": {
+  "imdb": "tt0120363",
+  "minutes": 92,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family"
+  ],
+  "about": "Andy heads off to Cowboy Camp, leaving his toys to their own devices. Things shift into high gear when an obsessive toy collector named Al McWhiggen, owner of Al's Toy Barn kidnaps Woody. Andy's toys mount a daring rescue mission, Buzz Lightyear meets his match and Woody has to decide where he and his heart truly belong.",
+  "stage": false
+ },
+ "871": {
+  "imdb": "tt0063442",
+  "minutes": 112,
+  "status": "Released",
+  "genres": [
+   "Science Fiction",
+   "Adventure",
+   "Drama",
+   "Action"
+  ],
+  "about": "Astronaut Taylor crash lands on a distant planet ruled by apes who use a primitive race of humans for experimentation and sport. Soon Taylor finds himself among the hunted, his life in the hands of a benevolent chimpanzee scientist.",
+  "stage": false
  },
  "872": {
   "imdb": "tt0045152",
@@ -279,7 +702,8 @@
    "Comedy",
    "Romance"
   ],
-  "about": "In 1927 Hollywood, a silent film star falls for a chorus girl just as he and his paranoid screen partner struggle to make the difficult transition to talking pictures."
+  "about": "In 1927 Hollywood, a silent film star falls for a chorus girl just as he and his paranoid screen partner struggle to make the difficult transition to talking pictures.",
+  "stage": false
  },
  "874": {
   "imdb": "tt0060665",
@@ -337,6 +761,30 @@
   ],
   "about": "During America’s Civil War, Union spies steal engineer Johnnie Gray's beloved locomotive, 'The General'—with Johnnie's lady love aboard an attached boxcar—and he single-handedly must do all in his power to both get The General back and to rescue Annabelle."
  },
+ "979": {
+  "imdb": "tt0290673",
+  "minutes": 97,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Thriller",
+   "Crime"
+  ],
+  "about": "A woman’s lover and her ex-boyfriend take justice into their own hands after she becomes the victim of a rapist. Because some acts can’t be undone. Because man is an animal. Because the desire for vengeance is a natural impulse. Because most crimes remain unpunished.",
+  "stage": false
+ },
+ "984": {
+  "imdb": "tt0066999",
+  "minutes": 102,
+  "status": "Released",
+  "genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ],
+  "about": "When a madman dubbed 'Scorpio' terrorizes San Francisco, hard-nosed cop, Harry Callahan – famous for his take-no-prisoners approach to law enforcement – is tasked with hunting down the psychopath.",
+  "stage": false
+ },
  "993": {
   "imdb": "tt0069281",
   "minutes": 138,
@@ -347,6 +795,18 @@
    "Crime"
   ],
   "about": "A man who loves games and theatre invites his wife's lover to meet, setting up a battle of wits with potentially deadly results."
+ },
+ "1213": {
+  "imdb": "tt0134119",
+  "minutes": 140,
+  "status": "Released",
+  "genres": [
+   "Thriller",
+   "Crime",
+   "Drama"
+  ],
+  "about": "Tom Ripley is a calculating young man who believes it's better to be a fake somebody than a real nobody. Opportunity knocks in the form of a wealthy U.S. shipbuilder who hires Tom to travel to Italy to bring back his playboy son, Dickie. Ripley worms his way into the idyllic lives of Dickie and his girlfriend, plunging into a daring scheme of duplicity, lies and murder.",
+  "stage": false
  },
  "1245": {
   "imdb": "tt0107943",
@@ -369,6 +829,18 @@
   ],
   "about": "Fifty years into the future, the sun is dying, and Earth is threatened by arctic temperatures. A team of astronauts is sent to revive the Sun — but the mission fails. Seven years later, a new team is sent to finish the mission as mankind’s last hope."
  },
+ "1368": {
+  "imdb": "tt0083944",
+  "minutes": 93,
+  "status": "Released",
+  "genres": [
+   "Action",
+   "Thriller",
+   "Drama"
+  ],
+  "about": "When former Green Beret John Rambo is harassed by local law enforcement and arrested for vagrancy, he is forced to flee into the mountains and wage an escalating one-man war against his pursuers.",
+  "stage": false
+ },
  "1372": {
   "imdb": "tt0450259",
   "minutes": 143,
@@ -380,6 +852,28 @@
   ],
   "about": "An ex-mercenary turned smuggler. A Mende fisherman. Amid the explosive civil war overtaking 1999 Sierra Leone, these men join for two desperate missions: recovering a rare pink diamond of immense value and rescuing the fisherman's son, conscripted as a child soldier into the brutal rebel forces ripping a swath of torture and bloodshed countrywide."
  },
+ "1412": {
+  "imdb": "tt0098724",
+  "minutes": 101,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "Ann, a frustrated wife, enters into counseling due to a troubled marriage. Unbeknownst to her, her husband John has begun an affair with her sister. When John’s best friend Graham arrives, his penchant for interviewing women about their sex lives forever changes John and Ann’s rocky marriage.",
+  "stage": false
+ },
+ "1544": {
+  "imdb": "tt0421994",
+  "minutes": 93,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "about": "During her wedding ceremony, Rachel notices Luce in the audience and feels instantly drawn to her. The two women become close friends, and when Rachel learns that Luce is a lesbian, she realizes that despite her happy marriage to Heck, she is falling for Luce. As she questions her sexual orientation, Rachel must decide between her stable relationship with Heck and her exhilarating new romance with Luce.",
+  "stage": false
+ },
  "1548": {
   "imdb": "tt0162346",
   "minutes": 111,
@@ -388,7 +882,8 @@
    "Comedy",
    "Drama"
   ],
-  "about": "Two quirky and cynical teenage girls try to figure out what to do with their lives following high school graduation. After they play a prank on an eccentric, middle-aged record collector, one of them befriends him, which causes a rift in the girls’ friendship."
+  "about": "Two quirky and cynical teenage girls try to figure out what to do with their lives following high school graduation. After they play a prank on an eccentric, middle-aged record collector, one of them befriends him, which causes a rift in the girls’ friendship.",
+  "stage": false
  },
  "1579": {
   "imdb": "tt0472043",
@@ -399,7 +894,8 @@
    "Drama",
    "History"
   ],
-  "about": "Set in the Mayan civilization, when a man's idyllic presence is brutally disrupted by a violent invading force, he is taken on a perilous journey to a world ruled by fear and oppression where a harrowing end awaits him. Through a twist of fate and spurred by the power of his love for his woman and his family he will make a desperate break to return home and to ultimately save his way of life."
+  "about": "Set in the Mayan civilization, when a man's idyllic presence is brutally disrupted by a violent invading force, he is taken on a perilous journey to a world ruled by fear and oppression where a harrowing end awaits him. Through a twist of fate and spurred by the power of his love for his woman and his family he will make a desperate break to return home and to ultimately save his way of life.",
+  "stage": false
  },
  "1621": {
   "imdb": "tt0086465",
@@ -420,7 +916,8 @@
    "Mystery",
    "Thriller"
   ],
-  "about": "Two FBI agents investigating the murder of civil rights workers during the 60s seek to breach the conspiracy of silence in a small Southern town where segregation divides black and white. The younger agent trained in FBI school runs up against the small town ways of his partner, a former sheriff."
+  "about": "Two FBI agents investigating the murder of civil rights workers during the 60s seek to breach the conspiracy of silence in a small Southern town where segregation divides black and white. The younger agent trained in FBI school runs up against the small town ways of his partner, a former sheriff.",
+  "stage": false
  },
  "1672": {
   "imdb": "tt0082949",
@@ -433,6 +930,29 @@
   ],
   "about": "Josselin Beaumont, a French secret agent, is tasked with assassinating Njala, the president for life of Malawi in Africa. A shift in French policy means that assassinating Njala is no longer an option. But instead of recalling their agent, high-ranking officials deliberately sacrifice Beaumont by handing him over to the Malawian authorities. Arrested, tried, and imprisoned, he nevertheless manages to escape. Back in Paris after a two-year absence, he informs his superiors through Colonel Martin that he will fulfill his contract during Njala’s upcoming official visit to Paris between the 12th and 15th of this month, and that he has a few scores to settle with the D.G.S.E. The question is, should Beaumont be stopped or not?"
  },
+ "1678": {
+  "imdb": "tt0047034",
+  "minutes": 96,
+  "status": "Released",
+  "genres": [
+   "Thriller",
+   "Horror",
+   "Science Fiction"
+  ],
+  "about": "Japan is thrown into a panic after several ships are sunk near Odo Island. An expedition to the island led by Dr. Kyohei Yamane soon discover something far more devastating than imagined in the form of a 50 meter tall monster whom the natives call Gojira. Now the monster begins a rampage that threatens to destroy not only Japan, but the rest of the world as well.",
+  "stage": false
+ },
+ "1791": {
+  "imdb": "tt0254686",
+  "minutes": 131,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "Erika Kohut, a sexually repressed piano teacher living with her domineering mother, meets a young man who starts romantically pursuing her.",
+  "stage": false
+ },
  "1933": {
   "imdb": "tt0230600",
   "minutes": 101,
@@ -442,7 +962,8 @@
    "Mystery",
    "Thriller"
   ],
-  "about": "Grace is a religious woman who lives in an old house kept dark because her two children, Anne and Nicholas, have a rare sensitivity to light. When the family begins to suspect the house is haunted, Grace fights to protect her children at any cost in the face of strange events and disturbing visions."
+  "about": "Grace is a religious woman who lives in an old house kept dark because her two children, Anne and Nicholas, have a rare sensitivity to light. When the family begins to suspect the house is haunted, Grace fights to protect her children at any cost in the face of strange events and disturbing visions.",
+  "stage": false
  },
  "1939": {
   "imdb": "tt0037008",
@@ -452,7 +973,8 @@
    "Drama",
    "Mystery"
   ],
-  "about": "A police detective falls in love with the woman whose murder he's investigating."
+  "about": "A police detective falls in love with the woman whose murder he's investigating.",
+  "stage": false
  },
  "1999": {
   "imdb": "tt0247425",
@@ -474,6 +996,19 @@
   ],
   "about": "In 1970s Iran, Marjane 'Marji' Satrapi watches events through her young eyes and her idealistic family of a long dream being fulfilled of the hated Shah's defeat in the Iranian Revolution of 1979. However as Marji grows up, she witnesses first hand how the new Iran, now ruled by Islamic fundamentalists, has become a repressive tyranny on its own."
  },
+ "2062": {
+  "imdb": "tt0382932",
+  "minutes": 111,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family",
+   "Fantasy"
+  ],
+  "about": "In one of Paris's finest restaurants, Remy, a determined young rat, dreams of becoming a renowned French chef. Torn between his family's wishes and his true calling, Remy and his pal Linguini set in motion a hilarious chain of events that turns the City of Lights upside down.",
+  "stage": false
+ },
  "2323": {
   "imdb": "tt0097351",
   "minutes": 105,
@@ -484,6 +1019,18 @@
   ],
   "about": "Ray Kinsella is an Iowa farmer who hears a mysterious voice telling him to turn his cornfield into a baseball diamond. He does, but the voice's directions don't stop -- even after the spirits of deceased ballplayers turn up to play."
  },
+ "2433": {
+  "imdb": "tt0062873",
+  "minutes": 126,
+  "status": "Released",
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "about": "In the seaside town of Rochefort, twin sisters Delphine and Solange dream of love and artistic fulfillment beyond their quiet lives. As sailors, artists, musicians, and chance visitors pass through town during a weekend fair, a web of near-misses and romantic longing brings ideal partners tantalizingly close—without their realizing it.",
+  "stage": false
+ },
  "2457": {
   "imdb": "tt0037674",
   "minutes": 190,
@@ -493,6 +1040,31 @@
    "Romance"
   ],
   "about": "In a chaotic 19th-century Paris teeming with aristocrats, thieves, psychics, and courtesans, theater mime Baptiste is in love with the mysterious actress Garance. But Garance, in turn, is loved by three other men: pretentious actor Frederick, conniving thief Lacenaire, and Count Edouard of Montray."
+ },
+ "2493": {
+  "imdb": "tt0093779",
+  "minutes": 99,
+  "status": "Released",
+  "genres": [
+   "Fantasy",
+   "Comedy",
+   "Romance",
+   "Adventure"
+  ],
+  "about": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing.",
+  "stage": false
+ },
+ "2657": {
+  "imdb": "tt0120789",
+  "minutes": 124,
+  "status": "Released",
+  "genres": [
+   "Fantasy",
+   "Comedy",
+   "Drama"
+  ],
+  "about": "Geeky teenager David and his popular twin sister, Jennifer, get sucked into the black-and-white world of a 1950s TV sitcom called \"Pleasantville,\" and find a world where everything is peachy keen all the time. But when Jennifer's modern attitude disrupts Pleasantville's peaceful but boring routine, she literally brings color into its life.",
+  "stage": false
  },
  "2759": {
   "imdb": "tt0109045",
@@ -524,6 +1096,18 @@
   ],
   "about": "In the not-too-distant future, the evil Dr. Forrester forces a temp named Mike into a series of experiments, where he's forced to watch cheesy movies so the mad scientist can monitor his mind. However, as Mike can't control where the movies begin or end, he'll try to keep his sanity with the help of his robot friends."
  },
+ "3082": {
+  "imdb": "tt0027977",
+  "minutes": 87,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "about": "A bumbling tramp desires to build a home with a young woman, yet is thwarted time and time again by his lack of experience and habit of being in the wrong place at the wrong time...",
+  "stage": false
+ },
  "3085": {
   "imdb": "tt0032599",
   "minutes": 92,
@@ -544,7 +1128,8 @@
    "Comedy",
    "Music"
   ],
-  "about": "The intersecting stories of twenty-four characters—from country star to wannabe to reporter to waitress—and their connection through the music business in Nashville, Tennessee."
+  "about": "The intersecting stories of twenty-four characters—from country star to wannabe to reporter to waitress—and their connection through the music business in Nashville, Tennessee.",
+  "stage": false
  },
  "3176": {
   "imdb": "tt0266308",
@@ -568,6 +1153,50 @@
   ],
   "about": "Former detective Nick Charles has retired from police work, preferring a life of cocktails, parties, and relaxation with his wealthy wife, Nora. Their holiday is interrupted when the daughter of Nick’s former client asks for help finding her missing father, eccentric inventor Clyde Wynant. When Wynant’s body is discovered, Nick is drawn back into the investigation, with Nora eagerly joining him. As the couple questions Wynant’s family, friends, and business associates, a tangled web of greed, deception, and murder begins to unravel."
  },
+ "3558": {
+  "imdb": "tt0172493",
+  "minutes": 127,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "Set in the changing world of the late 1960s, Susanna Kaysen's prescribed \"short rest\" from a psychiatrist she had met only once becomes a strange, unknown journey into Alice's Wonderland, where she struggles with the thin line between normal and crazy. Susanna soon realizes how hard it is to get out once she has been committed, and she ultimately has to choose between the world of people who belong inside or the difficult world of reality outside.",
+  "stage": false
+ },
+ "4147": {
+  "imdb": "tt0257044",
+  "minutes": 117,
+  "status": "Released",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "about": "Mike Sullivan works as a hit man for crime boss John Rooney. Sullivan views Rooney as a father figure, however after his son is witness to a killing, Mike Sullivan finds himself on the run in attempt to save the life of his son and at the same time looking for revenge on those who wronged him.",
+  "stage": false
+ },
+ "4148": {
+  "imdb": "tt0959337",
+  "minutes": 119,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "A young couple living in a Connecticut suburb during the mid-1950s struggle to come to terms with their personal problems while trying to raise their two children. Based on a novel by Richard Yates.",
+  "stage": false
+ },
+ "4347": {
+  "imdb": "tt0783233",
+  "minutes": 123,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "A young girl irrevocably changes the course of several lives when she accuses her older sister's lover of a crime he did not commit.",
+  "stage": false
+ },
  "4480": {
   "imdb": "tt0091288",
   "minutes": 122,
@@ -576,6 +1205,17 @@
    "Drama"
   ],
   "about": "In a rural French village, an old man and his only remaining relative cast their covetous eyes on an adjoining vacant property. They need its spring water for growing their flowers, and are dismayed to hear that the man who has inherited it is moving in. They block up the spring and watch as their new neighbour tries to keep his crops watered from wells far afield through the hot summer. Though they see his desperate efforts are breaking his health and his wife and daughter's hearts, they think only of getting the water."
+ },
+ "4512": {
+  "imdb": "tt0443680",
+  "minutes": 160,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Western"
+  ],
+  "about": "Outlaw Jesse James is rumored to be the 'fastest gun in the West'. An eager recruit into James' notorious gang, Robert Ford eventually grows jealous of the famed outlaw and, when Robert and his brother sense an opportunity to kill James, their murderous action elevates their target to near mythical status.",
+  "stage": false
  },
  "4584": {
   "imdb": "tt0114388",
@@ -586,6 +1226,30 @@
    "Romance"
   ],
   "about": "The Dashwood sisters, sensible Elinor and passionate Marianne, learn that their prospects of marriage seem doomed by their family's sudden loss of fortune. After Henry Dashwood dies unexpectedly, his estate must pass on by law to his son. These circumstances leave Mr. Dashwood's wife and daughters without a home and with barely enough money to live on. As Elinor and Marianne struggle to find romantic fulfillment in a society obsessed with financial and social status, they must learn to mix sense with sensibility in their dealings with both money and men."
+ },
+ "4771": {
+  "imdb": "tt0452623",
+  "minutes": 113,
+  "status": "Released",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Mystery"
+  ],
+  "about": "When 4 year old Amanda McCready disappears from her home and the police make little headway in solving the case, the girl's aunt, Beatrice McCready hires two private detectives, Patrick Kenzie and Angie Gennaro. The detectives freely admit that they have little experience with this type of case, but the family wants them for two reasons—they're not cops and they know the tough neighborhood in which they all live.",
+  "stage": false
+ },
+ "5548": {
+  "imdb": "tt0093870",
+  "minutes": 102,
+  "status": "Released",
+  "genres": [
+   "Action",
+   "Thriller",
+   "Science Fiction"
+  ],
+  "about": "In a violent, near-apocalyptic Detroit, evil corporation Omni Consumer Products wins a contract from the city government to privatize the police force. To test their crime-eradicating cyborgs, the company leads street cop Alex Murphy into an armed confrontation with crime lord Boddicker so they can use his body to support their untested RoboCop prototype. But when RoboCop learns of the company's nefarious plans, he turns on his masters.",
+  "stage": false
  },
  "5925": {
   "imdb": "tt0057115",
@@ -609,6 +1273,29 @@
   ],
   "about": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander."
  },
+ "6114": {
+  "imdb": "tt0103874",
+  "minutes": 128,
+  "status": "Released",
+  "genres": [
+   "Romance",
+   "Horror"
+  ],
+  "about": "Count Dracula, a 15th-century prince, is condemned to live off the blood of the living for eternity. Young lawyer Jonathan Harker is sent to Dracula's castle to finalise a land deal, but when the Count sees a photo of Harker's fiancée, Mina, the spitting image of his dead wife, he imprisons him and sets off for London to track her down.",
+  "stage": false
+ },
+ "6396": {
+  "imdb": "tt0133189",
+  "minutes": 97,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Music"
+  ],
+  "about": "Two former geeks become 1980s punks, then party and go to concerts while deciding what to do with their lives.",
+  "stage": false
+ },
  "6404": {
   "imdb": "tt0079641",
   "minutes": 107,
@@ -618,6 +1305,40 @@
    "Horror"
   ],
   "about": "A real estate agent leaves behind his beautiful wife to go to Transylvania to visit the mysterious Count Dracula and formalize the purchase of a property in Wismar."
+ },
+ "6949": {
+  "imdb": "tt0069495",
+  "minutes": 94,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Crime",
+   "Romance"
+  ],
+  "about": "The accidental mix-up of four identical plaid overnight bags leads to a series of increasingly wild and wacky situations.",
+  "stage": false
+ },
+ "7452": {
+  "imdb": "tt0097108",
+  "minutes": 124,
+  "status": "Released",
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "about": "When churlish mobster Albert Spica acquires an upscale French restaurant in London, he dines there nightly, effectively scaring off the clientele with his bad manners. His wife, Georgina, is especially disgusted by him, and soon begins an affair with regular guest Michael. Despite their best efforts to keep it secret, Spica learns about their trysts, and he plots a terrible revenge.",
+  "stage": false
+ },
+ "8329": {
+  "imdb": "tt1038988",
+  "minutes": 78,
+  "status": "Released",
+  "genres": [
+   "Horror",
+   "Mystery"
+  ],
+  "about": "A television reporter and cameraman follow emergency workers into a dark apartment building and are quickly locked inside with something terrifying.",
+  "stage": false
  },
  "8463": {
   "imdb": "tt0096289",
@@ -630,6 +1351,18 @@
   ],
   "about": "Arnold Beckoff is looking for love and acceptance, but as a Jewish, gay man working as a drag queen in 1970s New York City, neither come easily."
  },
+ "8619": {
+  "imdb": "tt0311113",
+  "minutes": 138,
+  "status": "Released",
+  "genres": [
+   "Adventure",
+   "Drama",
+   "War"
+  ],
+  "about": "After an abrupt and violent encounter with a French warship inflicts severe damage upon his ship, a captain of the British Royal Navy begins a chase over two oceans to capture or destroy the enemy, though he must weigh his commitment to duty and ferocious pursuit of glory against the safety of his devoted crew, including the ship's thoughtful surgeon, his best friend.",
+  "stage": false
+ },
  "8810": {
   "imdb": "tt0082694",
   "minutes": 96,
@@ -639,7 +1372,8 @@
    "Thriller",
    "Science Fiction"
   ],
-  "about": "Max Rockatansky returns as the heroic loner who drives the dusty roads of a postapocalyptic Australian Outback in an unending search for gasoline. Arrayed against him and the other scraggly defendants of a fuel-depot encampment are the bizarre warriors commanded by the charismatic Lord Humungus, a violent leader whose scruples are as barren as the surrounding landscape."
+  "about": "Max Rockatansky returns as the heroic loner who drives the dusty roads of a postapocalyptic Australian Outback in an unending search for gasoline. Arrayed against him and the other scraggly defendants of a fuel-depot encampment are the bizarre warriors commanded by the charismatic Lord Humungus, a violent leader whose scruples are as barren as the surrounding landscape.",
+  "stage": false
  },
  "8942": {
   "imdb": "tt1152850",
@@ -659,7 +1393,20 @@
    "Thriller",
    "Crime"
   ],
-  "about": "Corky, a tough female ex-convict working on an apartment renovation in a Chicago building, meets a couple living next door, Caesar, a paranoid mobster, and Violet, his seductive girlfriend, who is immediately attracted to her."
+  "about": "Corky, a tough female ex-convict working on an apartment renovation in a Chicago building, meets a couple living next door, Caesar, a paranoid mobster, and Violet, his seductive girlfriend, who is immediately attracted to her.",
+  "stage": false
+ },
+ "9430": {
+  "imdb": "tt0139239",
+  "minutes": 102,
+  "status": "Released",
+  "genres": [
+   "Crime",
+   "Comedy",
+   "Thriller"
+  ],
+  "about": "A supermarket clerk decides to step in for an absent drug dealer, setting off an explosive, comedic chain of events.",
+  "stage": false
  },
  "9451": {
   "imdb": "tt0126886",
@@ -670,6 +1417,52 @@
   ],
   "about": "A high school teacher meets his match in an over-achieving student politician."
  },
+ "9464": {
+  "imdb": "tt0118789",
+  "minutes": 110,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance",
+   "Comedy"
+  ],
+  "about": "Billy is released after five years in prison. In the next moment, he kidnaps teenage student Layla and visits his parents with her, pretending she is his girlfriend and they will soon marry.",
+  "stage": false
+ },
+ "9475": {
+  "imdb": "tt0105323",
+  "minutes": 156,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "Charlie Simms is a student at a private preparatory school who comes from a poor family. To earn the money for his flight home to Gresham, Oregon for Christmas, Charlie takes a job over Thanksgiving looking after retired U.S. Army officer Lieutenant Colonel Frank Slade, a cantankerous middle-aged man who lives with his niece and her family.",
+  "stage": false
+ },
+ "9504": {
+  "imdb": "tt0104348",
+  "minutes": 100,
+  "status": "Released",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Mystery"
+  ],
+  "about": "An examination of the machinations behind the scenes at a real estate office. Unscrupulous salesmen try to hawk dubious real estate to suckers.",
+  "stage": false
+ },
+ "9539": {
+  "imdb": "tt1029234",
+  "minutes": 99,
+  "status": "Released",
+  "genres": [
+   "Horror",
+   "Drama",
+   "Thriller"
+  ],
+  "about": "A young woman’s quest for revenge against the people who kidnapped and tortured her as a child leads her and her best friend, also a victim of child abuse, on a terrifying journey into a living hell of depravity.",
+  "stage": false
+ },
  "9549": {
   "imdb": "tt0086197",
   "minutes": 193,
@@ -679,6 +1472,64 @@
    "History"
   ],
   "about": "At the dawn of the Space Race, seven test pilots set out to become the first American astronauts to enter space. However, the road to making history brings momentous challenges."
+ },
+ "9571": {
+  "imdb": "tt0106677",
+  "minutes": 102,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "about": "The adventures of a group of Texas teens on their last day of school in 1976, centering on student Randall Floyd, who moves easily among stoners, jocks and geeks. Floyd is a star athlete, but he also likes smoking weed, which presents a conundrum when his football coach demands he sign a \"no drugs\" pledge.",
+  "stage": false
+ },
+ "9589": {
+  "imdb": "tt0082176",
+  "minutes": 131,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "A teen girl in 1970s Berlin becomes addicted to heroin. Everything in her life slowly begins to distort and disappear as she befriends a small crew of junkies and falls in love with a drug-abusing male prostitute.",
+  "stage": false
+ },
+ "9675": {
+  "imdb": "tt0375063",
+  "minutes": 127,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "about": "Two middle-aged men embark on a spiritual journey through Californian wine country. One is an unpublished novelist suffering from depression, and the other is only days away from walking down the aisle.",
+  "stage": false
+ },
+ "9741": {
+  "imdb": "tt0217869",
+  "minutes": 106,
+  "status": "Released",
+  "genres": [
+   "Thriller",
+   "Drama",
+   "Mystery"
+  ],
+  "about": "An ordinary man makes an extraordinary discovery when a train accident leaves his fellow passengers dead — and him unscathed. The answer to this mystery could lie with the mysterious Elijah Price, a man who suffers from a disease that renders his bones as fragile as glass.",
+  "stage": false
+ },
+ "9806": {
+  "imdb": "tt0317705",
+  "minutes": 115,
+  "status": "Released",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Animation",
+   "Family"
+  ],
+  "about": "Bob Parr has given up his superhero days to log in time as an insurance adjuster and raise his three children with his formerly heroic wife in suburbia. But when he receives a mysterious assignment, it's time to get back into costume.",
+  "stage": false
  },
  "9837": {
   "imdb": "tt0120794",
@@ -692,6 +1543,18 @@
   ],
   "about": "The strong bond between two Royal Egyptian brothers is challenged when their chosen responsibilities set them at odds, with extraordinary consequences."
  },
+ "10193": {
+  "imdb": "tt0435761",
+  "minutes": 103,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Family",
+   "Comedy"
+  ],
+  "about": "Woody, Buzz, and the rest of Andy's toys haven't been played with in years. With Andy about to go to college, the gang find themselves accidentally left at a nefarious day care center. The toys must band together to escape and return home to Andy.",
+  "stage": false
+ },
  "10217": {
   "imdb": "tt0120255",
   "minutes": 112,
@@ -700,6 +1563,68 @@
    "Drama"
   ],
   "about": "A small mountain community in Canada is devastated when a school bus accident leaves more than a dozen of its children dead. A big-city lawyer arrives to help the survivors' and victims' families prepare a class-action suit, but his efforts only seem to push the townspeople further apart. At the same time, one teenage survivor of the accident has to reckon with the loss of innocence brought about by a different kind of damage."
+ },
+ "10223": {
+  "imdb": "tt0120324",
+  "minutes": 121,
+  "status": "Released",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "about": "Captivated by the lure of sudden wealth, the quiet rural lives of two brothers erupt into conflicts of greed, paranoia and distrust when over $4 million in cash is discovered at the remote site of a downed small airplane. Their simple plan to retain the money while avoiding detection opens a Pandora's box when the fear of getting caught triggers panicked behavior and leads to virulent consequences.",
+  "stage": false
+ },
+ "10234": {
+  "imdb": "tt0119167",
+  "minutes": 109,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Horror",
+   "Thriller"
+  ],
+  "about": "Two psychotic young men take a mother, father, and son hostage in their vacation cabin and force them to play sadistic \"games\" with one another for their own amusement.",
+  "stage": false
+ },
+ "10315": {
+  "imdb": "tt0432283",
+  "minutes": 87,
+  "status": "Released",
+  "genres": [
+   "Adventure",
+   "Animation",
+   "Comedy",
+   "Family"
+  ],
+  "about": "The Fantastic Mr. Fox, bored with his current life, plans a heist against the three local farmers. The farmers, tired of sharing their chickens with the sly fox, seek revenge against him and his family.",
+  "stage": false
+ },
+ "10322": {
+  "imdb": "tt0078841",
+  "minutes": 130,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "about": "A simple-minded gardener named Chance has spent all his life in the Washington D.C. house of an old man. When the man dies, Chance is put out on the street with no knowledge of the world except what he has learned from television.",
+  "stage": false
+ },
+ "10386": {
+  "imdb": "tt0129167",
+  "minutes": 86,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Drama",
+   "Family",
+   "Science Fiction",
+   "Adventure"
+  ],
+  "about": "In the small town of Rockwell, Maine in October 1957, a giant metal machine befriends a nine-year-old boy and ultimately finds its humanity by unselfishly saving people from their own fears and prejudices.",
+  "stage": false
  },
  "10403": {
   "imdb": "tt0105151",
@@ -710,7 +1635,8 @@
    "Drama",
    "Thriller"
   ],
-  "about": "A Hollywood studio executive is being sent death threats by a writer whose script he rejected - but which one?"
+  "about": "A Hollywood studio executive is being sent death threats by a writer whose script he rejected - but which one?",
+  "stage": false
  },
  "10404": {
   "imdb": "tt0101640",
@@ -720,6 +1646,16 @@
    "Drama"
   ],
   "about": "In 1920s China, 19-year-old Songlian becomes a concubine of a powerful lord and is forced to compete with his three wives for the privileges gained."
+ },
+ "10490": {
+  "imdb": "tt0157503",
+  "minutes": 98,
+  "status": "Released",
+  "genres": [
+   "Comedy"
+  ],
+  "about": "In a small Minnesota town, the annual beauty pageant is being covered by a TV crew. Former winner Gladys Leeman wants to make sure her daughter follows in her footsteps; explosions, falling lights, and trailer fires prove that. As the Leemans are the richest family in town, the police are pretty relaxed about it all. Despite everything, main rival (but sweet) Amber Atkins won't give up without a fight.",
+  "stage": false
  },
  "10515": {
   "imdb": "tt0092067",
@@ -745,6 +1681,18 @@
   ],
   "about": "A graduate student and obsessive runner in New York is drawn into a mysterious plot involving his brother, a member of the secretive Division."
  },
+ "10576": {
+  "imdb": "tt0086154",
+  "minutes": 113,
+  "status": "Released",
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Thriller"
+  ],
+  "about": "Norman Bates is declared sane and released from the facility in which he was being held, despite the complaints of Lila Loomis, sister of his most famous victim. Is he really cured, or will he kill again?",
+  "stage": false
+ },
  "10608": {
   "imdb": "tt0103850",
   "minutes": 102,
@@ -764,7 +1712,31 @@
    "Adventure",
    "Thriller"
   ],
-  "about": "Intent on seeing the Cahulawassee River before it's turned into one huge lake, outdoor fanatic Lewis Medlock takes his friends on a river-rafting trip they'll never forget into the dangerous American back-country."
+  "about": "Intent on seeing the Cahulawassee River before it's turned into one huge lake, outdoor fanatic Lewis Medlock takes his friends on a river-rafting trip they'll never forget into the dangerous American back-country.",
+  "stage": false
+ },
+ "10681": {
+  "imdb": "tt0910970",
+  "minutes": 98,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Family",
+   "Science Fiction"
+  ],
+  "about": "After hundreds of lonely years of doing what he was built for, the curious and lovable robot WALL·E discovers a new purpose in life when he meets a sleek robot named EVE.",
+  "stage": false
+ },
+ "10683": {
+  "imdb": "tt0147612",
+  "minutes": 140,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "about": "The lives of several individuals intertwine as they go about their lives in their own unique ways, engaging in acts which society as a whole might find disturbing in a desperate search for human connection.",
+  "stage": false
  },
  "10705": {
   "imdb": "tt0097499",
@@ -786,6 +1758,28 @@
    "Drama"
   ],
   "about": "Jacek climbs into the taxi driven by Waldemar, tells him to drive to a remote location, then brutally strangles him, seemingly without motive."
+ },
+ "10776": {
+  "imdb": "tt0091419",
+  "minutes": 94,
+  "status": "Released",
+  "genres": [
+   "Horror",
+   "Comedy"
+  ],
+  "about": "Seymour Krelborn is a nerdy orphan working at Mushnik's, a flower shop in urban Skid Row. He harbors a crush on fellow co-worker, Audrey Fulquard, and is berated by Mr. Mushnik daily. One day, Seymour finds a very mysterious unidentified plant which he calls Audrey II. The plant seems to have a craving for blood and soon begins to sing for its supper.",
+  "stage": false
+ },
+ "10778": {
+  "imdb": "tt0243133",
+  "minutes": 116,
+  "status": "Released",
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "about": "A tale of murder, crime and punishment set in the summer of 1949. Ed Crane, a barber in a small California town, is dissatisfied with his life, but his wife Doris' infidelity and a mysterious opportunity presents him with a chance to change it.",
+  "stage": false
  },
  "10835": {
   "imdb": "tt0097202",
@@ -809,6 +1803,18 @@
   ],
   "about": "A look at President Richard M. Nixon—a man carrying the fate of the world on his shoulders while battling the self-destructive demands from within—spanning his troubled boyhood in California to the shocking Watergate scandal that would end his Presidency."
  },
+ "10925": {
+  "imdb": "tt0089907",
+  "minutes": 91,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Horror",
+   "Science Fiction"
+  ],
+  "about": "Two employees at a medical supply warehouse accidentally release a toxic gas from a misplaced top-secret U.S. Army shipment, causing the dead to rise from a nearby cemetery with an insatiable hunger for human brains.",
+  "stage": false
+ },
  "11010": {
   "imdb": "tt0110877",
   "minutes": 114,
@@ -819,6 +1825,16 @@
    "Romance"
   ],
   "about": "Simple Italian postman learns to love poetry while delivering mail to a famous poet; he uses this to woo local beauty Beatrice."
+ },
+ "11023": {
+  "imdb": "tt0328538",
+  "minutes": 100,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "When 13-year-old Tracy befriends Evie, the most popular girl in school, her life is turned upside down as Evie introduces her to a world of sex, drugs, and money. But it isn’t long before Tracy’s new lifestyle begins to take a heavy toll on her and her family.",
+  "stage": false
  },
  "11031": {
   "imdb": "tt0088258",
@@ -838,7 +1854,8 @@
    "Horror",
    "Drama"
   ],
-  "about": "Seven years after the death of his wife, widower Shigeharu seeks advice on how to find a new wife from a colleague. Taking advantage of their position as a film company, they stage an audition. Interviewing a series of women, Shigeharu is enchanted by the quiet Asami. But soon things take a twisted turn as Asami isn’t what she seems to be."
+  "about": "Seven years after the death of his wife, widower Shigeharu seeks advice on how to find a new wife from a colleague. Taking advantage of their position as a film company, they stage an audition. Interviewing a series of women, Shigeharu is enchanted by the quiet Asami. But soon things take a twisted turn as Asami isn’t what she seems to be.",
+  "stage": false
  },
  "11159": {
   "imdb": "tt0117589",
@@ -847,7 +1864,29 @@
   "genres": [
    "Drama"
   ],
-  "about": "After her adoptive mother dies, Hortense, a successful black optometrist, seeks out her birth mother. She's shocked when her research leads her to Cynthia, a working class white woman."
+  "about": "After her adoptive mother dies, Hortense, a successful black optometrist, seeks out her birth mother. She's shocked when her research leads her to Cynthia, a working class white woman.",
+  "stage": false
+ },
+ "11167": {
+  "imdb": "tt0054167",
+  "minutes": 101,
+  "status": "Released",
+  "genres": [
+   "Thriller",
+   "Horror"
+  ],
+  "about": "Armed with his killer camera, photographer and filmmaker Mark Lewis unleashes the traumas of his childhood by murdering women and recording their deaths—until he falls for his downstairs neighbor, and finds himself struggling against his dark compulsions.",
+  "stage": false
+ },
+ "11171": {
+  "imdb": "tt0370986",
+  "minutes": 105,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "A teenage hustler and a young man obsessed with alien abductions cross paths, together discovering a horrible, liberating truth.",
+  "stage": false
  },
  "11202": {
   "imdb": "tt0066206",
@@ -903,7 +1942,20 @@
    "Comedy",
    "Drama"
   ],
-  "about": "An unattractive 7th grader struggles to cope with suburban life as the middle child with inattentive parents and bullies at school."
+  "about": "An unattractive 7th grader struggles to cope with suburban life as the middle child with inattentive parents and bullies at school.",
+  "stage": false
+ },
+ "11542": {
+  "imdb": "tt0080360",
+  "minutes": 103,
+  "status": "Released",
+  "genres": [
+   "Horror",
+   "Science Fiction",
+   "Thriller"
+  ],
+  "about": "A research scientist explores the boundaries and frontiers of human consciousness. Using sensory deprivation and hallucinogenic mixtures from Native American shamans, he explores these altered states of cognizance and finds that memory, time, and reality itself are states of mind.",
+  "stage": false
  },
  "11549": {
   "imdb": "tt0049366",
@@ -927,6 +1979,17 @@
   ],
   "about": "A renowned ophthalmologist is desperate to cut off an adulterous relationship…which ends up in murder; and a frustrated documentary filmmaker woos an attractive television producer while making a film about her insufferably self-centered boss."
  },
+ "11592": {
+  "imdb": "tt0111127",
+  "minutes": 94,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Crime"
+  ],
+  "about": "Beverly is the perfect happy homemaker, along with her doting husband and two children, but this nuclear family just might explode when her fascination with serial killers collides with her ever-so-proper code of ethics.",
+  "stage": false
+ },
  "11621": {
   "imdb": "tt0104652",
   "minutes": 93,
@@ -938,6 +2001,29 @@
   ],
   "about": "In Italy in the 1930s, sky pirates in biplanes terrorize wealthy cruise ships as they sail the Adriatic Sea. The only pilot brave enough to stop the scourge is the mysterious Porco Rosso, a former World War I flying ace who was somehow turned into a pig during the war. As he prepares to battle the pirate crew's American ace, Porco Rosso enlists the help of spunky girl mechanic Fio Piccolo and his longtime friend Madame Gina."
  },
+ "11654": {
+  "imdb": "tt0085701",
+  "minutes": 97,
+  "status": "Released",
+  "genres": [
+   "Horror",
+   "Drama"
+  ],
+  "about": "Five-thousand-year-old vampire Miriam promises her lovers the gift of eternal life. When John, her cellist companion for centuries, discovers that he has suddenly begun growing old, he attempts to seek out the help of Dr. Sarah Roberts, a researcher on the mechanisms of aging.",
+  "stage": false
+ },
+ "11826": {
+  "imdb": "tt0203119",
+  "minutes": 89,
+  "status": "Released",
+  "genres": [
+   "Crime",
+   "Thriller",
+   "Drama"
+  ],
+  "about": "Ex-safecracker Gal Dove has served his time behind bars and is blissfully retired to a Spanish villa paradise with a wife he adores. The idyll is shattered by the arrival of his nemesis Don Logan, intent on persuading Gal to return to London for one last big job.",
+  "stage": false
+ },
  "11830": {
   "imdb": "tt0092048",
   "minutes": 115,
@@ -945,7 +2031,8 @@
   "genres": [
    "Comedy"
   ],
-  "about": "In this humorous paean to the joys of food, a pair of truck drivers happen onto a decrepit roadside shop selling ramen noodles. The widowed owner, Tampopo, begs them to help her turn her establishment into a paragon of the \"art of noodle-soup making\". Interspersed are satirical vignettes about the importance of food to different aspects of human life."
+  "about": "In this humorous paean to the joys of food, a pair of truck drivers happen onto a decrepit roadside shop selling ramen noodles. The widowed owner, Tampopo, begs them to help her turn her establishment into a paragon of the \"art of noodle-soup making\". Interspersed are satirical vignettes about the importance of food to different aspects of human life.",
+  "stage": false
  },
  "11832": {
   "imdb": "tt0092603",
@@ -957,6 +2044,27 @@
    "Comedy"
   ],
   "about": "A French housekeeper with a mysterious past brings quiet revolution in the form of one exquisite meal to a circle of starkly pious villagers in late 19th century Denmark."
+ },
+ "12093": {
+  "imdb": "tt0300140",
+  "minutes": 109,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "about": "In a struggling post-Soviet community, Lilya a teenage girl is abandoned when her mother moves to the United States with her boyfriend. Facing neglect and poverty, she meets Andrei, who offers her a job in Sweden, giving her hope for a better life — and a journey that will change everything.",
+  "stage": false
+ },
+ "12102": {
+  "imdb": "tt0079417",
+  "minutes": 105,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "Ted Kramer is a career man for whom his work comes before his family. His wife Joanna cannot take this anymore, so she decides to leave him. Ted is now faced with the tasks of housekeeping and taking care of himself and their young son Billy.",
+  "stage": false
  },
  "12496": {
   "imdb": "tt0351817",
@@ -994,7 +2102,8 @@
   "genres": [
    "Drama"
   ],
-  "about": "After a seven-year absence, Charlotte Andergast travels to Sweden to reunite with her daughter Eva. The pair have a troubled relationship: Charlotte sacrificed the responsibilities of motherhood for a career as a classical pianist. Over an emotional night, the pair reopen the wounds of the past. Charlotte gets another shock when she finds out that her mentally impaired daughter, Helena, is out of the asylum and living with Eva."
+  "about": "After a seven-year absence, Charlotte Andergast travels to Sweden to reunite with her daughter Eva. The pair have a troubled relationship: Charlotte sacrificed the responsibilities of motherhood for a career as a classical pianist. Over an emotional night, the pair reopen the wounds of the past. Charlotte gets another shock when she finds out that her mentally impaired daughter, Helena, is out of the asylum and living with Eva.",
+  "stage": false
  },
  "13528": {
   "imdb": "tt0036855",
@@ -1007,6 +2116,16 @@
    "Crime"
   ],
   "about": "A newlywed fears she's going mad when strange things start happening at the family mansion."
+ },
+ "14029": {
+  "imdb": "tt0089013",
+  "minutes": 89,
+  "status": "Released",
+  "genres": [
+   "Horror"
+  ],
+  "about": "A group of people are trapped in a West Berlin movie theater infested with ravenous demons who proceed to kill and possess the humans one-by-one, thereby multiplying their numbers.",
+  "stage": false
  },
  "14282": {
   "imdb": "tt0107692",
@@ -1029,6 +2148,16 @@
   ],
   "about": "A single mother's life is thrown into turmoil after her struggling, rarely-seen younger brother returns to town."
  },
+ "14359": {
+  "imdb": "tt0918927",
+  "minutes": 104,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "In 1964 Bronx, two Catholic school nuns question the new priest's ambiguous relationship with a troubled African-American student.",
+  "stage": false
+ },
  "14412": {
   "imdb": "tt0082089",
   "minutes": 113,
@@ -1038,6 +2167,41 @@
    "Crime"
   ],
   "about": "During an extreme heatwave, a beautiful Florida woman and a seedy lawyer engage in an affair while plotting the murder of her rich husband."
+ },
+ "14533": {
+  "imdb": "tt0123865",
+  "minutes": 120,
+  "status": "Released",
+  "genres": [
+   "Romance",
+   "Drama",
+   "TV Movie"
+  ],
+  "about": "Gia Carangi meteorically rises to modeling fame in the late 1970s but becomes overconsumed by persistent loneliness and drug addiction.",
+  "stage": false
+ },
+ "14580": {
+  "imdb": "tt0045555",
+  "minutes": 89,
+  "status": "Released",
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "about": "After the suspicious suicide of a fellow cop, tough homicide detective Dave Bannion takes the law into his own hands when he sets out to smash a vicious crime syndicate.",
+  "stage": false
+ },
+ "14784": {
+  "imdb": "tt0460791",
+  "minutes": 117,
+  "status": "Released",
+  "genres": [
+   "Adventure",
+   "Fantasy",
+   "Drama"
+  ],
+  "about": "In a hospital on the outskirts of 1920s Los Angeles, an injured stuntman begins to tell a fellow patient, a little girl with a broken arm, a fantastic story about 5 mythical heroes. Thanks to his fractured state of mind and her vivid imagination, the line between fiction and reality starts to blur as the tale advances.",
+  "stage": false
  },
  "14836": {
   "imdb": "tt0327597",
@@ -1049,7 +2213,31 @@
    "Fantasy",
    "Horror"
   ],
-  "about": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice."
+  "about": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
+  "stage": false
+ },
+ "14919": {
+  "imdb": "tt0106364",
+  "minutes": 77,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Crime",
+   "Mystery"
+  ],
+  "about": "Andrea Beaumont leaves her father to return to Gotham, rekindling an old romance with Bruce Wayne. At the same time, a mysterious figure begins to hunt down Gotham's criminals, wrongly implicating Batman in the murders. Now on the run from the law, Batman must find and stop the culprit, while also navigating his relationship with Andrea.",
+  "stage": false
+ },
+ "14926": {
+  "imdb": "tt0263757",
+  "minutes": 92,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "about": "Molly Gunn, the freewheeling daughter of a deceased rock legend, is forced to get a job when her manager steals her money. As nanny to Ray - the precocious, oft-ignored daughter of a music executive - she learns what it means to be an adult while teaching Ray how to be a child.",
+  "stage": false
  },
  "15244": {
   "imdb": "tt0049902",
@@ -1059,7 +2247,8 @@
    "Drama",
    "Thriller"
   ],
-  "about": "Lyon, 1943. Fontaine, a French Resistance member, is imprisoned by the Germans in Montluc prison, where inmates are executed daily. Refusing to await death, he secretly communicates with fellow prisoners and begins planning his escape. Using a sharpened spoon, he spends weeks chiseling away at his cell door, hiding every wood shaving, until he can slip into the hallway at will. He makes ropes from his linens and hooks from his light fixture to scale the prison walls. After being sentenced to death, he is given a young cellmate, François Jost, whom he suspects may be a Nazi informer. Forced to either trust or kill him, Fontaine chooses trust. Together, they cross the prison roof, kill a guard, and climb over the outer wall to freedom."
+  "about": "Lyon, 1943. Fontaine, a French Resistance member, is imprisoned by the Germans in Montluc prison, where inmates are executed daily. Refusing to await death, he secretly communicates with fellow prisoners and begins planning his escape. Using a sharpened spoon, he spends weeks chiseling away at his cell door, hiding every wood shaving, until he can slip into the hallway at will. He makes ropes from his linens and hooks from his light fixture to scale the prison walls. After being sentenced to death, he is given a young cellmate, François Jost, whom he suspects may be a Nazi informer. Forced to either trust or kill him, Fontaine chooses trust. Together, they cross the prison roof, kill a guard, and climb over the outer wall to freedom.",
+  "stage": false
  },
  "15371": {
   "imdb": "tt0079833",
@@ -1096,6 +2285,30 @@
   ],
   "about": "A psychopathic criminal with a mother complex makes a daring break from prison and then leads his old gang in a chemical plant payroll heist. After the heist, events take a crazy turn."
  },
+ "15916": {
+  "imdb": "tt0208502",
+  "minutes": 73,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Fantasy",
+   "Mystery",
+   "Science Fiction"
+  ],
+  "about": "In the ruins of a strange city, a young girl takes care of a large egg she holds carefully in her arms. She bonds with a boy who is searching for a bird he saw in a dream.",
+  "stage": false
+ },
+ "16153": {
+  "imdb": "tt0071115",
+  "minutes": 112,
+  "status": "Released",
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "about": "After her husband dies, Alice and her son, Tommy, leave their small New Mexico town for California, where Alice hopes to make a new life for herself as a singer. Money problems force them to settle in Arizona instead, where Alice takes a job as waitress in a small diner.",
+  "stage": false
+ },
  "16219": {
   "imdb": "tt0104346",
   "minutes": 101,
@@ -1104,6 +2317,17 @@
    "Drama"
   ],
   "about": "Tommy Riley has moved with his dad to Chicago from a 'nice place'. He keeps to himself, goes to school. However, after a street fight, he's noticed and quickly falls into the world of illegal underground boxing — where punches can kill."
+ },
+ "16306": {
+  "imdb": "tt0070544",
+  "minutes": 72,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Science Fiction"
+  ],
+  "about": "On the planet Ygam, the Draags, extremely technologically and spiritually advanced blue humanoids, consider the tiny Oms, human beings descendants of Terra's inhabitants, as ignorant animals. Those who live in slavery are treated as simple pets and used to entertain Draag children; those who live hidden in the hostile wilderness of the planet are periodically hunted and ruthlessly slaughtered as if they were vermin.",
+  "stage": false
  },
  "16448": {
   "imdb": "tt0118111",
@@ -1134,6 +2358,17 @@
   ],
   "about": "Beth and Calvin Jarrett, and their son Conrad, are living in the aftermath of the death of their other son, Conrad's brother. Conrad is overcome by grief and misplaced guilt to the extent of a suicide attempt. He is in therapy. Beth had always preferred his brother and is having difficulty being supportive to Conrad. Calvin is trapped between the two, trying to hold the family together."
  },
+ "16664": {
+  "imdb": "tt0297721",
+  "minutes": 146,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "about": "Charts the troubled teenage years of students Yūichi Hasumi and Shūsuke Hoshino, exploring the shifting and complex power dynamics of their relationship against the backdrop of Yūichi's love for the dreamy and abstract music of pop star Lily Chou-Chou.",
+  "stage": false
+ },
  "16859": {
   "imdb": "tt0097814",
   "minutes": 103,
@@ -1154,6 +2389,16 @@
   ],
   "about": "Dr. Peter Blood, unjustly convicted of treason and exiled from England, becomes a notorious pirate."
  },
+ "16938": {
+  "imdb": "tt0071222",
+  "minutes": 98,
+  "status": "Released",
+  "genres": [
+   "Horror"
+  ],
+  "about": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls.",
+  "stage": false
+ },
  "17431": {
   "imdb": "tt1182345",
   "minutes": 97,
@@ -1162,7 +2407,8 @@
    "Science Fiction",
    "Drama"
   ],
-  "about": "With only three weeks left in his three-year contract, Sam Bell is eager to return to Earth. Stationed alone at a Moon-based facility with his computer assistant GERTY, an unexpected accident sets off a series of unsettling events that shake his isolation."
+  "about": "With only three weeks left in his three-year contract, Sam Bell is eager to return to Earth. Stationed alone at a Moon-based facility with his computer assistant GERTY, an unexpected accident sets off a series of unsettling events that shake his isolation.",
+  "stage": false
  },
  "18129": {
   "imdb": "tt0099703",
@@ -1173,6 +2419,21 @@
    "Drama"
   ],
   "about": "A small-time conman has his loyalties torn between his estranged mother and his new girlfriend, both of whom are high-stakes grifters with their own angles to play."
+ },
+ "18491": {
+  "imdb": "tt0169858",
+  "minutes": 87,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Science Fiction",
+   "Drama",
+   "Fantasy",
+   "Action",
+   "Horror"
+  ],
+  "about": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
+  "stage": false
  },
  "19236": {
   "imdb": "tt0098253",
@@ -1185,6 +2446,37 @@
   ],
   "about": "A former circus artist escapes from a mental hospital to rejoin his armless, cult leader mother, and is forced to enact brutal murders in her name."
  },
+ "19426": {
+  "imdb": "tt0050783",
+  "minutes": 110,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "about": "Rome, 1957. A woman, Cabiria, is robbed and left to drown by her boyfriend, Giorgio. Rescued, she resumes her life and tries her best to find happiness in a cynical world. Even when she thinks her struggles are over and she has found happiness and contentment, things may not be what they seem.",
+  "stage": false
+ },
+ "19494": {
+  "imdb": "tt0080319",
+  "minutes": 110,
+  "status": "Released",
+  "genres": [
+   "Comedy"
+  ],
+  "about": "Three female employees of a sexist, egotistical, lying, hypocritical bigot find a way to turn the tables on him.",
+  "stage": false
+ },
+ "20139": {
+  "imdb": "tt0054743",
+  "minutes": 108,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "An unruly student at a private all-girls boarding school scandalously accuses the two women who run it of having a romantic relationship.",
+  "stage": false
+ },
  "20283": {
   "imdb": "tt0078902",
   "minutes": 101,
@@ -1195,6 +2487,18 @@
   ],
   "about": "Dave, nineteen, has just graduated high school, with his three friends: the comical Cyril, the warm hearted but short-tempered Moocher, and the athletic, spiteful but good-hearted Mike. Now, Dave enjoys racing bikes and hopes to race the Italians one day, and even takes up the Italian culture, much to his friends' and parents' annoyance."
  },
+ "20334": {
+  "imdb": "tt0033045",
+  "minutes": 99,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "about": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
+  "stage": false
+ },
  "20620": {
   "imdb": "tt0060955",
   "minutes": 107,
@@ -1204,7 +2508,8 @@
    "Thriller",
    "Horror"
   ],
-  "about": "An unhappy middle-aged banker agrees to a procedure that will fake his death and give him a completely new look and identity; one that comes with its own price."
+  "about": "An unhappy middle-aged banker agrees to a procedure that will fake his death and give him a completely new look and identity; one that comes with its own price.",
+  "stage": false
  },
  "20878": {
   "imdb": "tt0060584",
@@ -1225,6 +2530,17 @@
   ],
   "about": "Charlie Anderson, a farmer in Shenandoah, Virginia, finds himself and his family in the middle of the Civil War he wants nothing to do with. When his youngest boy is taken prisoner by the North, the Civil War is forced upon him."
  },
+ "21450": {
+  "imdb": "tt0107653",
+  "minutes": 131,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "about": "An unemployed Brit vents his rage on unsuspecting strangers as he embarks on a nocturnal London odyssey.",
+  "stage": false
+ },
  "22137": {
   "imdb": "",
   "minutes": 275,
@@ -1236,6 +2552,18 @@
    "Mystery"
   ],
   "about": "At The Kingdom, Denmark's most technologically advanced hospital, a number of strange and otherworldly events begin occurring, much to the dismay of its doctors and patients. A ghostly ambulance appears and disappears, the voice of a little girl calls to a patient in an elevator shaft, and a doctor's fetus begins growing at an alarming rate."
+ },
+ "24238": {
+  "imdb": "tt0978762",
+  "minutes": 92,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Drama"
+  ],
+  "about": "A tale of friendship between two unlikely pen pals: Mary, a lonely, eight-year-old girl living in the suburbs of Melbourne, and Max, a forty-four-year old, severely obese man living in New York.",
+  "stage": false
  },
  "24276": {
   "imdb": "tt0093509",
@@ -1276,7 +2604,8 @@
    "Drama",
    "Romance"
   ],
-  "about": "High school seniors and best friends, Sonny and Duane, live in a dying Texas town. The handsome Duane is dating a local beauty, while Sonny is having an affair with the coach's wife. As graduation nears and both boys contemplate their futures, Duane eyes the army and Sonny takes over a local business. Each struggles to figure out if he can escape this dead-end town and build a better life somewhere else."
+  "about": "High school seniors and best friends, Sonny and Duane, live in a dying Texas town. The handsome Duane is dating a local beauty, while Sonny is having an affair with the coach's wife. As graduation nears and both boys contemplate their futures, Duane eyes the army and Sonny takes over a local business. Each struggles to figure out if he can escape this dead-end town and build a better life somewhere else.",
+  "stage": false
  },
  "26280": {
   "imdb": "tt1424797",
@@ -1286,6 +2615,17 @@
    "Drama"
   ],
   "about": "Hubert, a brash 17-year-old, is confused and torn by a love-hate relationship with his mother that consumes him more and more each day. After distressing ordeals and tragic episodes, Hubert will find his mother on the banks of Saint Lawrence river, where he grew up, and where a murder will be committed: the murder of childhood."
+ },
+ "26371": {
+  "imdb": "tt0093512",
+  "minutes": 140,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "After his lover rejects him, Maurice attempts to come to terms with his sexuality within the restrictiveness of Edwardian society.",
+  "stage": false
  },
  "26748": {
   "imdb": "tt0116905",
@@ -1308,6 +2648,30 @@
   ],
   "about": "A woman returning home falls asleep and has vivid dreams that may or may not be happening in reality. Through repetitive images and complete mismatching of the objective view of time and space, her dark inner desires play out on-screen."
  },
+ "27274": {
+  "imdb": "tt0099611",
+  "minutes": 85,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Horror",
+   "Science Fiction"
+  ],
+  "about": "A medical school dropout loses his fiancée in a tragic lawnmower incident and decides to bring her back to life. Unfortunately, he was only able to save her head, so he goes to the red light district in the city and lures prostitutes into a hotel room so he can collect body parts to reassemble her.",
+  "stage": false
+ },
+ "27327": {
+  "imdb": "tt0071994",
+  "minutes": 92,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Horror",
+   "Music"
+  ],
+  "about": "Singer-songwriter Winslow Leach seeks revenge on the nefarious music producer Swan, who steals both Winslow's music and his favorite singer for the grand opening of Swan's new rock palace, the Paradise.",
+  "stage": false
+ },
  "27768": {
   "imdb": "tt0108181",
   "minutes": 25,
@@ -1317,6 +2681,18 @@
    "Thriller"
   ],
   "about": "25 years after committing a double murder, Karl Childers is going to be released from an institution for the criminally insane. A local reporter comes to talk to him, and listens in horror about his life leading up to the crime. This is the short film that inspired the full-length \"Sling Blade\"."
+ },
+ "28162": {
+  "imdb": "tt0038733",
+  "minutes": 104,
+  "status": "Released",
+  "genres": [
+   "Romance",
+   "Fantasy",
+   "Drama"
+  ],
+  "about": "A British wartime aviator who cheats death must argue for his life before a celestial court, hoping to prolong his fledgling romance with an American girl.",
+  "stage": false
  },
  "30969": {
   "imdb": "tt1190722",
@@ -1328,6 +2704,70 @@
   ],
   "about": "Profane, vulgar and obscenely funny, Louis C.K. insists on telling the truth, whether you like it or not! Join the Emmy Award-winning stand-up comic and TV star (Lucky Louie) as he shares his thoughts on the stuff everyone thinks about -- male bodily fluids, the joys of being white, the difference between women and girls -- but never has the nerve to say. It's Louis C.K. at his risk-taking best: fearless, honest and totally outrageous! Nominated for the 2009 Emmy for Outstanding Writing for a Variety, Music or Comedy Special"
  },
+ "31767": {
+  "imdb": "tt0066993",
+  "minutes": 112,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "History",
+   "Horror"
+  ],
+  "about": "In 17th-century Loudun, charismatic priest Father Grandier becomes the target of a political and religious conspiracy when Sister Jeanne’s obsession sparks accusations of possession and witchcraft, unleashing mass hysteria and a shocking struggle for power.",
+  "stage": false
+ },
+ "32646": {
+  "imdb": "tt0114323",
+  "minutes": 119,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "Carol White, a Los Angeles housewife in the late 1980s, comes down with a debilitating illness with no clear diagnosis.",
+  "stage": false
+ },
+ "33564": {
+  "imdb": "tt0063663",
+  "minutes": 95,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "A man spends a summer day swimming home via all the pools in his quiet suburban neighborhood.",
+  "stage": false
+ },
+ "33665": {
+  "imdb": "tt0079672",
+  "minutes": 144,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "Actress Myrtle Gordon is a functioning alcoholic who is a few days from the opening night of her latest play, concerning a woman distraught about aging. One night a car kills one of Myrtle's fans who is chasing her limousine in an attempt to get the star's attention. Myrtle internalizes the accident and goes on a spiritual quest, but fails to finds the answers she is after. As opening night inches closer and closer, fragile Myrtle must find a way to make the show go on.",
+  "stage": false
+ },
+ "34653": {
+  "imdb": "tt1315981",
+  "minutes": 100,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "Set in Los Angeles in 1962, at the height of the Cuban missile crisis, is the story of a British college professor who dwells on the past and cannot see his future. We follow him through a single day, where a series of events and encounters ultimately lead him to decide if there is a meaning to life after the death of his long time partner, Jim.",
+  "stage": false
+ },
+ "36850": {
+  "imdb": "tt0067482",
+  "minutes": 102,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "about": "After running out of funds, Henry Graham, a carefree playboy, plots to marry and murder wealthy botanist Henrietta Lowell.",
+  "stage": false
+ },
  "37094": {
   "imdb": "tt0106856",
   "minutes": 113,
@@ -1337,7 +2777,46 @@
    "Drama",
    "Thriller"
   ],
-  "about": "An ordinary man frustrated with the various flaws he sees in society begins to psychotically and violently lash out against them."
+  "about": "An ordinary man frustrated with the various flaws he sees in society begins to psychotically and violently lash out against them.",
+  "stage": false
+ },
+ "37495": {
+  "imdb": "tt1341167",
+  "minutes": 97,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Crime",
+   "Drama"
+  ],
+  "about": "Four Lions tells the story of a group of British jihadists who push their abstract dreams of glory to the breaking point. As the wheels fly off, and their competing ideologies clash, what emerges is an emotionally engaging (and entirely plausible) farce.",
+  "stage": false
+ },
+ "38055": {
+  "imdb": "tt1001526",
+  "minutes": 96,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Action",
+   "Comedy",
+   "Family",
+   "Science Fiction"
+  ],
+  "about": "After Megamind, a highly intelligent alien supervillain, defeats his long-time nemesis Metro Man, Megamind creates a new hero to fight, but must act to save the city when his \"creation\" becomes an even worse villain than he was.",
+  "stage": false
+ },
+ "38360": {
+  "imdb": "tt0050634",
+  "minutes": 97,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance",
+   "War"
+  ],
+  "about": "Veronika and Boris come together in Moscow shortly before World War II. Walking along the river, they watch cranes fly overhead, and promise to rendezvous before Boris leaves to fight. Boris misses the meeting and is off to the front lines, while Veronika waits patiently, sending letters faithfully. After her house is bombed, Veronika moves in with Boris' family, into the company of a cousin with his own intentions.",
+  "stage": false
  },
  "38548": {
   "imdb": "tt0251739",
@@ -1348,6 +2827,38 @@
   ],
   "about": "November, 1999, Margaret Cho is home in San Francisco at the Warfield Theater. Cho structures her monologue loosely on her professional life's trajectory: doing stand-up, cast in an ABC-TV sitcom, losing 30 pounds in two weeks for the part, the show's cancellation, a descent into booze, pills, and self-loathing, and a resurrection into her own voice, her own shape, and being the one she wants."
  },
+ "39356": {
+  "imdb": "tt1560139",
+  "minutes": 88,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "about": "Boy, an 11-year-old child and devout Michael Jackson fan who lives on the east coast of New Zealand in 1984, gets a chance to know his absentee criminal father, who has returned to find a bag of money he buried years ago.",
+  "stage": false
+ },
+ "41662": {
+  "imdb": "tt0075612",
+  "minutes": 124,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "Two co-workers, one a vain woman and the other an awkward teenager, share an increasingly bizarre relationship after becoming roommates.",
+  "stage": false
+ },
+ "43316": {
+  "imdb": "tt0047811",
+  "minutes": 89,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "Two different social classes collide when Cary Scott, a wealthy upper-class widow, falls in love with her much younger and down-to-earth gardener, prompting disapproval and criticism from her children and country club friends.",
+  "stage": false
+ },
  "45609": {
   "imdb": "tt0120520",
   "minutes": 102,
@@ -1357,6 +2868,17 @@
    "Romance"
   ],
   "about": "Kate is secretly betrothed to a struggling journalist, Merton Densher. But she knows her Aunt Maude will never approve of the match, since Kate's deceased mother has lost all her money in a marriage to a degenerate opium addict. When Kate meets a terminally ill American heiress named Millie traveling through Europe, she comes up with a conniving plan to have both love and wealth."
+ },
+ "46705": {
+  "imdb": "tt1120985",
+  "minutes": 112,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "Dean and Cindy live a quiet life in a modest neighborhood. They appear to have the world at their feet at the outset of the relationship. However, his lack of ambition and her retreat into self-absorption cause potentially irreversible cracks in their marriage.",
+  "stage": false
  },
  "47889": {
   "imdb": "tt0108000",
@@ -1377,6 +2899,17 @@
    "Drama"
   ],
   "about": "Percy, upon being released from prison, goes to the small town of Gillead, to find a place where she can start over again. She is taken in by Hannah, to help out at her place, the Spitfire Grill. Percy brings change to the small town, stirring resentment and fear in some, and growth in others."
+ },
+ "48303": {
+  "imdb": "tt1020773",
+  "minutes": 106,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "In Tuscany to promote his latest book, a middle-aged English writer meets a French woman who leads him to the village of Lucignano.",
+  "stage": false
  },
  "54186": {
   "imdb": "tt1590089",
@@ -1410,6 +2943,17 @@
   ],
   "about": "Straight from the creators of the groundbreaking Matrix trilogy, this collection of short animated films from the world's leading anime directors fuses computer graphics and Japanese anime to provide the background of the Matrix universe and the conflict between man and machines. The shorts include Final Flight of the Osiris, The Second Renaissance, Kid's Story, Program, World Record, Beyond, A Detective Story and Matriculated."
  },
+ "62215": {
+  "imdb": "tt1527186",
+  "minutes": 136,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Science Fiction"
+  ],
+  "about": "Two sisters find their already strained relationship challenged as a mysterious new planet threatens to collide with Earth.",
+  "stage": false
+ },
  "63311": {
   "imdb": "tt1189073",
   "minutes": 120,
@@ -1420,7 +2964,8 @@
    "Mystery",
    "Thriller"
   ],
-  "about": "A brilliant plastic surgeon creates a synthetic skin that withstands any kind of damage. His guinea pig: a mysterious and volatile woman who holds the key to his obsession."
+  "about": "A brilliant plastic surgeon creates a synthetic skin that withstands any kind of damage. His guinea pig: a mysterious and volatile woman who holds the key to his obsession.",
+  "stage": false
  },
  "68924": {
   "imdb": "tt0119349",
@@ -1431,6 +2976,29 @@
   ],
   "about": "In the weekend after thanksgiving 1973 the Hood family is skidding out of control. Then an ice storm hits, the worst in a century."
  },
+ "71859": {
+  "imdb": "tt1242460",
+  "minutes": 113,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "about": "After her son Kevin commits a horrific act, troubled mother Eva reflects on her complicated relationship with her disturbed son as he grew from a toddler into a teenager.",
+  "stage": false
+ },
+ "74725": {
+  "imdb": "tt1788391",
+  "minutes": 95,
+  "status": "Released",
+  "genres": [
+   "Horror",
+   "Thriller",
+   "Crime"
+  ],
+  "about": "Nearly a year after a botched job, a hitman takes a new assignment with the promise of a big payoff for three killings. What starts off as an easy task soon unravels, sending the killer into the heart of darkness.",
+  "stage": false
+ },
  "75233": {
   "imdb": "tt1736633",
   "minutes": 95,
@@ -1438,7 +3006,18 @@
   "genres": [
    "Drama"
   ],
-  "about": "A recovering drug addict is granted a day’s leave from rehab and returns to Oslo, where he reconnects with friends, faces the weight of his past, and struggles with uncertainty about his future. Over the course of one day, he drifts through encounters that reflect his longing for connection and his deep sense of alienation."
+  "about": "A recovering drug addict is granted a day’s leave from rehab and returns to Oslo, where he reconnects with friends, faces the weight of his past, and struggles with uncertainty about his future. Over the course of one day, he drifts through encounters that reflect his longing for connection and his deep sense of alienation.",
+  "stage": false
+ },
+ "76025": {
+  "imdb": "tt1723811",
+  "minutes": 102,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "Brandon, a thirty-something man living in New York, eludes intimacy with women but feeds his deepest desires with a compulsive addiction to sex. When his younger sister temporarily moves into his apartment, stirring up bitter memories of their shared painful past, Brandon's life, like his fragile mind, gets out of control.",
+  "stage": false
  },
  "77016": {
   "imdb": "tt1855199",
@@ -1461,6 +3040,16 @@
   ],
   "about": "Pregnant and alone in the city of Kolkata, a woman begins a relentless search for her missing husband, only to find that nothing is what it seems."
  },
+ "85350": {
+  "imdb": "tt1065073",
+  "minutes": 165,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "The film tells a story of a divorced couple trying to raise their young son. The story follows the boy for twelve years, from first grade at age 6 through 12th grade at age 17-18, and examines his relationship with his parents as he grows.",
+  "stage": false
+ },
  "86517": {
   "imdb": "tt2078648",
   "minutes": 23,
@@ -1471,6 +3060,95 @@
    "Comedy"
   ],
   "about": "Dark and troubling events force Bill to reckon with the meaning of his life."
+ },
+ "86837": {
+  "imdb": "tt1602620",
+  "minutes": 127,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "Georges and Anne are in their eighties. They are cultivated, retired music teachers. Their daughter, who is also a musician, lives abroad with her family. One day, Anne has a stroke, and the couple's bond of love is severely tested.",
+  "stage": false
+ },
+ "96721": {
+  "imdb": "tt1979320",
+  "minutes": 123,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Action"
+  ],
+  "about": "In the 1970s, a rivalry propels race car drivers Niki Lauda and James Hunt to fame and glory — until a horrible accident threatens to end it all.",
+  "stage": false
+ },
+ "109424": {
+  "imdb": "tt1535109",
+  "minutes": 134,
+  "status": "Released",
+  "genres": [
+   "Action",
+   "Drama",
+   "Thriller"
+  ],
+  "about": "The true story of Captain Richard Phillips and the 2009 hijacking by Somali pirates of the US-flagged MV Maersk Alabama, the first American cargo ship to be hijacked in two hundred years.",
+  "stage": false
+ },
+ "122906": {
+  "imdb": "tt2194499",
+  "minutes": 123,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance",
+   "Fantasy"
+  ],
+  "about": "The night after another unsatisfactory New Year's party, Tim's father reveals to him that the men in their family have the ability to travel through time. They can't change history, but they can change what happens and has happened in their own lives. Thus begins the start of a lesson in learning to appreciate life itself as it is, as it comes, and most importantly, the people living alongside us.",
+  "stage": false
+ },
+ "132344": {
+  "imdb": "tt2209418",
+  "minutes": 109,
+  "status": "Released",
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "about": "It has been nine years since we last met Jesse and Celine, the French-American couple who once met on a train in Vienna. They now live in Paris with twin daughters but have spent a summer in Greece at the invitation of an author colleague of Jesse's. When the vacation is over and Jesse must send his teenage son off to the States, he begins to question his life decisions, and his relationship with Celine is at risk.",
+  "stage": false
+ },
+ "152532": {
+  "imdb": "tt0790636",
+  "minutes": 117,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "about": "Loosely based on the true-life tale of Ron Woodroof, a drug-taking, women-loving, homophobic man who in 1986 was diagnosed with HIV/AIDS and given thirty days to live.",
+  "stage": false
+ },
+ "152584": {
+  "imdb": "tt2278871",
+  "minutes": 180,
+  "status": "Released",
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "about": "Adèle's life is changed when she meets Emma, a young woman with blue hair, who will allow her to discover desire, to assert herself as a woman and as an adult. In front of others, Adele grows, seeks herself, loses herself, finds herself.",
+  "stage": false
+ },
+ "169813": {
+  "imdb": "tt2370248",
+  "minutes": 96,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "Grace, a compassionate young supervisor at a foster care facility, helps at-risk teens. But when a new charge dredges up memories of her own troubled past, Grace's tough exterior begins eroding.",
+  "stage": false
  },
  "185789": {},
  "206487": {
@@ -1483,6 +3161,17 @@
   ],
   "about": "Predestination chronicles the life of a Temporal Agent sent on an intricate series of time-travel journeys designed to prevent future killers from committing their crimes. Now, on his final assignment, the Agent must stop the one criminal that has eluded him throughout time and prevent a devastating attack in which thousands of lives will be lost."
  },
+ "220289": {
+  "imdb": "tt2866360",
+  "minutes": 89,
+  "status": "Released",
+  "genres": [
+   "Thriller",
+   "Science Fiction"
+  ],
+  "about": "Four couples gather for dinner the night a mysterious and powerful comet passes overhead.",
+  "stage": false
+ },
  "234200": {
   "imdb": "tt3169706",
   "minutes": 120,
@@ -1491,7 +3180,19 @@
    "Drama",
    "Comedy"
   ],
-  "about": "In 1984, a group of LGBT activists decide to raise money to support the National Union of Mineworkers during their lengthy strike. There is only one problem: the Union seems embarrassed to receive their support."
+  "about": "In 1984, a group of LGBT activists decide to raise money to support the National Union of Mineworkers during their lengthy strike. There is only one problem: the Union seems embarrassed to receive their support.",
+  "stage": false
+ },
+ "246741": {
+  "imdb": "tt3416742",
+  "minutes": 86,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Horror"
+  ],
+  "about": "Vampire housemates try to cope with the complexities of modern life and show a newly turned hipster some of the perks of being undead.",
+  "stage": false
  },
  "252178": {
   "imdb": "tt2614684",
@@ -1504,6 +3205,39 @@
    "War"
   ],
   "about": "A young British soldier must find his way back to safety after his unit accidentally abandons him during a riot in the streets of Belfast."
+ },
+ "254320": {
+  "imdb": "tt3464902",
+  "minutes": 119,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "about": "In a dystopian near future, single people, according to the laws of The City, are taken to The Hotel, where they are obliged to find a romantic partner in forty-five days or are transformed into animals and sent off into The Woods.",
+  "stage": false
+ },
+ "264644": {
+  "imdb": "tt3170832",
+  "minutes": 118,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "about": "Held captive for 7 years in an enclosed space, a woman and her young son finally gain their freedom, allowing the boy to experience the outside world for the first time.",
+  "stage": false
+ },
+ "265177": {
+  "imdb": "tt3612616",
+  "minutes": 138,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "A peculiar neighbor offers hope to a recent widow who is struggling to raise a teenager who is unpredictable and, sometimes, violent.",
+  "stage": false
  },
  "265189": {
   "imdb": "tt2121382",
@@ -1536,6 +3270,20 @@
   ],
   "about": "A little girl is taken on a mind-bending tour of her distant future."
  },
+ "315162": {
+  "imdb": "tt3915174",
+  "minutes": 103,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Fantasy",
+   "Comedy",
+   "Family"
+  ],
+  "about": "Puss in Boots discovers that his passion for adventure has taken its toll: He has burned through eight of his nine lives, leaving him with only one life left. Puss sets out on an epic journey to find the mythical Last Wish and restore his nine lives.",
+  "stage": false
+ },
  "320011": {
   "imdb": "tt0119656",
   "minutes": 89,
@@ -1558,6 +3306,87 @@
   "about": "Kris Kelvin joins the space station orbiting the planet Solaris, only to find its two crew members plagued by \"phantoms,\" creations of Solaris. Kelvin is soon confronted with his own phantom, taking the shape of his dead wife Hari."
  },
  "331214": {},
+ "336804": {
+  "imdb": "tt3966404",
+  "minutes": 97,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "In a Turkish village, five orphaned sisters live under strict rule while members of their family prepare their arranged marriages.",
+  "stage": false
+ },
+ "338766": {
+  "imdb": "tt2582782",
+  "minutes": 102,
+  "status": "Released",
+  "genres": [
+   "Western",
+   "Crime",
+   "Drama"
+  ],
+  "about": "A divorced dad and his ex-con brother resort to a desperate scheme in order to save their family's farm in West Texas.",
+  "stage": false
+ },
+ "340666": {
+  "imdb": "tt4550098",
+  "minutes": 116,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "about": "Susan Morrow receives a book manuscript from her ex-husband – a man she left 20 years earlier – asking for her opinion of his writing. As she reads, she is drawn into the fictional life of Tony Hastings, a mathematics professor whose family vacation turns violent.",
+  "stage": false
+ },
+ "346648": {
+  "imdb": "tt4468740",
+  "minutes": 104,
+  "status": "Released",
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Family"
+  ],
+  "about": "Paddington, now happily settled with the Browns, picks up a series of odd jobs to buy the perfect present for his Aunt Lucy, but it is stolen.",
+  "stage": false
+ },
+ "353081": {
+  "imdb": "tt4912910",
+  "minutes": 147,
+  "status": "Released",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "about": "When an IMF mission ends badly, the world is faced with dire consequences. As Ethan Hunt takes it upon himself to fulfill his original briefing, the CIA begin to question his loyalty and his motives. The IMF team find themselves in a race against time, hunted by assassins while trying to prevent a global catastrophe.",
+  "stage": false
+ },
+ "354912": {
+  "imdb": "tt2380307",
+  "minutes": 105,
+  "status": "Released",
+  "genres": [
+   "Family",
+   "Animation",
+   "Music",
+   "Adventure"
+  ],
+  "about": "Despite his family’s baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician like his idol, Ernesto de la Cruz. Desperate to prove his talent, Miguel finds himself in the stunning and colorful Land of the Dead following a mysterious chain of events. Along the way, he meets charming trickster Hector, and together, they set off on an extraordinary journey to unlock the real story behind Miguel's family history.",
+  "stage": false
+ },
+ "359724": {
+  "imdb": "tt1950186",
+  "minutes": 153,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "History",
+   "Action"
+  ],
+  "about": "American car designer Carroll Shelby and the British-born driver Ken Miles work together to battle corporate interference, the laws of physics, and their own personal demons to build a revolutionary race car for Ford Motor Company and take on the dominating race cars of Enzo Ferrari at the 24 Hours of Le Mans in France in 1966.",
+  "stage": false
+ },
  "367412": {
   "imdb": "tt2654430",
   "minutes": 18,
@@ -1567,6 +3396,31 @@
    "Music"
   ],
   "about": "A ferocious, bullying music teacher teaches a dedicated student."
+ },
+ "369557": {
+  "imdb": "tt3544112",
+  "minutes": 105,
+  "status": "Released",
+  "genres": [
+   "Romance",
+   "Drama",
+   "Music",
+   "Comedy"
+  ],
+  "about": "A boy growing up in Dublin during the 1980s escapes his strained family life by starting a band to impress the mysterious girl he likes.",
+  "stage": false
+ },
+ "371645": {
+  "imdb": "tt4698684",
+  "minutes": 101,
+  "status": "Released",
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Drama"
+  ],
+  "about": "Ricky is a defiant young city kid who finds himself on the run with his cantankerous foster uncle in the wild New Zealand bush. A national manhunt ensues, and the two are forced to put aside their differences and work together to survive.",
+  "stage": false
  },
  "372058": {
   "imdb": "tt5311514",
@@ -1590,6 +3444,61 @@
   ],
   "about": "Shouya Ishida starts bullying the new girl in class, Shouko Nishimiya, because she is deaf. But as the teasing continues, the rest of the class starts to turn on Shouya for his lack of compassion. When they leave elementary school, Shouko and Shouya do not speak to each other again... until an older, wiser Shouya, tormented by his past behaviour, decides he must see Shouko once more. He wants to atone for his sins, but is it already too late...?"
  },
+ "381283": {
+  "imdb": "tt5109784",
+  "minutes": 121,
+  "status": "Released",
+  "genres": [
+   "Horror",
+   "Mystery"
+  ],
+  "about": "A couple's relationship is tested when uninvited guests arrive at their home, disrupting their tranquil existence.",
+  "stage": false
+ },
+ "389015": {
+  "imdb": "tt5580036",
+  "minutes": 120,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "about": "Competitive ice skater Tonya Harding rises amongst the ranks at the U.S. Figure Skating Championships, but her future in the sport is thrown into doubt when her ex-husband intervenes.",
+  "stage": false
+ },
+ "393519": {
+  "imdb": "tt4954522",
+  "minutes": 99,
+  "status": "Released",
+  "genres": [
+   "Horror",
+   "Drama"
+  ],
+  "about": "Stringent vegetarian Justine encounters a decadent, merciless, and dangerously seductive world during her first week at veterinary school. Desperate to fit in, she strays from her principles and eats raw meat for the first time. She soon experiences terrible and unexpected consequences as her true self begins to emerge.",
+  "stage": false
+ },
+ "393559": {
+  "imdb": "tt2321405",
+  "minutes": 66,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Drama"
+  ],
+  "about": "After his mother’s death, Zucchini is befriended by a kind police officer, Raymond, who accompanies him to his new foster home filled with other orphans his age. There, with the help of his newfound friends, Zucchini eventually learns to trust and love as he searches for a new family of his own.",
+  "stage": false
+ },
+ "394117": {
+  "imdb": "tt5649144",
+  "minutes": 112,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "The story of a precocious six year-old and her ragtag group of friends whose summer break is filled with childhood wonder, possibility and a sense of adventure while the adults around them struggle with hard times.",
+  "stage": false
+ },
  "396194": {
   "imdb": "tt3031654",
   "minutes": 156,
@@ -1601,8 +3510,69 @@
   ],
   "about": "A portrait of Ennio Morricone, the most popular and prolific film composer of the 20th century, the one most loved by the international public, a two-time Oscar winner and the author of over five hundred unforgettable scores."
  },
+ "398173": {
+  "imdb": "tt4003440",
+  "minutes": 152,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Horror",
+   "Crime",
+   "Thriller"
+  ],
+  "about": "Failed architect, engineer and vicious murderer Jack narrates the details of some of his most elaborately orchestrated crimes, each of them a towering piece of art that defines his life's work as a serial killer for twelve years.",
+  "stage": false
+ },
+ "399057": {
+  "imdb": "tt5715874",
+  "minutes": 121,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Thriller",
+   "Mystery"
+  ],
+  "about": "Dr. Steven Murphy is a renowned cardiovascular surgeon who presides over a spotless household with his wife and two children. Lurking at the margins of his idyllic suburban existence is Martin, a fatherless teen who insinuates himself into the doctor's life in gradually unsettling ways.",
+  "stage": false
+ },
  "409696": {},
  "409926": {},
+ "428493": {
+  "imdb": "tt5635086",
+  "minutes": 104,
+  "status": "Released",
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "about": "A young farmer in rural Yorkshire numbs his daily frustrations with binge drinking and casual sex, until the arrival of a Romanian migrant worker.",
+  "stage": false
+ },
+ "435615": {
+  "imdb": "tt5918982",
+  "minutes": 103,
+  "status": "Released",
+  "genres": [
+   "Horror",
+   "Thriller",
+   "Science Fiction"
+  ],
+  "about": "Tasya Vos, an elite corporate assassin, uses brain-implant technology to take control of other people’s bodies to terminate high profile targets. As she sinks deeper into her latest assignment, Vos becomes trapped inside a mind that threatens to obliterate her.",
+  "stage": false
+ },
+ "441130": {
+  "imdb": "tt5198068",
+  "minutes": 102,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Family",
+   "Adventure",
+   "Fantasy"
+  ],
+  "about": "In a time of superstition and magic, when wolves are seen as demonic and nature an evil to be tamed, a young apprentice hunter comes to Ireland with her father to wipe out the last pack. But when she saves a wild native girl, their friendship leads her to discover the world of the Wolfwalkers and transform her into the very thing her father is tasked to destroy.",
+  "stage": false
+ },
  "458737": {
   "imdb": "tt6053438",
   "minutes": 113,
@@ -1610,7 +3580,18 @@
   "genres": [
    "Drama"
   ],
-  "about": "A pastor of a small church in upstate New York starts to spiral out of control after a soul-shaking encounter with an unstable environmental activist and his pregnant wife."
+  "about": "A pastor of a small church in upstate New York starts to spiral out of control after a soul-shaking encounter with an unstable environmental activist and his pregnant wife.",
+  "stage": false
+ },
+ "492188": {
+  "imdb": "tt7653254",
+  "minutes": 137,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "A stage director and an actress struggle through a grueling, coast-to-coast divorce that pushes them to their personal extremes.",
+  "stage": false
  },
  "503475": {
   "imdb": "tt31416047",
@@ -1623,6 +3604,38 @@
   ],
   "about": "Anthology of Aardman Animation short films released in theaters in 1996, centered on the new release of the third Wallace & Gromit short, \"A Close Shave.\"  Includes: \"A Close Shave,\" \"Creature Comforts\" and \"Heat Electric Commercials\" by Nick Park; \"Rex the Runt: How Dinosaurs Became Extinct\", \"Rex the Runt: Dreams\" and \"Ident\" by Richard Goleszowski; \"Wat's Pig\" and \"My Baby Just Cares For Me\" by Peter Lord; \"Early Bird\" by Peter Lord and David Sproxton; \"Pib and Pog\" directed by Peter Peake"
  },
+ "507076": {
+  "imdb": "tt8359848",
+  "minutes": 97,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Horror",
+   "Music"
+  ],
+  "about": "When a dance troupe is lured to an empty school, a bowl of drug-laced sangria causes their jubilant rehearsal to descend into a dark and explosive nightmare as they try to survive the night—and find who's responsible—before it's too late.",
+  "stage": false
+ },
+ "519010": {
+  "imdb": "tt8291806",
+  "minutes": 114,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "Salvador Mallo, a filmmaker in the twilight of his career, remembers his life: his mother, his lovers, the actors he worked with. The sixties in a small village in Valencia, the eighties in Madrid, the present, when he feels an immeasurable emptiness, facing his mortality, the incapability of continuing filming, the impossibility of separating creation from his own life. The need of narrating his past can be his salvation.",
+  "stage": false
+ },
+ "549509": {
+  "imdb": "tt8999762",
+  "minutes": 215,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "When an innovative modern architect flees post-war Europe, he is given the opportunity to rebuild his legacy. Set during the dawn of the modern United States (in Pennsylvania), his wife joins him, and their lives are forever changed by a demanding, wealthy patron.",
+  "stage": false
+ },
  "569094": {
   "imdb": "tt9362722",
   "minutes": 140,
@@ -1633,7 +3646,30 @@
    "Adventure",
    "Science Fiction"
   ],
-  "about": "After reuniting with Gwen Stacy, Brooklyn's full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
+  "about": "After reuniting with Gwen Stacy, Brooklyn's full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
+  "stage": false
+ },
+ "586791": {
+  "imdb": "tt9735470",
+  "minutes": 101,
+  "status": "Released",
+  "genres": [
+   "Romance",
+   "Science Fiction",
+   "Drama"
+  ],
+  "about": "A couple fights to hold their relationship together as a memory loss virus spreads and threatens to erase the history of their love and courtship.",
+  "stage": false
+ },
+ "595671": {
+  "imdb": "tt7772582",
+  "minutes": 101,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "A pair of teenage girls in rural Pennsylvania travel to New York City to seek out medical help after an unintended pregnancy.",
+  "stage": false
  },
  "610150": {
   "imdb": "tt14614892",
@@ -1657,6 +3693,16 @@
   ],
   "about": "A young woman's hilariously confessional voicemails to her late sister are unknowingly redirected to a stranger, who begins to fall in love from afar."
  },
+ "615643": {
+  "imdb": "tt10633456",
+  "minutes": 115,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "A Korean American family moves to an Arkansas farm in search of its own American dream. Amidst the challenges of this new life in the strange and rugged Ozarks, they discover the undeniable resilience of family and what really makes a home.",
+  "stage": false
+ },
  "626332": {
   "imdb": "tt8105234",
   "minutes": 99,
@@ -1666,6 +3712,17 @@
    "History"
   ],
   "about": "The inspiring true story of Richard Montañez, the Frito Lay janitor who channeled his Mexican American heritage and upbringing to turn the iconic Flamin' Hot Cheetos into a snack that disrupted the food industry and became a global pop culture phenomenon."
+ },
+ "664300": {
+  "imdb": "tt11317142",
+  "minutes": 78,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "about": "College student Danielle must cover her tracks when she unexpectedly runs into her sugar daddy at a shiva - with her parents, ex-girlfriend and family friends also in attendance.",
+  "stage": false
  },
  "678512": {
   "imdb": "tt7599146",
@@ -1710,6 +3767,18 @@
   ],
   "about": "The untold origin story of Optimus Prime and Megatron, better known as sworn enemies, but once were friends bonded like brothers who changed the fate of Cybertron forever."
  },
+ "720755": {
+  "imdb": "tt8980602",
+  "minutes": 99,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Mystery"
+  ],
+  "about": "A once-celebrated kid detective, now 31, continues to solve the same trivial mysteries between hangovers and bouts of self-pity. Until a naive client brings him his first 'adult' case, to find out who brutally murdered her boyfriend.",
+  "stage": false
+ },
  "740937": {
   "imdb": "tt13389730",
   "minutes": 140,
@@ -1730,6 +3799,17 @@
   ],
   "about": "An aspiring musician agrees to a marriage of convenience with a soon-to-deploy Marine, but a tragedy soon turns their fake relationship all too real."
  },
+ "763329": {
+  "imdb": "tt13453006",
+  "minutes": 130,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "about": "After hitting rock bottom in Los Angeles, former porn star Mikey Saber returns to his hometown in Texas to stay with his estranged wife and mother-in-law. Just as tensions begin to ease, he becomes infatuated with a young doughnut shop worker named Strawberry.",
+  "stage": false
+ },
  "791523": {
   "imdb": "tt2056785",
   "minutes": 132,
@@ -1740,7 +3820,8 @@
    "Adventure",
    "Family"
   ],
-  "about": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra."
+  "about": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+  "stage": false
  },
  "803796": {
   "imdb": "tt14205554",
@@ -1754,6 +3835,17 @@
   ],
   "about": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats."
  },
+ "807196": {
+  "imdb": "tt11127680",
+  "minutes": 92,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "about": "A head chef balances multiple personal and professional crises at a popular restaurant in London.",
+  "stage": false
+ },
  "812225": {
   "imdb": "tt22868844",
   "minutes": 113,
@@ -1765,6 +3857,17 @@
    "Adventure"
   ],
   "about": "As a lionhearted boy who can't wield magic strives for the title of Wizard King, four banished Wizard Kings of yore return to crush the Clover Kingdom."
+ },
+ "817758": {
+  "imdb": "tt14444726",
+  "minutes": 158,
+  "status": "Released",
+  "genres": [
+   "Music",
+   "Drama"
+  ],
+  "about": "As celebrated conductor Lydia Tár starts rehearsals for a career-defining symphony, the consequences of her past choices begin to echo in the present.",
+  "stage": false
  },
  "820067": {
   "imdb": "tt15721650",
@@ -1813,6 +3916,17 @@
   ],
   "about": "A lonely dog's friendship with his robot companion takes a sad turn when an unexpected malfunction forces him to abandon Robot at the beach. Will Dog ever meet Robot again?"
  },
+ "850165": {
+  "imdb": "tt21064584",
+  "minutes": 133,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "about": "The true story of the inseparable Von Erich brothers, who made history in the intensely competitive world of professional wrestling in the early 1980s. Through tragedy and triumph, under the shadow of their domineering father and coach, the brothers seek larger-than-life immortality on the biggest stage in sports.",
+  "stage": false
+ },
  "851644": {
   "imdb": "tt15340724",
   "minutes": 119,
@@ -1823,6 +3937,17 @@
   ],
   "about": "In 1999, a teen girl keeps close tabs on a boy in school on behalf of her deeply smitten best friend – then she gets swept up in a love story of her own."
  },
+ "858024": {
+  "imdb": "tt14905854",
+  "minutes": 125,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "The powerful story of love and loss that inspired the creation of Shakespeare's timeless masterpiece, Hamlet.",
+  "stage": false
+ },
  "891621": {
   "imdb": "tt15799564",
   "minutes": 117,
@@ -1832,7 +3957,18 @@
    "Crime",
    "Thriller"
   ],
-  "about": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways."
+  "about": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+  "stage": false
+ },
+ "901563": {
+  "imdb": "tt9660502",
+  "minutes": 104,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "Two 13-year-old boys spend an idyllic summer together, but their connection is put to the test when they become the subject of speculation at school.",
+  "stage": false
  },
  "906126": {
   "imdb": "tt16277242",
@@ -1885,6 +4021,18 @@
    "Drama"
   ],
   "about": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career."
+ },
+ "950028": {
+  "imdb": "tt14173636",
+  "minutes": 107,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "about": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+  "stage": false
  },
  "962232": {
   "imdb": "tt16027944",
@@ -1975,6 +4123,17 @@
   ],
   "about": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home."
  },
+ "1013154": {
+  "imdb": "tt11891850",
+  "minutes": 97,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "about": "Pansy is a woman so full of rage that every interaction she has devolves into lashing out, whether at her utterly cowed husband and son, or random strangers who have the temerity to address her. In contrast, her younger sister Chantelle lives with her two vivacious daughters and plies a successful trade as a hairdresser, putting clients at their ease all day long. Yet beneath Pansy’s abrasive exterior are hints of a more fragile psyche, one motivated by fear and damaged by repressed pain.",
+  "stage": false
+ },
  "1022256": {
   "imdb": "tt21819250",
   "minutes": 95,
@@ -2015,6 +4174,18 @@
   ],
   "about": "In a Mexican border town plagued by neglect, corruption, and violence, a frustrated teacher tries an unorthodox new method to break through his students’ apathy and unlock their curiosity, their potential... and perhaps even their genius."
  },
+ "1064213": {
+  "imdb": "tt28607951",
+  "minutes": 139,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "about": "A young sex worker from Brooklyn gets her chance at a Cinderella story when she meets and impulsively marries the son of an oligarch. Once the news reaches Russia, her fairytale is threatened as his parents set out to get the marriage annulled.",
+  "stage": false
+ },
  "1064486": {
   "imdb": "tt23770030",
   "minutes": 94,
@@ -2024,7 +4195,8 @@
    "Comedy",
    "Drama"
   ],
-  "about": "Forcibly separated from her twin brother when they are orphaned, a melancholic misfit learns how to find confidence within herself amid the clutter of misfortunes and everyday life."
+  "about": "Forcibly separated from her twin brother when they are orphaned, a melancholic misfit learns how to find confidence within herself amid the clutter of misfortunes and everyday life.",
+  "stage": false
  },
  "1084244": {
   "imdb": "tt29355505",
@@ -2070,6 +4242,18 @@
   ],
   "about": "M, a university dropout low on money and luck, volunteers to take care of his terminally ill grandmother, in the hope of pocketing an inheritance."
  },
+ "1122099": {
+  "imdb": "tt27674982",
+  "minutes": 100,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Music"
+  ],
+  "about": "An eccentric lottery winner who lives alone on a remote island tries to make his fantasies come true by getting his favourite musicians to perform at his home.",
+  "stage": false
+ },
  "1139087": {
   "imdb": "tt28035641",
   "minutes": 9,
@@ -2083,6 +4267,18 @@
   ],
   "about": "Created for Disney's 100th anniversary, the short features Mickey Mouse corralling a gallery of legendary Disney characters for a group photo."
  },
+ "1154538": {
+  "imdb": "tt35522483",
+  "minutes": 100,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Science Fiction",
+   "Adventure"
+  ],
+  "about": "When their plan to book a show at the Rivoli goes horribly wrong, Matt and Jay accidentally travel back to the year 2008.",
+  "stage": false
+ },
  "1160164": {
   "imdb": "tt28814949",
   "minutes": 169,
@@ -2090,7 +4286,8 @@
   "genres": [
    "Music"
   ],
-  "about": "A concert film documenting Taylor Swift's record-breaking Eras Tour (2023-2024). Filmed during the Los Angeles shows, the film captures the tour's ten acts, each representing a different musical era from Swift's career. The film showcases over 40 songs, elaborate stage productions, and Swift's performance."
+  "about": "A concert film documenting Taylor Swift's record-breaking Eras Tour (2023-2024). Filmed during the Los Angeles shows, the film captures the tour's ten acts, each representing a different musical era from Swift's career. The film showcases over 40 songs, elaborate stage productions, and Swift's performance.",
+  "stage": true
  },
  "1163258": {
   "imdb": "tt23849204",
@@ -2121,7 +4318,8 @@
    "Science Fiction",
    "Adventure"
   ],
-  "about": "After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island. To survive the harsh environment, Roz bonds with the island's animals and cares for an orphaned baby goose."
+  "about": "After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island. To survive the harsh environment, Roz bonds with the island's animals and cares for an orphaned baby goose.",
+  "stage": false
  },
  "1186532": {
   "imdb": "tt26731216",
@@ -2164,7 +4362,8 @@
    "Romance",
    "Fantasy"
   ],
-  "about": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos."
+  "about": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos.",
+  "stage": false
  },
  "1226841": {
   "imdb": "tt30796448",
@@ -2227,6 +4426,18 @@
    "Thriller"
   ],
   "about": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
+ },
+ "1278263": {
+  "imdb": "tt32178949",
+  "minutes": 167,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Thriller",
+   "Crime"
+  ],
+  "about": "Investigating judge Iman grapples with paranoia amid political unrest in Tehran. When his gun vanishes, he suspects his wife and daughters, imposing draconian measures that strain family ties as societal rules crumble.",
+  "stage": false
  },
  "1280738": {
   "imdb": "tt33311069",
@@ -2292,7 +4503,20 @@
    "Drama",
    "History"
   ],
-  "about": "Diagnosed with Tourette Syndrome at 15, John Davidson navigates his way against the odds through troubled teenage years and into adulthood, finding inspiration in the kindness of others to discover his true purpose in life."
+  "about": "Diagnosed with Tourette Syndrome at 15, John Davidson navigates his way against the odds through troubled teenage years and into adulthood, finding inspiration in the kindness of others to discover his true purpose in life.",
+  "stage": false
+ },
+ "1325734": {
+  "imdb": "tt33071426",
+  "minutes": 105,
+  "status": "Released",
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "about": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails.",
+  "stage": false
  },
  "1327819": {
   "imdb": "tt26443616",
@@ -2306,6 +4530,17 @@
    "Science Fiction"
   ],
   "about": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined."
+ },
+ "1329016": {
+  "imdb": "tt33095251",
+  "minutes": 107,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "about": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+  "stage": false
  },
  "1330021": {
   "imdb": "tt33100314",
@@ -2371,6 +4606,18 @@
   ],
   "about": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl."
  },
+ "1381071": {
+  "imdb": "tt34384661",
+  "minutes": 135,
+  "status": "Released",
+  "genres": [
+   "Science Fiction",
+   "Horror",
+   "Action"
+  ],
+  "about": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+  "stage": false
+ },
  "1383731": {
   "imdb": "tt34471850",
   "minutes": 90,
@@ -2401,6 +4648,17 @@
    "Thriller"
   ],
   "about": "Macau Police brings the tracking expert police officer out of retirement to help catch a dangerous group of professional thieves."
+ },
+ "1422041": {
+  "imdb": "tt35511966",
+  "minutes": 159,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "War"
+  ],
+  "about": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+  "stage": false
  },
  "1439930": {
   "imdb": "tt36042156",
@@ -2447,6 +4705,17 @@
    "Drama"
   ],
   "about": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!"
+ },
+ "1585239": {
+  "imdb": "tt38058097",
+  "minutes": 122,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "about": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+  "stage": false
  },
  "1621552": {
   "imdb": "tt39390497",
