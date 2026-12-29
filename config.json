@@ -7,5 +7,6 @@
   "avoid_genres": ["Documentary"],
   "min_votes_new": 300,
   "wait_days": 45,
+  "newer_films": true,
   "hide": []
 }
