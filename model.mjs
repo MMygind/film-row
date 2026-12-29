@@ -34,8 +34,11 @@ export function predict(model, rated) {
     // What each of your films adds to an average film, so the reasons show what is special about this one
     const step = Math.max(1, Math.floor(model.n / 400)), usual = rated.map(([i]) => { let s = 0, k = 0; for (let c = 0; c < model.n; c += step) { s += model.cov(c, i); k++; } return s / k; });
     return {
+      average,
+      // How far your own ratings move a film away from what everyone else gave it
+      taste: c => { let s = 0; for (let a = 0; a < n; a++) s += model.cov(c, rated[a][0]) * w[a]; return s; },
       score: c => { let s = average(c) + shift; for (let a = 0; a < n; a++) s += model.cov(c, rated[a][0]) * w[a]; return s; },
-      because: c => rated.map(([i, r], a) => [(model.cov(c, i) - usual[a]) * w[a], i, r]).filter(x => x[2] >= 4 && x[0] > 0).sort((x, y) => y[0] - x[0]).slice(0, 3).map(x => model.films[x[1]].title)
+      because: c => rated.map(([i, r], a) => [(model.cov(c, i) - usual[a]) * w[a], i, r]).filter(x => x[0] > 0).sort((x, y) => y[0] - x[0]).slice(0, 3).map(x => ({ title: model.films[x[1]].title, rating: x[2] }))
     };
   }
   throw new Error('the ratings could not be combined');

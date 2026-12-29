@@ -12,5 +12,8 @@
     "The Red Shoes (1948)",
     "Kill Bill: The Whole Bloody Affair (2004)"
   ],
-  "newer_films": true
+  "newer_films": true,
+  "min_taste": 0.1,
+  "taste_weight": 2,
+  "min_predicted": 3.4
 }
