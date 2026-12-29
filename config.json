@@ -8,6 +8,9 @@
     "Documentary"
   ],
   "min_votes_new": 300,
-  "hide": [],
+  "hide": [
+    "The Red Shoes (1948)",
+    "Kill Bill: The Whole Bloody Affair (2004)"
+  ],
   "newer_films": true
 }

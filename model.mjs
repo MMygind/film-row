@@ -13,6 +13,13 @@ function cholesky(M, n) {
   }
   return L;
 }
+export function invert(M, n) {
+  const L = cholesky(M, n); if (!L) return null; const I = new Float64Array(n * n), R = new Float64Array(n * n);
+  for (let c = 0; c < n; c++) for (let i = c; i < n; i++) { let v = i === c ? 1 : 0; for (let k = c; k < i; k++) v -= L[i * n + k] * I[k * n + c]; I[i * n + c] = v / L[i * n + i]; }
+  for (let k = 0; k < n; k++) for (let i = 0; i <= k; i++) { const a = I[k * n + i]; if (a) for (let j = 0; j <= i; j++) R[i * n + j] += a * I[k * n + j]; }
+  for (let i = 0; i < n; i++) for (let j = 0; j < i; j++) R[j * n + i] = R[i * n + j];
+  return R;
+}
 // rated: [[index in the model, your rating]] -> predicted rating per film, and which of your films pulled it up
 export function predict(model, rated) {
   const n = rated.length, average = i => model.films[i].mean;
