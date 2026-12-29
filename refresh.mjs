@@ -122,15 +122,23 @@ if (!best.length) throw new Error('No films found, so the published row is left 
 let seed = Math.floor(Date.now() / 864e5); const random = () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 const today = (cfg.change_daily ? best.map((f, i) => ({ f, k: -Math.log(random() || 1e-9) * Math.exp(i / 60) })).sort((a, b) => a.k - b.k).map(x => x.f) : best).slice(0, cfg.row_length);
 
-// 5. The addon itself, with the IMDb ratings Stremio's own catalogue uses
-const imdb = read('data/imdb.json', {}); let unread = 0;
-await pool(today, async f => { try { const m = (await (await get(`https://v3-cinemeta.strem.io/meta/movie/${f.imdb}.json`)).json()).meta; if (m?.imdbRating) imdb[f.imdb] = String(m.imdbRating); } catch { unread++; } });
-save('data/imdb.json', imdb); console.log(`IMDb ratings: ${today.filter(f => imdb[f.imdb]).length} of ${today.length}${unread ? `, ${unread} not updated today` : ''}`);
+// 5. The addon itself, with the same IMDb ratings, directors and genres as Stremio's own catalogue
+const details = read('data/details.json', {}); let unread = 0;
+await pool(today, async f => {
+  const d = details[f.imdb] ||= {};
+  try { const m = (await (await get(`https://v3-cinemeta.strem.io/meta/movie/${f.imdb}.json`)).json()).meta; if (m) { if (m.imdbRating) d.rating = String(m.imdbRating); const by = [m.director || []].flat().filter(Boolean); if (by.length) d.directors = by; if (m.genres?.length) d.genres = m.genres; } } catch { unread++; }
+  if (!d.directors) { const c = await tmdb(`/movie/${f.tmdb}/credits`).catch(() => null), by = (c?.crew || []).filter(x => x.job === 'Director').map(x => x.name); if (by.length) d.directors = by; }
+});
+save('data/details.json', details); console.log(`IMDb ratings: ${today.filter(f => details[f.imdb].rating).length}, directors: ${today.filter(f => details[f.imdb].directors).length} of ${today.length}${unread ? `, ${unread} not updated today` : ''}`);
+const linksOf = f => { const d = details[f.imdb], search = n => `stremio:///search?search=${encodeURIComponent(n)}`; return [
+  ...(d.rating ? [{ name: d.rating, category: 'imdb', url: `https://imdb.com/title/${f.imdb}` }] : []),
+  ...(d.directors || []).map(n => ({ name: n, category: 'Directors', url: search(n) })),
+  ...(d.genres || f.genres).map(n => ({ name: n, category: 'Genres', url: `stremio:///discover/${encodeURIComponent('https://v3-cinemeta.strem.io/manifest.json')}/movie/top?genre=${encodeURIComponent(n)}` }))]; };
 const why = f => f.newer ? `Predicted ${f.score.toFixed(1)}. Too new for similar people. Linked to films you loved: ${f.loved.slice(0, 3).map(titleOf).join(', ')}.` : `Predicted ${f.score.toFixed(1)} by people with your taste.${(b => b.length ? ` Mostly because of ${b.join(', ')}.` : '')(p.because(f.i))}`;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 mkdirSync('site/catalog/movie', { recursive: true });
 save('site/manifest.json', { id: `community.film-row.${cfg.letterboxd_user}`, version: '1.0.0', name: cfg.row_name, description: 'Films predicted from your own ratings.', resources: ['catalog'], types: ['movie'], idPrefixes: ['tt'], catalogs: [{ type: 'movie', id: 'for-you', name: cfg.row_name }] });
-save('site/catalog/movie/for-you.json', { metas: today.map(f => ({ id: f.imdb, type: 'movie', name: f.title, releaseInfo: String(f.year), poster: `https://images.metahub.space/poster/medium/${f.imdb}/img`, genres: f.genres, ...(imdb[f.imdb] && { imdbRating: imdb[f.imdb] }), runtime: `${checked[f.tmdb].minutes} min`, description: `${why(f)}\n\n${f.about || ''}` })), cacheMaxAge: 14400 });
+save('site/catalog/movie/for-you.json', { metas: today.map(f => ({ id: f.imdb, type: 'movie', name: f.title, releaseInfo: String(f.year), poster: `https://images.metahub.space/poster/medium/${f.imdb}/img`, genres: details[f.imdb].genres || f.genres, ...(details[f.imdb].rating && { imdbRating: details[f.imdb].rating }), ...(details[f.imdb].directors && { director: details[f.imdb].directors }), links: linksOf(f), runtime: `${checked[f.tmdb].minutes} min`, description: `${why(f)}\n\n${f.about || ''}` })), cacheMaxAge: 14400 });
 writeFileSync('site/index.html', `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>${esc(cfg.row_name)}</title><style>:root{color-scheme:light dark}body{font:16px/1.5 system-ui;max-width:640px;margin:2rem auto;padding:0 1rem}small{display:block;opacity:.7}</style><h1>${esc(cfg.row_name)}</h1><p><a id="i">Install in Stremio</a></p><script>i.href='stremio://'+location.host+location.pathname.replace(/[^/]*$/,'')+'manifest.json'</script><ol>${best.map(f => `<li>${esc(f.title)} (${f.year})<small>${esc(why(f))}</small></li>`).join('')}</ol>${trial.length ? `<h2>Newer films, not in Stremio yet</h2><p>To let these compete for a place in the row, add "newer_films": true to config.json.</p><ol>${trial.map(f => `<li>${esc(f.title)} (${f.year})<small>${esc(why(f))}</small></li>`).join('')}</ol>` : ''}<p><small>This product uses the TMDB API but is not endorsed or certified by TMDB. Predictions use Letterboxd Ratings by Titouan Mokrani (CC BY-NC 4.0). Not affiliated with Letterboxd.</small></p></html>`);
 console.log(`Your ratings used: ${rated.length} of ${[...mine.values()].filter(Boolean).length}. Pool: ${best.length} films, ${best.filter(f => f.newer).length} of them too new for similar people.`);
 if (trial.length) console.log('Newer, waiting: ' + trial.map(f => `${f.title} (${f.year}) ${f.score.toFixed(2)}`).join('; '));
