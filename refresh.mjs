@@ -35,7 +35,15 @@ try {
 } catch (e) { console.log(`::warning::Letterboxd feed not read today (${e.message})`); }
 const mine = new Map(); // tmdb id -> rating
 const norm = t => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-const start = read('data/ratings.json'), matches = read('data/matches.json', {}), seenTitles = new Map();
+let start = read('data/ratings.json');
+const csv = ['data/ratings.csv', 'ratings.csv'].find(existsSync); // a newer export from Letterboxd, if you upload one
+if (csv) {
+  const cells = l => [...l.matchAll(/("(?:[^"]|"")*"|[^,]*)(?:,|$)/g)].map(m => m[1].replace(/^"|"$/g, '').replace(/""/g, '"')), [head, ...rows] = readFileSync(csv, 'utf8').replace(/^\uFEFF/, '').split(/\r?\n/).filter(Boolean).map(cells);
+  const col = n => head.indexOf(n), old = new Map(start.map(f => [`${f.title}|${f.year}`, f]));
+  for (const c of rows) { const title = c[col('Name')], year = +c[col('Year')], rating = +c[col('Rating')]; if (title && rating) old.set(`${title}|${year}`, { tmdb: 0, ...old.get(`${title}|${year}`), title, year, rating }); }
+  console.log(`Letterboxd export: ${rows.length} ratings, ${old.size - start.length} of them new`); start = [...old.values()];
+}
+const matches = read('data/matches.json', {}), seenTitles = new Map();
 const remember = (t, y) => { const k = norm(t); seenTitles.set(k, [...(seenTitles.get(k) || []), y]); };
 await pool(start.filter(f => !f.tmdb && !matches[`${f.title}|${f.year}`]), async f => { // films the MovieLens data doesn't have, mostly newer ones
   for (const q of [{ query: f.title, year: f.year }, { query: f.title }]) {
@@ -66,7 +74,9 @@ const pairs = [...mine].filter(([id, r]) => r && averages[id]).map(([id, r]) => 
 if (pairs.length >= 50) {
   const mx = pairs.reduce((s, x) => s + x[0], 0) / pairs.length, my = pairs.reduce((s, x) => s + x[1], 0) / pairs.length;
   const slope = Math.max(0, pairs.reduce((s, x) => s + (x[0] - mx) * (x[1] - my), 0) / pairs.reduce((s, x) => s + (x[0] - mx) ** 2, 0));
-  const known = new Set(model.known), until = new Date(Date.now() - cfg.wait_days * 864e5).toISOString().slice(0, 10);
+  const known = new Set(model.known), today = new Date().toISOString().slice(0, 10), yearAgo = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
+  // Out digitally, on disc or on TV in any country. TMDB sometimes lacks those dates, so films over a year old pass anyway.
+  const canBeWatched = d => (d.release_date && d.release_date <= yearAgo) || (d.release_dates?.results || []).some(c => c.release_dates.some(x => [4, 5, 6].includes(x.type) && x.release_date.slice(0, 10) <= today));
   const week = Math.floor(Date.now() / 6048e5); // each list is read again about once a month, a few per day
   await pool([...mine].filter(([id, r]) => r && (!links[id] || week - links[id].week >= 4)).map(x => x[0]), async id => {
     links[id] = { week, films: (await related(id)).filter(m => m.release_date >= '2022-01-01').map(m => m.id) };
@@ -75,7 +85,7 @@ if (pairs.length >= 50) {
   const votes = new Map(); // newer film -> your films linked to it
   for (const [id, r] of mine) if (r) for (const m of links[id]?.films || []) (votes.get(m) || votes.set(m, new Map()).get(m)).set(id, r);
   await pool([...votes].filter(([id, v]) => !mine.has(id) && !at.has(id) && !known.has(id) && [...v.values()].some(r => r >= 4)).map(x => x[0]), async id => {
-    const d = await tmdb(`/movie/${id}`); if (!d || d.vote_count < cfg.min_votes_new || !(d.release_date <= until)) return;
+    const d = await tmdb(`/movie/${id}`, { append_to_response: 'release_dates' }); if (!d || d.vote_count < cfg.min_votes_new || !canBeWatched(d)) return;
     const f = { tmdb: id, title: d.title, year: +d.release_date.slice(0, 4), score: my + slope * (d.vote_average - mx), newer: true }; if (seen(f)) return;
     const v = votes.get(id); for (const m of await related(id)) if (mine.get(m.id)) v.set(m.id, mine.get(m.id));
     const loved = [...v].filter(x => x[1] >= 4).sort((a, b) => b[1] - a[1]);
