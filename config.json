@@ -10,5 +10,11 @@
   "min_votes_new": 300,
   "newer_films": true,
   "fans_weight": 0.1,
-  "kind_weight": 0.2
+  "kind_weight": 0.2,
+  "also_seen": [
+    {
+      "title": "Kill Bill: The Whole Bloody Affair",
+      "year": 2004
+    }
+  ]
 }

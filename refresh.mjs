@@ -55,6 +55,7 @@ await pool(start.filter(f => !f.tmdb && !matches[`${f.title}|${f.year}`]), async
 });
 save('data/matches.json', matches);
 for (const f of start) { remember(f.title, f.year); const id = f.tmdb || matches[`${f.title}|${f.year}`]; if (id) mine.set(id, f.rating); else console.log(`Not found on TMDB, hidden by title instead: ${f.title} (${f.year})`); }
+for (const f of cfg.also_seen || []) remember(f.title, f.year); // seen, but not rated as a film of its own
 const seen = f => mine.has(f.tmdb) || (seenTitles.get(norm(f.title)) || []).some(y => Math.abs(y - f.year) <= 1);
 for (const [id, f] of Object.entries(feed)) mine.set(+id, f.rating ?? mine.get(+id) ?? null);
 
