@@ -69,7 +69,7 @@ const rated = [...ratedAt];
 const p = predict(model, rated), avoid = new Set(cfg.avoid_genres), hide = new Set(cfg.hide.map(String)), hidden = f => hide.has(f.imdb) || hide.has(`${f.title} (${f.year})`);
 let films = model.films.map((f, i) => ({ i, tmdb: f.tmdb, imdb: f.imdb, title: f.title, year: f.year, pick: f.pick && !f.genres.some(g => avoid.has(g)) }))
   .filter(f => f.pick && !ratedAt.has(f.i) && !seen(f) && !hidden(f)).map(f => ({ ...f, score: p.score(f.i), taste: p.taste(f.i), average: p.average(f.i) }));
-// The order: your predicted rating, plus how much a film looks like the ones you choose to watch. The weight comes from hiding your 4+ films one at a time.
+// The order: your predicted rating, plus how likely you are to pick the film. The weight comes from hiding your 4+ films one at a time.
 const all = model.films.map((f, i) => i).filter(i => model.films[i].pick && !model.films[i].genres.some(g => avoid.has(g))), weight = cfg.choice_weight ?? .2;
 const looks = chosen(model, all, all.map(i => ratedAt.has(i) || seen(model.films[i]))), choice = new Map(all.map((i, a) => [i, looks[a]]));
 films = films.map(f => ({ ...f, rank: f.score + weight * choice.get(f.i) }));
