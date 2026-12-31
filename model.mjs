@@ -41,31 +41,38 @@ export function predict(model, rated) {
   throw new Error('the ratings could not be combined');
 }
 
-// How likely you are to pick each film, learned from what you have and haven't seen: who else likes it, its genres, and whether it's very old.
-// films: indexes in the model, watched: true/false for each. Returns log odds per film.
-export function chosen(model, films, watched) {
+// Log odds from a logistic regression of y (1/0) on the columns in rows, kept between 1% and 97%
+function odds(rows, y) {
+  const n = rows.length, X = rows.map(r => [1, ...r]), w = X[0].length;
+  for (let c = 1; c < w; c++) {
+    let mu = 0, v = 0; for (const x of X) mu += x[c] / n; for (const x of X) v += (x[c] - mu) ** 2 / n;
+    const d = Math.sqrt(v) || 1; for (const x of X) x[c] = (x[c] - mu) / d;
+  }
+  const b = new Float64Array(w), at = x => { let s = 0; for (let c = 0; c < w; c++) s += x[c] * b[c]; return s; };
+  for (let round = 0; round < 40; round++) {
+    const H = new Float64Array(w * w), g = new Float64Array(w);
+    X.forEach((x, i) => { const p = 1 / (1 + Math.exp(-at(x))), q = p * (1 - p); for (let c = 0; c < w; c++) { g[c] += x[c] * (y[i] - p); for (let e = 0; e < w; e++) H[c * w + e] += q * x[c] * x[e]; } });
+    for (let c = 0; c < w; c++) { const l = c ? 2 : 1e-6; H[c * w + c] += l; g[c] -= l * b[c]; }
+    const I = invert(H, w); for (let c = 0; c < w; c++) for (let e = 0; e < w; e++) b[c] += I[c * w + e] * g[e];
+  }
+  return X.map(x => Math.min(Math.log(.97 / .03), Math.max(Math.log(.01 / .99), at(x))));
+}
+// What you choose to watch, learned from what you have and haven't seen. films: indexes in the model, genres: list per film, watched: true/false per film.
+// Returns two numbers per film, both in log odds:
+//   fans: how likely you are to pick it, judged by which films its fans also like
+//   kind: how much its genres and age raise or lower that, compared with other films people rate as highly
+export function chosen(model, films, genres, watched) {
   const n = films.length, f = films.map(i => model.films[i]), sd = films.map(i => Math.sqrt(model.cov(i, i))), y = watched.map(v => v ? 1 : 0);
-  // 1. Who likes it: films whose fans also like films you've seen. Each film is judged without its own answer.
   const M = Array.from({ length: n }, () => new Float64Array(n));
   for (let a = 0; a < n; a++) for (let b = 0; b <= a; b++) M[a][b] = M[b][a] = model.cov(films[a], films[b]) / (sd[a] * sd[b]) + 10 + (a === b ? 10 : 0);
   for (let k = 0; k < n; k++) { // inverts M in place
     const R = M[k], d = 1 / R[k]; R[k] = 1; for (let j = 0; j < n; j++) R[j] *= d;
     for (let i = 0; i < n; i++) { if (i === k) continue; const Q = M[i], v = Q[k]; if (!v) continue; Q[k] = 0; for (let j = 0; j < n; j++) Q[j] -= v * R[j]; }
   }
-  const fans = M.map((row, i) => { let s = 0; for (let j = 0; j < n; j++) if (y[j]) s += row[j]; return y[i] - s / row[i]; });
-  // 2. How much each genre raises or lowers the odds, on top of that, and how fast they drop for films from before 1950 (logistic regression)
-  const genres = [...new Set(f.flatMap(x => x.genres))].sort();
-  const X = f.map((x, i) => [1, fans[i], fans[i] ** 2, fans[i] ** 3, ...genres.map(g => x.genres.includes(g) ? 1 : 0), Math.max(0, 1950 - x.year) / 10]), w = X[0].length;
-  for (let c = 1; c < w; c++) {
-    let mu = 0, v = 0; for (const x of X) mu += x[c] / n; for (const x of X) v += (x[c] - mu) ** 2 / n;
-    const d = Math.sqrt(v) || 1; for (const x of X) x[c] = (x[c] - mu) / d;
-  }
-  const b = new Float64Array(w), odds = x => { let s = 0; for (let c = 0; c < w; c++) s += x[c] * b[c]; return s; };
-  for (let round = 0; round < 40; round++) {
-    const H = new Float64Array(w * w), g = new Float64Array(w);
-    X.forEach((x, i) => { const p = 1 / (1 + Math.exp(-odds(x))), q = p * (1 - p); for (let c = 0; c < w; c++) { g[c] += x[c] * (y[i] - p); for (let e = 0; e < w; e++) H[c * w + e] += q * x[c] * x[e]; } });
-    for (let c = 0; c < w; c++) { const l = c ? 2 : 1e-6; H[c * w + c] += l; g[c] -= l * b[c]; }
-    const I = invert(H, w); for (let c = 0; c < w; c++) for (let e = 0; e < w; e++) b[c] += I[c * w + e] * g[e];
-  }
-  return X.map(x => Math.min(Math.log(.97 / .03), Math.max(Math.log(.01 / .99), odds(x))));
+  const alike = M.map((row, i) => { let s = 0; for (let j = 0; j < n; j++) if (y[j]) s += row[j]; return y[i] - s / row[i]; }); // each film judged without its own answer
+  const fans = odds(alike.map(a => [a, a ** 2, a ** 3]), y);
+  const count = {}; genres.flat().forEach(g => count[g] = (count[g] || 0) + 1); const names = Object.keys(count).filter(g => count[g] >= 5).sort();
+  const liked = f.map(x => [x.mean, x.mean ** 2]), plain = odds(liked, y);
+  const full = odds(f.map((x, i) => [...liked[i], ...names.map(g => genres[i].includes(g) ? 1 : 0), Math.max(0, 1950 - x.year) / 10]), y);
+  return f.map((_, i) => ({ fans: fans[i], kind: full[i] - plain[i] }));
 }

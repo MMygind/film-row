@@ -2,6 +2,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { readModel, predict, chosen } from './model.mjs';
 import { rebuildIfNew } from './build.mjs';
+import { imdbGenres } from './genres.mjs';
 const read = (p, other) => existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : other;
 const save = (p, d) => writeFileSync(p, JSON.stringify(d, null, 1));
 const cfg = read('config.json'), key = (process.env.TMDB_API_KEY || '').trim(), sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -66,13 +67,14 @@ const byTitle = new Map(model.films.map((f, i) => [`${f.title}|${f.year}`, i])),
 for (const f of start) { const i = byTitle.get(`${f.title}|${f.year}`) ?? at.get(f.tmdb || matches[`${f.title}|${f.year}`]); if (i !== undefined) ratedAt.set(i, f.rating); }
 for (const [id, f] of Object.entries(feed)) if (f.rating && at.has(+id)) ratedAt.set(at.get(+id), f.rating);
 const rated = [...ratedAt];
-const p = predict(model, rated), avoid = new Set(cfg.avoid_genres), hide = new Set(cfg.hide.map(String)), hidden = f => hide.has(f.imdb) || hide.has(`${f.title} (${f.year})`);
+const p = predict(model, rated), avoid = new Set(cfg.avoid_genres);
 let films = model.films.map((f, i) => ({ i, tmdb: f.tmdb, imdb: f.imdb, title: f.title, year: f.year, pick: f.pick && !f.genres.some(g => avoid.has(g)) }))
-  .filter(f => f.pick && !ratedAt.has(f.i) && !seen(f) && !hidden(f)).map(f => ({ ...f, score: p.score(f.i), taste: p.taste(f.i), average: p.average(f.i) }));
-// The order: your predicted rating, plus how likely you are to pick the film. The weight comes from hiding your 4+ films one at a time.
-const all = model.films.map((f, i) => i).filter(i => model.films[i].pick && !model.films[i].genres.some(g => avoid.has(g))), weight = cfg.choice_weight ?? .2;
-const looks = chosen(model, all, all.map(i => ratedAt.has(i) || seen(model.films[i]))), choice = new Map(all.map((i, a) => [i, looks[a]]));
-films = films.map(f => ({ ...f, rank: f.score + weight * choice.get(f.i) }));
+  .filter(f => f.pick && !ratedAt.has(f.i) && !seen(f)).map(f => ({ ...f, score: p.score(f.i), taste: p.taste(f.i), average: p.average(f.i) }));
+// The order: your predicted rating, plus what you choose to watch: who likes the film, its genres and its age. The weight comes from hiding your 4+ films one at a time.
+const all = model.films.map((f, i) => i).filter(i => model.films[i].pick && !model.films[i].genres.some(g => avoid.has(g)));
+const looks = chosen(model, all, await imdbGenres(all.map(i => model.films[i])), all.map(i => ratedAt.has(i) || seen(model.films[i])));
+const choice = new Map(all.map((i, a) => [i, (cfg.fans_weight ?? .1) * looks[a].fans + (cfg.kind_weight ?? .2) * looks[a].kind]));
+films = films.map(f => ({ ...f, rank: f.score + choice.get(f.i) }));
 const usual = [...films].sort((a, b) => b.rank - a.rank).slice(0, 200).map(f => choice.get(f.i)).sort((a, b) => a - b)[Math.min(100, films.length >> 1)] ?? 0; // for films too new to compare
 
 // 3. Films newer than the dataset: no similar people yet. The public score alone let in anything popular, so a film must also be
@@ -97,7 +99,7 @@ if (pairs.length >= 50) {
   for (const [id, r] of mine) if (r) for (const m of links[id]?.films || []) (votes.get(m) || votes.set(m, new Map()).get(m)).set(id, r);
   await pool([...votes].filter(([id, v]) => !mine.has(id) && !at.has(id) && !known.has(id) && [...v.values()].some(r => r >= 4)).map(x => x[0]), async id => {
     const d = await tmdb(`/movie/${id}`, { append_to_response: 'release_dates' }); if (!d || d.vote_count < cfg.min_votes_new || !canBeWatched(d)) return;
-    const f = { tmdb: id, title: d.title, year: +d.release_date.slice(0, 4), score: my + slope * (d.vote_average - mx), newer: true }; f.rank = f.score + weight * usual; if (seen(f)) return;
+    const f = { tmdb: id, title: d.title, year: +d.release_date.slice(0, 4), score: my + slope * (d.vote_average - mx), newer: true }; f.rank = f.score + usual; if (seen(f)) return;
     const v = votes.get(id); for (const m of await related(id)) if (mine.get(m.id)) v.set(m.id, mine.get(m.id));
     const loved = [...v].filter(x => x[1] >= 4).sort((a, b) => b[1] - a[1]);
     if (loved.length >= 3 && loved.length / v.size >= .6) newer.push({ ...f, loved: loved.map(x => x[0]) });
@@ -115,7 +117,7 @@ for (let i = 0; i < list.length && best.length < size; i += 40) {
   const batch = list.slice(i, i + 40);
   await pool(batch.filter(f => checked[f.tmdb]?.stage === undefined), async f => { const d = await tmdb(`/movie/${f.tmdb}`, { append_to_response: 'keywords' }); checked[f.tmdb] = d ? { imdb: d.imdb_id, minutes: d.runtime, status: d.status, genres: (d.genres || []).map(g => g.name), about: d.overview, stage: (d.genres?.length > 0 && d.genres.every(g => ['Music', 'Documentary'].includes(g.name))) || (d.keywords?.keywords || []).some(k => /^(stand.?up comedy|concert film|live concert|filmed theat(er|re)|live theat(er|re))$/i.test(k.name)) } : { stage: true }; });
   for (const f of batch) {
-    const c = checked[f.tmdb]; if (!c.imdb || c.stage || c.minutes < 60 || c.minutes > 400 || c.status !== 'Released' || (f.imdb && f.imdb !== c.imdb) || hide.has(c.imdb) || c.stage === undefined || c.genres.some(g => avoid.has(g))) continue;
+    const c = checked[f.tmdb]; if (!c.imdb || c.stage || c.minutes < 60 || c.minutes > 400 || c.status !== 'Released' || (f.imdb && f.imdb !== c.imdb) || c.stage === undefined || c.genres.some(g => avoid.has(g))) continue;
     if (best.length < size) best.push({ ...f, imdb: c.imdb, genres: c.genres, about: c.about });
   }
 }
