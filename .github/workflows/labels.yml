@@ -1,0 +1,29 @@
+name: Get labels
+on:
+  push:
+    branches: [main]
+    paths: [tools/labels.mjs]
+permissions:
+  contents: write
+concurrency:
+  group: refresh
+jobs:
+  labels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/labels.mjs
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      - run: |
+          git add data/labels.json
+          git diff --cached --quiet && exit 0
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git commit -m "Save labels"
+          git pull --rebase
+          git push
