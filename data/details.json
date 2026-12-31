@@ -4358,5 +4358,210 @@
    "Drama",
    "Thriller"
   ]
+ },
+ "tt6019206": {
+  "rating": "8.7",
+  "directors": [
+   "Quentin Tarantino"
+  ],
+  "genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ]
+ },
+ "tt0040725": {
+  "rating": "8.1",
+  "directors": [
+   "Michael Powell",
+   "Emeric Pressburger"
+  ],
+  "genres": [
+   "Drama",
+   "Music",
+   "Romance"
+  ]
+ },
+ "tt0038787": {
+  "rating": "7.9",
+  "directors": [
+   "Alfred Hitchcock"
+  ],
+  "genres": [
+   "Drama",
+   "Film-Noir",
+   "Mystery"
+  ]
+ },
+ "tt0053221": {
+  "rating": "7.9",
+  "directors": [
+   "Howard Hawks"
+  ],
+  "genres": [
+   "Western"
+  ]
+ },
+ "tt0106977": {
+  "rating": "7.8",
+  "directors": [
+   "Andrew Davis"
+  ],
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ]
+ },
+ "tt5362988": {
+  "rating": "7.7",
+  "directors": [
+   "Taylor Sheridan"
+  ],
+  "genres": [
+   "Crime",
+   "Drama",
+   "Mystery"
+  ]
+ },
+ "tt7160372": {
+  "rating": "7.3",
+  "directors": [
+   "Jonathan Glazer"
+  ],
+  "genres": [
+   "Drama",
+   "History",
+   "War"
+  ]
+ },
+ "tt1454468": {
+  "rating": "7.7",
+  "directors": [
+   "Alfonso Cuarón"
+  ],
+  "genres": [
+   "Drama",
+   "Sci-Fi",
+   "Thriller"
+  ]
+ },
+ "tt0063671": {
+  "rating": "7.3",
+  "directors": [
+   "Peter Bogdanovich"
+  ],
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ]
+ },
+ "tt1016150": {
+  "rating": "7.8",
+  "directors": [
+   "Edward Berger"
+  ],
+  "genres": [
+   "Drama",
+   "History",
+   "War"
+  ]
+ },
+ "tt10366206": {
+  "rating": "7.6",
+  "directors": [
+   "Chad Stahelski"
+  ],
+  "genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ]
+ },
+ "tt32178949": {
+  "rating": "7.5",
+  "directors": [
+   "Mohammad Rasoulof"
+  ],
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ]
+ },
+ "tt0808279": {
+  "rating": "6.5",
+  "directors": [
+   "Michael Haneke"
+  ],
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ]
+ },
+ "tt0080455": {
+  "rating": "7.9",
+  "directors": [
+   "John Landis"
+  ],
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Crime"
+  ]
+ },
+ "tt1843866": {
+  "rating": "7.7",
+  "directors": [
+   "Anthony Russo",
+   "Joe Russo"
+  ],
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-Fi"
+  ]
+ },
+ "tt5649144": {
+  "rating": "7.6",
+  "directors": [
+   "Sean Baker"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
+ "tt14039582": {
+  "rating": "7.5",
+  "directors": [
+   "Ryusuke Hamaguchi"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
+ "tt0118884": {
+  "rating": "7.5",
+  "directors": [
+   "Robert Zemeckis"
+  ],
+  "genres": [
+   "Drama",
+   "Mystery",
+   "Sci-Fi"
+  ]
+ },
+ "tt5657856": {
+  "rating": "7.1",
+  "directors": [
+   "S. Craig Zahler"
+  ],
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ]
  }
 }
