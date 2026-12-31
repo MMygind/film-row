@@ -3939,5 +3939,347 @@
    "Drama",
    "Fantasy"
   ]
+ },
+ "tt0021749": {
+  "rating": "8.5",
+  "directors": [
+   "Charles Chaplin"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ]
+ },
+ "tt0010323": {
+  "rating": "8.0",
+  "directors": [
+   "Robert Wiene"
+  ],
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Thriller"
+  ]
+ },
+ "tt0038355": {
+  "rating": "7.9",
+  "directors": [
+   "Howard Hawks"
+  ],
+  "genres": [
+   "Crime",
+   "Drama",
+   "Film-Noir"
+  ]
+ },
+ "tt0190332": {
+  "rating": "7.8",
+  "directors": [
+   "Ang Lee"
+  ],
+  "genres": [
+   "Action",
+   "Adventure",
+   "Drama"
+  ]
+ },
+ "tt2042568": {
+  "rating": "7.4",
+  "directors": [
+   "Ethan Coen",
+   "Joel Coen"
+  ],
+  "genres": [
+   "Drama",
+   "Music"
+  ]
+ },
+ "tt0024216": {
+  "rating": "7.9",
+  "directors": [
+   "Merian C. Cooper",
+   "Ernest B. Schoedsack"
+  ],
+  "genres": [
+   "Adventure",
+   "Horror"
+  ]
+ },
+ "tt0032138": {
+  "rating": "8.1",
+  "directors": [
+   "Victor Fleming",
+   "George Cukor",
+   "Norman Taurog"
+  ],
+  "genres": [
+   "Adventure",
+   "Family",
+   "Fantasy"
+  ]
+ },
+ "tt5040012": {
+  "rating": "7.1",
+  "directors": [
+   "Robert Eggers"
+  ],
+  "genres": [
+   "Fantasy",
+   "Horror",
+   "Mystery"
+  ]
+ },
+ "tt0112573": {
+  "rating": "8.3",
+  "directors": [
+   "Mel Gibson"
+  ],
+  "genres": [
+   "Drama",
+   "War"
+  ]
+ },
+ "tt0012349": {
+  "rating": "8.2",
+  "directors": [
+   "Charles Chaplin"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Family"
+  ]
+ },
+ "tt0112864": {
+  "rating": "7.6",
+  "directors": [
+   "John McTiernan"
+  ],
+  "genres": [
+   "Action",
+   "Adventure",
+   "Thriller"
+  ]
+ },
+ "tt0083866": {
+  "rating": "7.9",
+  "directors": [
+   "Steven Spielberg"
+  ],
+  "genres": [
+   "Adventure",
+   "Family",
+   "Sci-Fi"
+  ]
+ },
+ "tt0017925": {
+  "rating": "8.1",
+  "directors": [
+   "Clyde Bruckman",
+   "Buster Keaton"
+  ],
+  "genres": [
+   "Action",
+   "Adventure",
+   "Comedy"
+  ]
+ },
+ "tt0120265": {
+  "rating": "7.7",
+  "directors": [
+   "Abbas Kiarostami"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
+ "tt1340800": {
+  "rating": "7.0",
+  "directors": [
+   "Tomas Alfredson"
+  ],
+  "genres": [
+   "Drama",
+   "Mystery",
+   "Thriller"
+  ]
+ },
+ "tt12037194": {
+  "rating": "7.4",
+  "directors": [
+   "George Miller"
+  ],
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-Fi"
+  ]
+ },
+ "tt0039192": {
+  "rating": "7.7",
+  "directors": [
+   "Michael Powell",
+   "Emeric Pressburger"
+  ],
+  "genres": [
+   "Drama",
+   "Thriller"
+  ]
+ },
+ "tt0054331": {
+  "rating": "7.9",
+  "directors": [
+   "Stanley Kubrick"
+  ],
+  "genres": [
+   "Adventure",
+   "Biography",
+   "Drama"
+  ]
+ },
+ "tt0347149": {
+  "rating": "8.2",
+  "directors": [
+   "Hayao Miyazaki"
+  ],
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Family"
+  ]
+ },
+ "tt29002950": {
+  "rating": "7.2",
+  "directors": [
+   "Bi Gan"
+  ],
+  "genres": [
+   "Drama",
+   "Sci-Fi"
+  ]
+ },
+ "tt1821549": {
+  "rating": "7.7",
+  "directors": [
+   "Alexander Payne"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
+ "tt0075860": {
+  "rating": "7.6",
+  "directors": [
+   "Steven Spielberg"
+  ],
+  "genres": [
+   "Drama",
+   "Sci-Fi"
+  ]
+ },
+ "tt0440963": {
+  "rating": "8.0",
+  "directors": [
+   "Paul Greengrass"
+  ],
+  "genres": [
+   "Action",
+   "Mystery",
+   "Thriller"
+  ]
+ },
+ "tt0088258": {
+  "rating": "7.9",
+  "directors": [
+   "Rob Reiner"
+  ],
+  "genres": [
+   "Comedy",
+   "Music"
+  ]
+ },
+ "tt0036342": {
+  "rating": "7.8",
+  "directors": [
+   "Alfred Hitchcock"
+  ],
+  "genres": [
+   "Film-Noir",
+   "Thriller"
+  ]
+ },
+ "tt2265171": {
+  "rating": "7.9",
+  "directors": [
+   "Gareth Evans"
+  ],
+  "genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ]
+ },
+ "tt13453006": {
+  "rating": "7.1",
+  "directors": [
+   "Sean Baker"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ]
+ },
+ "tt0025316": {
+  "rating": "8.1",
+  "directors": [
+   "Frank Capra"
+  ],
+  "genres": [
+   "Comedy",
+   "Romance"
+  ]
+ },
+ "tt1675192": {
+  "rating": "7.3",
+  "directors": [
+   "Jeff Nichols"
+  ],
+  "genres": [
+   "Drama",
+   "Thriller"
+  ]
+ },
+ "tt0373469": {
+  "rating": "7.4",
+  "directors": [
+   "Shane Black"
+  ],
+  "genres": [
+   "Comedy",
+   "Crime",
+   "Mystery"
+  ]
+ },
+ "tt0015864": {
+  "rating": "8.1",
+  "directors": [
+   "Charles Chaplin"
+  ],
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Drama"
+  ]
+ },
+ "tt0091042": {
+  "rating": "7.8",
+  "directors": [
+   "John Hughes"
+  ],
+  "genres": [
+   "Comedy"
+  ]
  }
 }
