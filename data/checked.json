@@ -543,6 +543,19 @@
   ],
   "about": "Wallace's whirlwind romance with the proprietor of the local wool shop puts his head in a spin, and Gromit is framed for sheep-rustling in a fiendish criminal plot."
  },
+ "563": {
+  "imdb": "tt0120201",
+  "minutes": 129,
+  "status": "Released",
+  "genres": [
+   "Adventure",
+   "Action",
+   "Thriller",
+   "Science Fiction"
+  ],
+  "about": "Set in the future, the story follows a young soldier named Johnny Rico and his exploits in the Mobile Infantry. Rico's military career progresses from recruit to non-commissioned officer and finally to officer against the backdrop of an interstellar war between mankind and an arachnoid species known as \"the Bugs.\"",
+  "stage": false
+ },
  "565": {
   "imdb": "tt0298130",
   "minutes": 115,
@@ -4277,6 +4290,18 @@
    "Thriller"
   ],
   "about": "The true story of mountain climber Aron Ralston's remarkable adventure to save himself after a fallen boulder crashes on his arm and traps him in an isolated canyon in Utah.",
+  "stage": false
+ },
+ "44264": {
+  "imdb": "tt1403865",
+  "minutes": 110,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Adventure",
+   "Western"
+  ],
+  "about": "Following the murder of her father by a hired hand, a 14-year-old farm girl sets out to capture the killer. To aid her, she hires the toughest U.S. Marshal she can find—a man with 'true grit'—Reuben J. 'Rooster' Cogburn.",
   "stage": false
  },
  "45269": {
