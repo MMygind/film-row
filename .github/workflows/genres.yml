@@ -1,0 +1,28 @@
+name: Get genres
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tools/genres.mjs]
+permissions:
+  contents: write
+concurrency:
+  group: refresh
+jobs:
+  genres:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/genres.mjs
+      - run: |
+          git add data/genres.json
+          git diff --cached --quiet && exit 0
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git commit -m "Save genres"
+          git pull --rebase
+          git push
