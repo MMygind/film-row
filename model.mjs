@@ -41,7 +41,7 @@ export function predict(model, rated) {
   throw new Error('the ratings could not be combined');
 }
 
-// How likely you are to pick each film, learned from what you have and haven't seen: who else likes it, and its genres.
+// How likely you are to pick each film, learned from what you have and haven't seen: who else likes it, its genres, and whether it's very old.
 // films: indexes in the model, watched: true/false for each. Returns log odds per film.
 export function chosen(model, films, watched) {
   const n = films.length, f = films.map(i => model.films[i]), sd = films.map(i => Math.sqrt(model.cov(i, i))), y = watched.map(v => v ? 1 : 0);
@@ -53,9 +53,9 @@ export function chosen(model, films, watched) {
     for (let i = 0; i < n; i++) { if (i === k) continue; const Q = M[i], v = Q[k]; if (!v) continue; Q[k] = 0; for (let j = 0; j < n; j++) Q[j] -= v * R[j]; }
   }
   const fans = M.map((row, i) => { let s = 0; for (let j = 0; j < n; j++) if (y[j]) s += row[j]; return y[i] - s / row[i]; });
-  // 2. How much each genre raises or lowers the odds, on top of that (logistic regression)
+  // 2. How much each genre raises or lowers the odds, on top of that, and how fast they drop for films from before 1950 (logistic regression)
   const genres = [...new Set(f.flatMap(x => x.genres))].sort();
-  const X = f.map((x, i) => [1, fans[i], fans[i] ** 2, fans[i] ** 3, ...genres.map(g => x.genres.includes(g) ? 1 : 0)]), w = X[0].length;
+  const X = f.map((x, i) => [1, fans[i], fans[i] ** 2, fans[i] ** 3, ...genres.map(g => x.genres.includes(g) ? 1 : 0), Math.max(0, 1950 - x.year) / 10]), w = X[0].length;
   for (let c = 1; c < w; c++) {
     let mu = 0, v = 0; for (const x of X) mu += x[c] / n; for (const x of X) v += (x[c] - mu) ** 2 / n;
     const d = Math.sqrt(v) || 1; for (const x of X) x[c] = (x[c] - mu) / d;
