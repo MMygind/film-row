@@ -4281,5 +4281,82 @@
   "genres": [
    "Comedy"
   ]
+ },
+ "tt0887912": {
+  "rating": "7.5",
+  "directors": [
+   "Kathryn Bigelow"
+  ],
+  "genres": [
+   "Drama",
+   "Thriller",
+   "War"
+  ]
+ },
+ "tt0095159": {
+  "rating": "7.5",
+  "directors": [
+   "Charles Crichton",
+   "John Cleese"
+  ],
+  "genres": [
+   "Comedy",
+   "Crime"
+  ]
+ },
+ "tt1010048": {
+  "rating": "8.0",
+  "directors": [
+   "Danny Boyle",
+   "Loveleen Tandan"
+  ],
+  "genres": [
+   "Crime",
+   "Drama",
+   "Romance"
+  ]
+ },
+ "tt7939766": {
+  "rating": "6.5",
+  "directors": [
+   "Charlie Kaufman"
+  ],
+  "genres": [
+   "Drama",
+   "Thriller"
+  ]
+ },
+ "tt0113409": {
+  "rating": "7.1",
+  "directors": [
+   "John Carpenter"
+  ],
+  "genres": [
+   "Drama",
+   "Fantasy",
+   "Horror"
+  ]
+ },
+ "tt1210166": {
+  "rating": "7.6",
+  "directors": [
+   "Bennett Miller"
+  ],
+  "genres": [
+   "Biography",
+   "Drama",
+   "Sport"
+  ]
+ },
+ "tt0266308": {
+  "rating": "7.5",
+  "directors": [
+   "Kinji Fukasaku"
+  ],
+  "genres": [
+   "Action",
+   "Drama",
+   "Thriller"
+  ]
  }
 }

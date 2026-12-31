@@ -149,6 +149,18 @@
   "about": "Less than 24 hours into his parole, charismatic thief Danny Ocean is already rolling out his next plan: In one night, Danny's hand-picked crew of specialists will attempt to steal more than $150 million from three Las Vegas casinos. But to score the cash, Danny risks his chances of reconciling with ex-wife, Tess.",
   "stage": false
  },
+ "176": {
+  "imdb": "tt0387564",
+  "minutes": 103,
+  "status": "Released",
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Crime"
+  ],
+  "about": "Two men wake up to find themselves shackled in a grimy, abandoned bathroom. As they struggle to comprehend their predicament, they discover a disturbing tape left behind by the sadistic mastermind known as Jigsaw. With a chilling voice and cryptic instructions, Jigsaw informs them that they must partake in a gruesome game in order to secure their freedom.",
+  "stage": false
+ },
  "180": {
   "imdb": "tt0181689",
   "minutes": 145,
@@ -320,6 +332,17 @@
   "about": "A deadpan young man obsessed with death meets an eccentric septuagenarian who teaches him to live life to the fullest.",
   "stage": false
  },
+ "378": {
+  "imdb": "tt0093822",
+  "minutes": 94,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Crime"
+  ],
+  "about": "When a childless couple—an ex-con and an ex-cop—take one of a wealthy family’s quintuplets to raise as their own, their lives grow more complicated than anticipated.",
+  "stage": false
+ },
  "380": {
   "imdb": "tt0095953",
   "minutes": 134,
@@ -395,6 +418,17 @@
   ],
   "about": "Ben Sanderson, an alcoholic Hollywood screenwriter who lost everything because of his drinking, arrives in Las Vegas to drink himself to death. There, he meets and forms an uneasy friendship and non-interference pact with prostitute Sera."
  },
+ "453": {
+  "imdb": "tt0268978",
+  "minutes": 136,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "From the heights of notoriety to the depths of depravity, John Forbes Nash Jr. experiences it all. As a brilliant but socially awkward mathematician, he made a groundbreaking discovery early in his career and stands on the brink of international acclaim. But as the handsome and arrogant Nash accepts secret work in cryptography, he becomes entangled in a mysterious conspiracy. His life takes a nightmarish turn and he soon finds himself on a painful and harrowing journey of self-discovery.",
+  "stage": false
+ },
  "473": {
   "imdb": "tt0138704",
   "minutes": 84,
@@ -450,6 +484,18 @@
    "History"
   ],
   "about": "The mostly true story of the legendary \"worst director of all time\", who, with the help of his strange friends, filmed countless B-movies without ever becoming famous or successful.",
+  "stage": false
+ },
+ "525": {
+  "imdb": "tt0080455",
+  "minutes": 133,
+  "status": "Released",
+  "genres": [
+   "Music",
+   "Comedy",
+   "Crime"
+  ],
+  "about": "Just released from prison, Jake Blues puts his old band back together with his brother Elwood to save the Catholic home where they were raised.",
   "stage": false
  },
  "531": {
@@ -613,6 +659,17 @@
   "about": "When teen-socialite Kelly Van Ryan and troubled bad girl Suzie Toller accuse guidance counselor Sam Lombardo of rape, he's suspended by the school, rejected by the town, and fighting to get his life back. One cop suspects conspiracy, but nothing is what it seems...",
   "stage": false
  },
+ "623": {
+  "imdb": "tt0095159",
+  "minutes": 109,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Crime"
+  ],
+  "about": "While a diamond advocate attempts to steal a collection of diamonds, troubles arise when he realises he’s not the only one after the collection.",
+  "stage": false
+ },
  "625": {
   "imdb": "tt0087553",
   "minutes": 142,
@@ -748,6 +805,17 @@
    "Thriller"
   ],
   "about": "When a powerful secret defense system is stolen, James Bond is assigned to stop a Russian crime syndicate from using it.",
+  "stage": false
+ },
+ "713": {
+  "imdb": "tt0107822",
+  "minutes": 120,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "When an arranged marriage brings Ada and her spirited pre-teen daughter Flora to the wilderness of 19th-century New Zealand, she finds herself locked in a battle of wills with both her controlling husband and a rugged frontiersman to whom she develops a forbidden attraction.",
   "stage": false
  },
  "755": {
@@ -1087,6 +1155,18 @@
   "about": "A veteran cop and an unstable detective become partners who must put their differences aside in order to bring down a heroin-smuggling ring run by ex-Special Forces.",
   "stage": false
  },
+ "954": {
+  "imdb": "tt0117060",
+  "minutes": 111,
+  "status": "Released",
+  "genres": [
+   "Adventure",
+   "Action",
+   "Thriller"
+  ],
+  "about": "When Ethan Hunt, the leader of a crack espionage team whose perilous operation has gone awry with no explanation, discovers that a mole has penetrated the CIA, he's surprised to learn that he's the prime suspect. To clear his name, Hunt now must ferret out the real double agent and, in the process, even the score.",
+  "stage": false
+ },
  "961": {
   "imdb": "tt0017925",
   "minutes": 79,
@@ -1263,6 +1343,18 @@
   "about": "An ex-mercenary turned smuggler. A Mende fisherman. Amid the explosive civil war overtaking 1999 Sierra Leone, these men join for two desperate missions: recovering a rare pink diamond of immense value and rescuing the fisherman's son, conscripted as a child soldier into the brutal rebel forces ripping a swath of torture and bloodshed countrywide.",
   "stage": false
  },
+ "1389": {
+  "imdb": "tt0120780",
+  "minutes": 123,
+  "status": "Released",
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Crime"
+  ],
+  "about": "Meet Jack Foley, a smooth criminal who bends the law and is determined to make one last heist. Karen Sisco is a federal marshal who chooses all the right moves … and all the wrong guys. Now they're willing to risk it all to find out if there's more between them than just the law.",
+  "stage": false
+ },
  "1402": {
   "imdb": "tt0454921",
   "minutes": 117,
@@ -1292,6 +1384,19 @@
    "Drama"
   ],
   "about": "On the eve of a seven-year prison sentence, a New York drug dealer spends his final day of freedom confronting his past, his relationships, and the choices that led to his downfall in a city still reeling from 9/11.",
+  "stage": false
+ },
+ "1433": {
+  "imdb": "tt0256009",
+  "minutes": 108,
+  "status": "Released",
+  "genres": [
+   "Fantasy",
+   "Drama",
+   "Horror",
+   "Thriller"
+  ],
+  "about": "Spain, 1939. In the last days of the Spanish Civil War, the young Carlos arrives at the Santa Lucía orphanage, where he will make friends and enemies as he follows the quiet footsteps of a mysterious presence eager for revenge.",
   "stage": false
  },
  "1544": {
@@ -1546,6 +1651,16 @@
   "about": "Bourne is brought out of hiding once again by reporter Simon Ross who is trying to unveil Operation Blackbriar, an upgrade to Project Treadstone, in a series of newspaper columns. Information from the reporter stirs a new set of memories, and Bourne must finally uncover his dark past while dodging The Company's best efforts to eradicate him.",
   "stage": false
  },
+ "2567": {
+  "imdb": "tt0338751",
+  "minutes": 170,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "A biopic depicting the life of filmmaker and aviation pioneer Howard Hughes from 1927 to 1947, during which time he became a successful film producer and an aviation magnate, while simultaneously growing more unstable due to severe obsessive-compulsive disorder.",
+  "stage": false
+ },
  "2652": {
   "imdb": "tt0424136",
   "minutes": 104,
@@ -1555,6 +1670,17 @@
    "Thriller"
   ],
   "about": "Hayley Stark’s a smart, charming teenage girl. Jeff Kohlver’s a handsome, smooth fashion photographer. An Internet chat, a coffee shop meet-up, an impromptu fashion shoot back at Jeff’s place. Jeff thinks it’s his lucky night. He’s in for a surprise.",
+  "stage": false
+ },
+ "2654": {
+  "imdb": "tt0113409",
+  "minutes": 95,
+  "status": "Released",
+  "genres": [
+   "Horror",
+   "Mystery"
+  ],
+  "about": "An insurance investigator visits a small town while looking into the strange disappearance of a popular horror novelist. He soon finds that the impact of the author’s books is far more than inspirational.",
   "stage": false
  },
  "2657": {
@@ -1687,7 +1813,8 @@
    "Thriller",
    "Action"
   ],
-  "about": "In the future, the Japanese government captures a class of ninth-grade students and forces them to kill each other under the revolutionary \"Battle Royale\" act."
+  "about": "In the future, the Japanese government captures a class of ninth-grade students and forces them to kill each other under the revolutionary \"Battle Royale\" act.",
+  "stage": false
  },
  "3529": {
   "imdb": "tt0025878",
@@ -1871,6 +1998,17 @@
   "about": "In a violent, near-apocalyptic Detroit, evil corporation Omni Consumer Products wins a contract from the city government to privatize the police force. To test their crime-eradicating cyborgs, the company leads street cop Alex Murphy into an armed confrontation with crime lord Boddicker so they can use his body to support their untested RoboCop prototype. But when RoboCop learns of the company's nefarious plans, he turns on his masters.",
   "stage": false
  },
+ "5915": {
+  "imdb": "tt0758758",
+  "minutes": 148,
+  "status": "Released",
+  "genres": [
+   "Adventure",
+   "Drama"
+  ],
+  "about": "After graduating from Emory University in 1992, top student and athlete Christopher McCandless abandons his possessions, gives his entire $24,000 savings account to charity, and hitchhikes to Alaska to live in the wilderness.",
+  "stage": false
+ },
  "5925": {
   "imdb": "tt0057115",
   "minutes": 173,
@@ -2017,6 +2155,17 @@
    "Mystery"
   ],
   "about": "In 2047, a group of astronauts are sent to investigate and salvage the starship Event Horizon which disappeared mysteriously seven years before on its maiden voyage. However, it soon becomes evident that something sinister resides in its corridors.",
+  "stage": false
+ },
+ "8461": {
+  "imdb": "tt0808279",
+  "minutes": 111,
+  "status": "Released",
+  "genres": [
+   "Thriller",
+   "Horror"
+  ],
+  "about": "When Ann, husband George, and son Georgie arrive at their holiday home they are visited by a pair of polite and seemingly pleasant young men. Armed with deceptively sweet smiles and some golf clubs, they proceed to terrorize and torture the tight-knit clan, giving them until the next day to survive.",
   "stage": false
  },
  "8463": {
@@ -2998,6 +3147,29 @@
   "about": "Ted Kramer is a career man for whom his work comes before his family. His wife Joanna cannot take this anymore, so she decides to leave him. Ted is now faced with the tasks of housekeeping and taking care of himself and their young son Billy.",
   "stage": false
  },
+ "12162": {
+  "imdb": "tt0887912",
+  "minutes": 131,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Thriller",
+   "War"
+  ],
+  "about": "During the Iraq War, a Sergeant recently assigned to an army bomb squad is put at odds with his squad mates due to his maverick way of handling his work.",
+  "stage": false
+ },
+ "12405": {
+  "imdb": "tt1010048",
+  "minutes": 121,
+  "status": "Released",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "about": "A teenager reflects on his life after being accused of cheating on the Indian version of \"Who Wants to be a Millionaire?\".",
+  "stage": false
+ },
  "12496": {
   "imdb": "tt0351817",
   "minutes": 129,
@@ -3016,6 +3188,17 @@
    "Drama"
   ],
   "about": "Karl Childers, a mentally disabled man, has been in the custody of the state mental hospital since the age of 12 for killing his mother and her lover. Although thoroughly institutionalized, he is deemed fit to be released into the outside world."
+ },
+ "12573": {
+  "imdb": "tt1019452",
+  "minutes": 106,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "about": "It is 1967, and Larry Gopnik, a physics professor at a quiet Midwestern university, has just been informed by his wife Judith that she is leaving him. He scrambles to find a semblance of meaning as he loses control of nearly every aspect of his life.",
+  "stage": false
  },
  "12626": {
   "imdb": "tt0092699",
@@ -4090,6 +4273,18 @@
   "about": "In Tuscany to promote his latest book, a middle-aged English writer meets a French woman who leads him to the village of Lucignano.",
   "stage": false
  },
+ "49047": {
+  "imdb": "tt1454468",
+  "minutes": 91,
+  "status": "Released",
+  "genres": [
+   "Science Fiction",
+   "Thriller",
+   "Drama"
+  ],
+  "about": "Dr Ryan Stone, an engineer on her first space mission, and Matt Kowalski, an astronaut on his final expedition, have to survive in space after they are hit by debris while spacewalking.",
+  "stage": false
+ },
  "49049": {
   "imdb": "tt1343727",
   "minutes": 96,
@@ -4177,6 +4372,28 @@
    "Drama"
   ],
   "about": "Nick is desperate, holed up in a cheap hotel, suffering from an ulcer and convinced that a local mob boss wants him killed. Terrified, he calls Mikey, his friend since childhood and a fellow gangster. So begins a long night…",
+  "stage": false
+ },
+ "59967": {
+  "imdb": "tt1276104",
+  "minutes": 118,
+  "status": "Released",
+  "genres": [
+   "Action",
+   "Thriller",
+   "Science Fiction"
+  ],
+  "about": "In the year 2044, time travel has not yet been invented but in 30 years it will have been. When the mob wants to get rid of someone, they will send their target into the past where a looper, a hired gun, like Joe is waiting to mop up. Joe is getting rich and life is good until the day the mob decides to close the loop, sending back Joe's future self for assassination.",
+  "stage": false
+ },
+ "60308": {
+  "imdb": "tt1210166",
+  "minutes": 134,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "The story of Oakland Athletics general manager Billy Beane's successful attempt to put together a baseball team on a budget, by employing computer-generated analysis to draft his players.",
   "stage": false
  },
  "62215": {
@@ -4457,6 +4674,18 @@
   "about": "It has been nine years since we last met Jesse and Celine, the French-American couple who once met on a train in Vienna. They now live in Paris with twin daughters but have spent a summer in Greece at the invitation of an author colleague of Jesse's. When the vacation is over and Jesse must send his teenage son off to the States, he begins to question his life decisions, and his relationship with Celine is at risk.",
   "stage": false
  },
+ "149871": {
+  "imdb": "tt2576852",
+  "minutes": 137,
+  "status": "Released",
+  "genres": [
+   "Animation",
+   "Drama",
+   "Fantasy"
+  ],
+  "about": "Found inside a shining stalk of bamboo by an old bamboo cutter and his wife, a tiny girl grows rapidly into an exquisite young lady. The mysterious young princess enthrals all who encounter her. But, ultimately, she must confront her fate.",
+  "stage": false
+ },
  "152532": {
   "imdb": "tt0790636",
   "minutes": 117,
@@ -4710,6 +4939,18 @@
   "stage": false
  },
  "289314": {},
+ "290250": {
+  "imdb": "tt3799694",
+  "minutes": 116,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Crime",
+   "Action"
+  ],
+  "about": "A private eye investigates the apparent suicide of a fading porn star in 1970s Los Angeles and uncovers a conspiracy.",
+  "stage": false
+ },
  "294963": {
   "imdb": "tt2494362",
   "minutes": 133,
@@ -4919,6 +5160,17 @@
   "about": "American car designer Carroll Shelby and the British-born driver Ken Miles work together to battle corporate interference, the laws of physics, and their own personal demons to build a revolutionary race car for Ford Motor Company and take on the dominating race cars of Enzo Ferrari at the 24 Hours of Le Mans in France in 1966.",
   "stage": false
  },
+ "361743": {
+  "imdb": "tt1745960",
+  "minutes": 131,
+  "status": "Released",
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "about": "After more than thirty years of service as one of the Navy’s top aviators, and dodging the advancement in rank that would ground him, Pete “Maverick” Mitchell finds himself training a detachment of TOP GUN graduates for a specialized mission the likes of which no living pilot has ever seen.",
+  "stage": false
+ },
  "367412": {
   "imdb": "tt2654430",
   "minutes": 18,
@@ -5029,6 +5281,18 @@
    "Drama"
   ],
   "about": "The story of a precocious six year-old and her ragtag group of friends whose summer break is filled with childhood wonder, possibility and a sense of adventure while the adults around them struggle with hard times.",
+  "stage": false
+ },
+ "395834": {
+  "imdb": "tt5362988",
+  "minutes": 107,
+  "status": "Released",
+  "genres": [
+   "Crime",
+   "Mystery",
+   "Thriller"
+  ],
+  "about": "An FBI agent teams with the town's veteran game tracker to investigate a murder that occurred on a Native American reservation.",
   "stage": false
  },
  "396194": {
@@ -5203,6 +5467,18 @@
   "about": "A pastor of a small church in upstate New York starts to spiral out of control after a soul-shaking encounter with an unstable environmental activist and his pregnant wife.",
   "stage": false
  },
+ "489930": {
+  "imdb": "tt7242142",
+  "minutes": 95,
+  "status": "Released",
+  "genres": [
+   "Comedy",
+   "Crime",
+   "Drama"
+  ],
+  "about": "Collin must make it through his final three days of probation for a chance at a new beginning. He and his troublemaking childhood best friend, Miles, work as movers, and when Collin witnesses a police shooting, the two men’s friendship is tested as they grapple with identity and their changed realities in the rapidly-gentrifying neighborhood they grew up in.",
+  "stage": false
+ },
  "490132": {
   "imdb": "tt6966692",
   "minutes": 130,
@@ -5235,6 +5511,18 @@
    "Science Fiction"
   ],
   "about": "A brutal mugging leaves Grey Trace paralyzed in the hospital and his beloved wife dead. A billionaire inventor soon offers Trace a cure — an artificial intelligence implant called STEM that will enhance his body. Now able to walk, Grey finds that he also has superhuman strength and agility — skills he uses to seek revenge against the thugs who destroyed his life.",
+  "stage": false
+ },
+ "500840": {
+  "imdb": "tt7939766",
+  "minutes": 135,
+  "status": "Released",
+  "genres": [
+   "Mystery",
+   "Thriller",
+   "Drama"
+  ],
+  "about": "Nothing is as it seems when a woman experiencing misgivings about her new boyfriend joins him on a road trip to meet his parents at their remote farm.",
   "stage": false
  },
  "503475": {
@@ -5420,6 +5708,18 @@
   "about": "An ambitious carnival man with a talent for manipulating people with a few well-chosen words hooks up with a female psychologist who is even more dangerous than he is.",
   "stage": false
  },
+ "603692": {
+  "imdb": "tt10366206",
+  "minutes": 170,
+  "status": "Released",
+  "genres": [
+   "Action",
+   "Thriller",
+   "Crime"
+  ],
+  "about": "With the price on his head ever increasing, John Wick uncovers a path to defeating The High Table. But before he can earn his freedom, Wick must face off against a new enemy with powerful alliances across the globe and forces that turn old friends into foes.",
+  "stage": false
+ },
  "610150": {
   "imdb": "tt14614892",
   "minutes": 100,
@@ -5594,6 +5894,16 @@
   "about": "When brothers Pedro and Jimi discover that a demonic infection has been festering in a nearby farmhouse, they attempt to evict the victim from their land. Failing to adhere to the proper rites of exorcism, their reckless actions inadvertently trigger an epidemic of possessions across their rural community.",
   "stage": false
  },
+ "758866": {
+  "imdb": "tt14039582",
+  "minutes": 179,
+  "status": "Released",
+  "genres": [
+   "Drama"
+  ],
+  "about": "Yusuke Kafuku, a stage actor and director, still unable, after two years, to cope with the loss of his beloved wife, accepts to direct Uncle Vanya at a theater festival in Hiroshima. There he meets Misaki, an introverted young woman, appointed to drive his car. In between rides, secrets from the past and heartfelt confessions will be unveiled.",
+  "stage": false
+ },
  "762975": {
   "imdb": "tt4614584",
   "minutes": 122,
@@ -5661,6 +5971,17 @@
    "Family"
   ],
   "about": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+  "stage": false
+ },
+ "800158": {
+  "imdb": "tt1136617",
+  "minutes": 118,
+  "status": "Released",
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "about": "After a fateful miss, an assassin battles his employers, and himself, on an international manhunt he insists isn't personal.",
   "stage": false
  },
  "803796": {
@@ -5742,6 +6063,16 @@
   ],
   "about": "Hapless family man Paul Matthews finds his life turned upside down when millions of strangers suddenly start seeing him in their dreams. But when his nighttime appearances take a nightmarish turn, Paul is forced to navigate his newfound stardom.",
   "stage": false
+ },
+ "823754": {
+  "imdb": "tt14544192",
+  "minutes": 88,
+  "status": "Released",
+  "genres": [
+   "Comedy"
+  ],
+  "about": "Stuck in COVID-19 lockdown, US comedian and musician Bo Burnham attempts to stay sane and happy by writing, shooting and performing a one-man comedy special.",
+  "stage": true
  },
  "829402": {
   "imdb": "tt9471678",
