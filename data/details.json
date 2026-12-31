@@ -3898,5 +3898,46 @@
    "Crime",
    "Drama"
   ]
+ },
+ "tt0449467": {
+  "rating": "7.4",
+  "directors": [
+   "Alejandro G. Iñárritu"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
+ "tt0454921": {
+  "rating": "8.0",
+  "directors": [
+   "Gabriele Muccino"
+  ],
+  "genres": [
+   "Biography",
+   "Drama"
+  ]
+ },
+ "tt0093409": {
+  "rating": "7.6",
+  "directors": [
+   "Richard Donner"
+  ],
+  "genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ]
+ },
+ "tt2194499": {
+  "rating": "7.8",
+  "directors": [
+   "Richard Curtis"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Fantasy"
+  ]
  }
 }
